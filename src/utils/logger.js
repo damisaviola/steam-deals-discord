@@ -31,7 +31,7 @@ export function sanitize(text) {
   // e.g. https://discord.com/api/webhooks/123456789/abcdefghijklmnopqrstuvwxyz
   // -> https://discord.com/api/webhooks/123456789/[REDACTED_TOKEN]
   return text.replace(
-    /(https?:\/\/discord(?:app)?\.com\/api\/webhooks\/\d+\/)([^/\s?"']+)/gi,
+    /(https?:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/api\/webhooks\/\d+\/)([^/\s?"']+)/gi,
     '$1[REDACTED_WEBHOOK_TOKEN]'
   );
 }

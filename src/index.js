@@ -135,6 +135,10 @@ export async function run() {
     stats.endTime = endTime.toISOString();
     stats.durationMs = endTime.getTime() - startTime.getTime();
     logger.printSummary(stats);
+
+    if (process.env.GITHUB_ACTIONS === 'true' && stats.errors.length > 0 && stats.sentCount === 0) {
+      console.log(`::error::${sanitize(stats.errors[0]).replace(/\r?\n/g, ' ')}`);
+    }
   }
 
   return stats;
