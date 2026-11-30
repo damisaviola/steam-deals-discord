@@ -4,6 +4,12 @@ on:
   schedule:
     # Run every 3 hours (00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 UTC)
     - cron: '0 */3 * * *'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - '**.md'
+      - 'LICENSE'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -28,10 +34,10 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js 24
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: 'npm'
@@ -63,6 +69,7 @@ jobs:
             git config --local user.name "github-actions[bot]"
             git add src/storage/deals.json
             git commit -m "chore(storage): update notification history [skip ci]"
+            git pull --rebase origin "${{ github.ref_name }}"
             git push
           else
             echo "No changes in deals.json. Nothing to commit."

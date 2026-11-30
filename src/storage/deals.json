@@ -1,4 +1,11 @@
 {
+  "32470": {
+    "appId": 32470,
+    "name": "Cyberpunk 2077: Ultimate Edition",
+    "lastDiscountPercent": 60,
+    "lastPrice": 386398,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "381210": {
     "appId": 381210,
     "name": "Dead by Daylight",
@@ -12,6 +19,34 @@
     "lastDiscountPercent": 33,
     "lastPrice": 117249,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "1086940": {
+    "appId": 1086940,
+    "name": "Baldur's Gate 3",
+    "lastDiscountPercent": 30,
+    "lastPrice": 489999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1091500": {
+    "appId": 1091500,
+    "name": "Cyberpunk 2077",
+    "lastDiscountPercent": 70,
+    "lastPrice": 209999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1174180": {
+    "appId": 1174180,
+    "name": "Red Dead Redemption 2",
+    "lastDiscountPercent": 75,
+    "lastPrice": 219750,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1222140": {
+    "appId": 1222140,
+    "name": "Detroit: Become Human",
+    "lastDiscountPercent": 90,
+    "lastPrice": 39900,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "1304930": {
     "appId": 1304930,
@@ -27,6 +62,20 @@
     "lastPrice": 68879,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "1426210": {
+    "appId": 1426210,
+    "name": "It Takes Two",
+    "lastDiscountPercent": 80,
+    "lastPrice": 95800,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1624417": {
+    "appId": 1624417,
+    "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
+    "lastDiscountPercent": 10,
+    "lastPrice": 864711,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "1799840": {
     "appId": 1799840,
     "name": "Queen's Domain",
@@ -41,12 +90,33 @@
     "lastPrice": 23199,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "2001120": {
+    "appId": 2001120,
+    "name": "Split Fiction",
+    "lastDiscountPercent": 40,
+    "lastPrice": 341400,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "2050650": {
     "appId": 2050650,
     "name": "Resident Evil 4",
     "lastDiscountPercent": 75,
     "lastPrice": 129750,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "2138330": {
+    "appId": 2138330,
+    "name": "Cyberpunk 2077: Phantom Liberty",
+    "lastDiscountPercent": 40,
+    "lastPrice": 209999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "2215430": {
+    "appId": 2215430,
+    "name": "Ghost of Tsushima DIRECTOR'S CUT",
+    "lastDiscountPercent": 50,
+    "lastPrice": 439500,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "2223980": {
     "appId": 2223980,
@@ -62,12 +132,26 @@
     "lastPrice": 171999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "2947440": {
+    "appId": 2947440,
+    "name": "SILENT HILL f",
+    "lastDiscountPercent": 72,
+    "lastPrice": 281120,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "3224600": {
+    "appId": 3224600,
+    "name": "Am I Nima",
+    "lastDiscountPercent": 10,
+    "lastPrice": 151199,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "3240220": {
     "appId": 3240220,
     "name": "Grand Theft Auto V Enhanced",
-    "lastDiscountPercent": 50,
-    "lastPrice": 219500,
-    "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+    "lastDiscountPercent": 56,
+    "lastPrice": 289960,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "3241660": {
     "appId": 3241660,
@@ -104,6 +188,13 @@
     "lastPrice": 182749,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3511850": {
+    "appId": 3511850,
+    "name": "Hell Worlds Reinvigorated",
+    "lastDiscountPercent": 10,
+    "lastPrice": 117899,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "3680760": {
     "appId": 3680760,
     "name": "Yazuke: Destroy The Halloween",
@@ -117,6 +208,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 637000,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3768760": {
+    "appId": 3768760,
+    "name": "007 First Light",
+    "lastDiscountPercent": 50,
+    "lastPrice": 365000,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "3814510": {
     "appId": 3814510,
@@ -139,12 +237,33 @@
     "lastPrice": 157499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4019220": {
+    "appId": 4019220,
+    "name": "Dressmaker",
+    "lastDiscountPercent": 20,
+    "lastPrice": 108817,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "4066570": {
     "appId": 4066570,
     "name": "Half Faith Tower",
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4070440": {
+    "appId": 4070440,
+    "name": "GoZen",
+    "lastDiscountPercent": 15,
+    "lastPrice": 119000,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "4188310": {
+    "appId": 4188310,
+    "name": "爸爸的爸爸叫什么？",
+    "lastDiscountPercent": 15,
+    "lastPrice": 22949,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "4312190": {
     "appId": 4312190,
@@ -159,6 +278,20 @@
     "lastDiscountPercent": 10,
     "lastPrice": 134910,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4406990": {
+    "appId": 4406990,
+    "name": "Cafe Card",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "4505410": {
+    "appId": 4505410,
+    "name": "Crystal Core",
+    "lastDiscountPercent": 15,
+    "lastPrice": 40086,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "4512150": {
     "appId": 4512150,
@@ -195,12 +328,61 @@
     "lastPrice": 26999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4990940": {
+    "appId": 4990940,
+    "name": "PC Store Together",
+    "lastDiscountPercent": 15,
+    "lastPrice": 101999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5054850": {
+    "appId": 5054850,
+    "name": "Clicker Inc.～世代交代で目指す巨大企業～",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5055310": {
+    "appId": 5055310,
+    "name": "被甩后，我毁掉前任千亿帝国",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5066010": {
+    "appId": 5066010,
+    "name": "Here Comes the Horde",
+    "lastDiscountPercent": 30,
+    "lastPrice": 41999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5066090": {
+    "appId": 5066090,
+    "name": "Piece and Quiet: A Stained Glass Restoration",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "5091700": {
     "appId": 5091700,
     "name": "Special Delivery",
     "lastDiscountPercent": 20,
     "lastPrice": 16399,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5100200": {
+    "appId": 5100200,
+    "name": "Horny Orc Alchemist 🧪🔞",
+    "lastDiscountPercent": 40,
+    "lastPrice": 80999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5106680": {
+    "appId": 5106680,
+    "name": "DIGITRE:SUM 10/20",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "5133900": {
     "appId": 5133900,
@@ -216,6 +398,27 @@
     "lastPrice": 33574,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5267090": {
+    "appId": 5267090,
+    "name": "Idle Raiders: Second Run",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5278970": {
+    "appId": 5278970,
+    "name": "Sketchy Warfare",
+    "lastDiscountPercent": 40,
+    "lastPrice": 29699,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5307180": {
+    "appId": 5307180,
+    "name": "Fuck Everything 👉👌💦",
+    "lastDiscountPercent": 40,
+    "lastPrice": 80999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
   "5320830": {
     "appId": 5320830,
     "name": "Beastforger Autobattle",
@@ -229,6 +432,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5356210": {
+    "appId": 5356210,
+    "name": "Merry Nightmares",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
   "5362630": {
     "appId": 5362630,
@@ -264,5 +474,47 @@
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5472080": {
+    "appId": 5472080,
+    "name": "SHRED A BILLION",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5474170": {
+    "appId": 5474170,
+    "name": "Punch Through",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5527800": {
+    "appId": 5527800,
+    "name": "No Asteroids",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5596280": {
+    "appId": 5596280,
+    "name": "Mall Chaos",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5602250": {
+    "appId": 5602250,
+    "name": "Rolling Toolman 3: Darkness",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5603920": {
+    "appId": 5603920,
+    "name": "I Shall Seek Immortality",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   }
 }

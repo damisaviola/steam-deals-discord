@@ -137,11 +137,6 @@ export async function run() {
     logger.printSummary(stats);
   }
 
-  // If there were fatal errors and nothing was processed, exit with code 1 in CLI
-  if (stats.errors.length > 0 && stats.sentCount === 0 && stats.passedFilter > 0) {
-    process.exitCode = 1;
-  }
-
   return stats;
 }
 
@@ -153,10 +148,17 @@ const isDirectRun = process.argv[1] && (
 );
 
 if (isDirectRun) {
-  run().catch(err => {
-    logger.error('Fatal unhandled error:', err);
-    process.exit(1);
-  });
+  run()
+    .then(stats => {
+      // Fail CLI execution if an error occurred and nothing was delivered
+      if (stats.errors.length > 0 && stats.sentCount === 0) {
+        process.exitCode = 1;
+      }
+    })
+    .catch(err => {
+      logger.error('Fatal unhandled error:', err);
+      process.exit(1);
+    });
 }
 
 export default run;
