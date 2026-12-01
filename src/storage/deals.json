@@ -125,12 +125,40 @@
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "2272360": {
+    "appId": 2272360,
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "lastDiscountPercent": 10,
+    "lastPrice": 575369,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "2464880": {
+    "appId": 2464880,
+    "name": "Terracards",
+    "lastDiscountPercent": 30,
+    "lastPrice": 57749,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "2483190": {
     "appId": 2483190,
     "name": "Forza Horizon 6",
     "lastDiscountPercent": 25,
     "lastPrice": 674250,
     "lastNotifiedAt": "2026-11-30T13:28:41.792Z"
+  },
+  "2792390": {
+    "appId": 2792390,
+    "name": "Nukes on the Loose",
+    "lastDiscountPercent": 10,
+    "lastPrice": 42749,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "2909400": {
+    "appId": 2909400,
+    "name": "FINAL FANTASY VII REBIRTH",
+    "lastDiscountPercent": 85,
+    "lastPrice": 109350,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
   "2920220": {
     "appId": 2920220,
@@ -209,6 +237,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3700120": {
+    "appId": 3700120,
+    "name": "Magic Kingdom",
+    "lastDiscountPercent": 20,
+    "lastPrice": 72799,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "3764200": {
     "appId": 3764200,
     "name": "Resident Evil Requiem",
@@ -230,6 +265,13 @@
     "lastPrice": 67544,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3856480": {
+    "appId": 3856480,
+    "name": "Soulcery: Deck of Shadows",
+    "lastDiscountPercent": 35,
+    "lastPrice": 53949,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "3884860": {
     "appId": 3884860,
     "name": "The Wolf Among Us Remastered",
@@ -237,12 +279,33 @@
     "lastPrice": 171999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3904080": {
+    "appId": 3904080,
+    "name": "Fishing Tales: Neko's Journey",
+    "lastDiscountPercent": 10,
+    "lastPrice": 22499,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "3999520": {
+    "appId": 3999520,
+    "name": "Dream Broadcast Simulator",
+    "lastDiscountPercent": 30,
+    "lastPrice": 94499,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "4005870": {
     "appId": 4005870,
     "name": "FreshWomen - Season 3",
     "lastDiscountPercent": 10,
     "lastPrice": 157499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4012970": {
+    "appId": 4012970,
+    "name": "Messy Room Princess ~Reform or Ruin H-Simulation~",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
   "4019220": {
     "appId": 4019220,
@@ -271,6 +334,20 @@
     "lastDiscountPercent": 15,
     "lastPrice": 22949,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "4192180": {
+    "appId": 4192180,
+    "name": "Tileland",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35549,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "4246560": {
+    "appId": 4246560,
+    "name": "PhotoLoop",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
   "4312190": {
     "appId": 4312190,
@@ -314,12 +391,26 @@
     "lastPrice": 585000,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4653750": {
+    "appId": 4653750,
+    "name": "The Brave Few",
+    "lastDiscountPercent": 20,
+    "lastPrice": 185599,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "4699020": {
     "appId": 4699020,
     "name": "INTUS",
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4745080": {
+    "appId": 4745080,
+    "name": "克苏鲁围棋教学",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
   "4819580": {
     "appId": 4819580,
@@ -335,12 +426,33 @@
     "lastPrice": 26999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4860960": {
+    "appId": 4860960,
+    "name": "缚于邪神低语的少女 TheWhisperingGodBoundGirl",
+    "lastDiscountPercent": 10,
+    "lastPrice": 63899,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "4990940": {
     "appId": 4990940,
     "name": "PC Store Together",
     "lastDiscountPercent": 15,
     "lastPrice": 101999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "4995880": {
+    "appId": 4995880,
+    "name": "CaTHaRSiS〜The last of atelier〜",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "4999730": {
+    "appId": 4999730,
+    "name": "Fractured Rift: Incremental",
+    "lastDiscountPercent": 15,
+    "lastPrice": 57374,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
   "5054850": {
     "appId": 5054850,
@@ -447,6 +559,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5358720": {
+    "appId": 5358720,
+    "name": "Bleep Wildlife",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
   "5362630": {
     "appId": 5362630,
     "name": "Vesper Vector",
@@ -502,6 +621,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5543010": {
+    "appId": 5543010,
+    "name": "Harbourside",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "5586820": {
+    "appId": 5586820,
+    "name": "Sweet Little Splash!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
   "5596280": {
     "appId": 5596280,
