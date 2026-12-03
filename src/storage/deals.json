@@ -13,6 +13,20 @@
     "lastPrice": 87956,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "583750": {
+    "appId": 583750,
+    "name": "Akata's Adventure",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "602960": {
+    "appId": 602960,
+    "name": "Barotrauma",
+    "lastDiscountPercent": 50,
+    "lastPrice": 149999,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "648800": {
     "appId": 648800,
     "name": "Raft",
@@ -40,6 +54,13 @@
     "lastDiscountPercent": 75,
     "lastPrice": 219750,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1209970": {
+    "appId": 1209970,
+    "name": "Blind Descent",
+    "lastDiscountPercent": 10,
+    "lastPrice": 161999,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "1222140": {
     "appId": 1222140,
@@ -96,6 +117,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 23199,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "1970220": {
+    "appId": 1970220,
+    "name": "Walk Hero",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42499,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "2001120": {
     "appId": 2001120,
@@ -195,6 +223,13 @@
     "lastPrice": 281120,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "3034170": {
+    "appId": 3034170,
+    "name": "Daimyo Reign",
+    "lastDiscountPercent": 15,
+    "lastPrice": 95199,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "3161310": {
     "appId": 3161310,
     "name": "Hela: of Mice & Magic",
@@ -251,6 +286,13 @@
     "lastPrice": 182749,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3491640": {
+    "appId": 3491640,
+    "name": "Mindbound",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "3511850": {
     "appId": 3511850,
     "name": "Hell Worlds Reinvigorated",
@@ -278,6 +320,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 72799,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "3714450": {
+    "appId": 3714450,
+    "name": "Barotrauma - Home & Harbor Expansion",
+    "lastDiscountPercent": 10,
+    "lastPrice": 157499,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "3764200": {
     "appId": 3764200,
@@ -320,6 +369,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 22499,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "3931270": {
+    "appId": 3931270,
+    "name": "Wolf Plot",
+    "lastDiscountPercent": 15,
+    "lastPrice": 129199,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "3999520": {
     "appId": 3999520,
@@ -376,6 +432,27 @@
     "lastDiscountPercent": 15,
     "lastPrice": 119000,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "4075630": {
+    "appId": 4075630,
+    "name": "Bloomies",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4080220": {
+    "appId": 4080220,
+    "name": "EA SPORTS FC™ 27",
+    "lastDiscountPercent": 50,
+    "lastPrice": 399500,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4093130": {
+    "appId": 4093130,
+    "name": "NT Hero - This MILF is My Main Quest",
+    "lastDiscountPercent": 20,
+    "lastPrice": 148799,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "4188310": {
     "appId": 4188310,
@@ -454,6 +531,20 @@
     "lastPrice": 100799,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4609150": {
+    "appId": 4609150,
+    "name": "Flakeparty",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4636700": {
+    "appId": 4636700,
+    "name": "Fishing Fever",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "4653750": {
     "appId": 4653750,
     "name": "The Brave Few",
@@ -517,12 +608,26 @@
     "lastPrice": 63899,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4906410": {
+    "appId": 4906410,
+    "name": "Classroom 3B",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "4922110": {
     "appId": 4922110,
     "name": "Felzi",
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4932010": {
+    "appId": 4932010,
+    "name": "Chrome Circuit",
+    "lastDiscountPercent": 35,
+    "lastPrice": 53949,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "4960910": {
     "appId": 4960910,
@@ -636,12 +741,26 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5244440": {
+    "appId": 5244440,
+    "name": "Sandpipers! The Sea-Quell",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "5246020": {
     "appId": 5246020,
     "name": "Sex Shop Chaos",
     "lastDiscountPercent": 15,
     "lastPrice": 33574,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5262660": {
+    "appId": 5262660,
+    "name": "Micro Generals",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "5267090": {
     "appId": 5267090,
@@ -670,6 +789,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5306540": {
+    "appId": 5306540,
+    "name": "Groundwork Simulator",
+    "lastDiscountPercent": 30,
+    "lastPrice": 150499,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "5307180": {
     "appId": 5307180,
@@ -741,6 +867,13 @@
     "lastPrice": 42499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5405420": {
+    "appId": 5405420,
+    "name": "Dragon's Treasure Tidy Up",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "5417330": {
     "appId": 5417330,
     "name": "Sort Sort Yokai",
@@ -754,6 +887,20 @@
     "lastDiscountPercent": 30,
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5441880": {
+    "appId": 5441880,
+    "name": "Peace Prize Paramour",
+    "lastDiscountPercent": 40,
+    "lastPrice": 40199,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5449540": {
+    "appId": 5449540,
+    "name": "The Veil Express",
+    "lastDiscountPercent": 35,
+    "lastPrice": 43549,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "5469190": {
     "appId": 5469190,
@@ -776,6 +923,27 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5498250": {
+    "appId": 5498250,
+    "name": "SALVOR TOWER DEFENSE",
+    "lastDiscountPercent": 40,
+    "lastPrice": 29188,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5519530": {
+    "appId": 5519530,
+    "name": "Warehouse Drink Sorting Simulator",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5522780": {
+    "appId": 5522780,
+    "name": "Pistara",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "5527800": {
     "appId": 5527800,
     "name": "No Asteroids",
@@ -783,12 +951,26 @@
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5541730": {
+    "appId": 5541730,
+    "name": "Night Lab",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "5543010": {
     "appId": 5543010,
     "name": "Harbourside",
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "5550770": {
+    "appId": 5550770,
+    "name": "Depthforged",
+    "lastDiscountPercent": 20,
+    "lastPrice": 23999,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
   "5553180": {
     "appId": 5553180,
@@ -818,6 +1000,20 @@
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "5587300": {
+    "appId": 5587300,
+    "name": "Run and Fun",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5589750": {
+    "appId": 5589750,
+    "name": "Tabletop Classics",
+    "lastDiscountPercent": 30,
+    "lastPrice": 46899,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
   "5596280": {
     "appId": 5596280,
     "name": "Mall Chaos",
@@ -838,5 +1034,12 @@
     "lastDiscountPercent": 20,
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5606970": {
+    "appId": 5606970,
+    "name": "We Have a Robot Problem",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   }
 }
