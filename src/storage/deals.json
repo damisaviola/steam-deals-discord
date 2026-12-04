@@ -160,6 +160,13 @@
     "lastPrice": 209999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "2183900": {
+    "appId": 2183900,
+    "name": "Warhammer 40,000: Space Marine 2",
+    "lastDiscountPercent": 75,
+    "lastPrice": 152250,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "2215430": {
     "appId": 2215430,
     "name": "Ghost of Tsushima DIRECTOR'S CUT",
@@ -209,6 +216,13 @@
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "2740170": {
+    "appId": 2740170,
+    "name": "Horse Racing Manager",
+    "lastDiscountPercent": 20,
+    "lastPrice": 165599,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "2792390": {
     "appId": 2792390,
     "name": "Nukes on the Loose",
@@ -244,6 +258,20 @@
     "lastPrice": 171999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "2921670": {
+    "appId": 2921670,
+    "name": "卡牌修真：九宫幻境录 Cultivation Realm: Card Survival",
+    "lastDiscountPercent": 10,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "2932720": {
+    "appId": 2932720,
+    "name": "Angelo and Deemon 2: Too Hell of a Quest",
+    "lastDiscountPercent": 15,
+    "lastPrice": 114749,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "2947440": {
     "appId": 2947440,
     "name": "SILENT HILL f",
@@ -257,6 +285,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 95199,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "3161250": {
+    "appId": 3161250,
+    "name": "Bleeding Nightmare | 血に染まる悪夢",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "3161310": {
     "appId": 3161310,
@@ -398,6 +433,13 @@
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "3877860": {
+    "appId": 3877860,
+    "name": "Wove",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "3884860": {
     "appId": 3884860,
     "name": "The Wolf Among Us Remastered",
@@ -496,6 +538,13 @@
     "lastPrice": 148799,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4143130": {
+    "appId": 4143130,
+    "name": "Fishy Business",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "4188310": {
     "appId": 4188310,
     "name": "爸爸的爸爸叫什么？",
@@ -538,6 +587,13 @@
     "lastPrice": 65449,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4321390": {
+    "appId": 4321390,
+    "name": "The Last Opening",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "4348910": {
     "appId": 4348910,
     "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
@@ -559,12 +615,26 @@
     "lastPrice": 70399,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4419320": {
+    "appId": 4419320,
+    "name": "Scourge Realms",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "4427280": {
     "appId": 4427280,
     "name": "Lingering Shadow",
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4459930": {
+    "appId": 4459930,
+    "name": "The Aether Project TD",
+    "lastDiscountPercent": 20,
+    "lastPrice": 63999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "4461460": {
     "appId": 4461460,
@@ -621,6 +691,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4631410": {
+    "appId": 4631410,
+    "name": "Long Rescue",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "4636700": {
     "appId": 4636700,
@@ -713,6 +790,13 @@
     "lastPrice": 63899,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4862000": {
+    "appId": 4862000,
+    "name": "COLONY 2",
+    "lastDiscountPercent": 15,
+    "lastPrice": 65449,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "4906410": {
     "appId": 4906410,
     "name": "Classroom 3B",
@@ -762,6 +846,13 @@
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4998480": {
+    "appId": 4998480,
+    "name": "Goblinfall: Defend Da Fort",
+    "lastDiscountPercent": 20,
+    "lastPrice": 68399,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "4999730": {
     "appId": 4999730,
     "name": "Fractured Rift: Incremental",
@@ -775,6 +866,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 46799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5044520": {
+    "appId": 5044520,
+    "name": "Sea Beast Odyssey",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5054850": {
     "appId": 5054850,
@@ -810,6 +908,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5082790": {
+    "appId": 5082790,
+    "name": "Lunch Duty",
+    "lastDiscountPercent": 10,
+    "lastPrice": 76949,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5091700": {
     "appId": 5091700,
@@ -853,6 +958,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5120830": {
+    "appId": 5120830,
+    "name": "XBPlayer",
+    "lastDiscountPercent": 15,
+    "lastPrice": 101999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "5132810": {
     "appId": 5132810,
     "name": "Sector Zero: Freedom",
@@ -880,6 +992,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5208930": {
+    "appId": 5208930,
+    "name": "Room Movers",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42499,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5221760": {
     "appId": 5221760,
@@ -915,6 +1034,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5275590": {
+    "appId": 5275590,
+    "name": "Dirt Town",
+    "lastDiscountPercent": 20,
+    "lastPrice": 185599,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5278970": {
     "appId": 5278970,
@@ -986,6 +1112,13 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "5361190": {
+    "appId": 5361190,
+    "name": "Berantakan Sekali!",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "5362630": {
     "appId": 5362630,
     "name": "Vesper Vector",
@@ -999,6 +1132,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 30599,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5379970": {
+    "appId": 5379970,
+    "name": "Kerajaan Papan Permainan",
+    "lastDiscountPercent": 30,
+    "lastPrice": 28022,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5380410": {
     "appId": 5380410,
@@ -1070,6 +1210,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5471250": {
+    "appId": 5471250,
+    "name": "ODD HAUL",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "5472080": {
     "appId": 5472080,
     "name": "SHRED A BILLION",
@@ -1090,6 +1237,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5495540": {
+    "appId": 5495540,
+    "name": "SAGWI",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5498250": {
     "appId": 5498250,
@@ -1154,6 +1308,27 @@
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5554860": {
+    "appId": 5554860,
+    "name": "Seoul Zombie City",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5560720": {
+    "appId": 5560720,
+    "name": "新誓记",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5563330": {
+    "appId": 5563330,
+    "name": "Sunday Socks",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
   "5567200": {
     "appId": 5567200,
     "name": "1000 Milliarden Dollar - Kohle und Stahl",
@@ -1188,6 +1363,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5582560": {
+    "appId": 5582560,
+    "name": "BlackSkiez",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
   "5586820": {
     "appId": 5586820,
@@ -1244,5 +1426,19 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5617520": {
+    "appId": 5617520,
+    "name": "REAL GO: Go Game (Baduk · Weiqi)",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5623320": {
+    "appId": 5623320,
+    "name": "Taubenchaos",
+    "lastDiscountPercent": 40,
+    "lastPrice": 41999,
+    "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   }
 }
