@@ -83,6 +83,13 @@
     "lastPrice": 68879,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "1412913": {
+    "appId": 1412913,
+    "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+    "lastDiscountPercent": 65,
+    "lastPrice": 501550,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "1426210": {
     "appId": 1426210,
     "name": "It Takes Two",
@@ -103,6 +110,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 864711,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1752080": {
+    "appId": 1752080,
+    "name": "HUNGER",
+    "lastDiscountPercent": 10,
+    "lastPrice": 224100,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "1799840": {
     "appId": 1799840,
@@ -181,6 +195,13 @@
     "lastPrice": 674250,
     "lastNotifiedAt": "2026-11-30T13:28:41.792Z"
   },
+  "2638890": {
+    "appId": 2638890,
+    "name": "Onimusha: Way of the Sword",
+    "lastDiscountPercent": 20,
+    "lastPrice": 728000,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "2732480": {
     "appId": 2732480,
     "name": "Emery Hearts",
@@ -201,6 +222,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 44999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "2870790": {
+    "appId": 2870790,
+    "name": "Dumpster Gang",
+    "lastDiscountPercent": 15,
+    "lastPrice": 93499,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "2909400": {
     "appId": 2909400,
@@ -258,6 +286,13 @@
     "lastPrice": 54925,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3357650": {
+    "appId": 3357650,
+    "name": "PRAGMATA",
+    "lastDiscountPercent": 34,
+    "lastPrice": 514140,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "3412590": {
     "appId": 3412590,
     "name": "Mystic 6",
@@ -285,6 +320,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 182749,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3484610": {
+    "appId": 3484610,
+    "name": "Akashic Slingshot",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "3491640": {
     "appId": 3491640,
@@ -331,9 +373,9 @@
   "3764200": {
     "appId": 3764200,
     "name": "Resident Evil Requiem",
-    "lastDiscountPercent": 30,
-    "lastPrice": 637000,
-    "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+    "lastDiscountPercent": 43,
+    "lastPrice": 518700,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "3768760": {
     "appId": 3768760,
@@ -468,12 +510,26 @@
     "lastPrice": 35549,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4219400": {
+    "appId": 4219400,
+    "name": "A Dazzling Affair: Forbidden Trysts with a Coworker",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "4246560": {
     "appId": 4246560,
     "name": "PhotoLoop",
     "lastDiscountPercent": 40,
     "lastPrice": 30599,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "4279900": {
+    "appId": 4279900,
+    "name": "Wanderer Wheels - A Road Trip Trading Game",
+    "lastDiscountPercent": 10,
+    "lastPrice": 63275,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "4312190": {
     "appId": 4312190,
@@ -503,6 +559,20 @@
     "lastPrice": 70399,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4427280": {
+    "appId": 4427280,
+    "name": "Lingering Shadow",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4461460": {
+    "appId": 4461460,
+    "name": "Fantasy Blacksmith Simulator",
+    "lastDiscountPercent": 15,
+    "lastPrice": 99449,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "4505410": {
     "appId": 4505410,
     "name": "Crystal Core",
@@ -524,12 +594,26 @@
     "lastPrice": 585000,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4565900": {
+    "appId": 4565900,
+    "name": "SkateFPS",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "4567020": {
     "appId": 4567020,
     "name": "AMEN: The Quiet Exodus",
     "lastDiscountPercent": 10,
     "lastPrice": 100799,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4582650": {
+    "appId": 4582650,
+    "name": "Amazing Slot Survivor (A.S.S.)",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "4609150": {
     "appId": 4609150,
@@ -566,12 +650,33 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4743720": {
+    "appId": 4743720,
+    "name": "Tank Them All",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "4745080": {
     "appId": 4745080,
     "name": "克苏鲁围棋教学",
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "4784820": {
+    "appId": 4784820,
+    "name": "Eldritch Tricks",
+    "lastDiscountPercent": 33,
+    "lastPrice": 90449,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4793350": {
+    "appId": 4793350,
+    "name": "Zambala",
+    "lastDiscountPercent": 15,
+    "lastPrice": 273699,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "4819580": {
     "appId": 4819580,
@@ -615,6 +720,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4922070": {
+    "appId": 4922070,
+    "name": "查无此人",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "4922110": {
     "appId": 4922110,
     "name": "Felzi",
@@ -657,6 +769,13 @@
     "lastPrice": 57374,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "5015740": {
+    "appId": 5015740,
+    "name": "Sooooooooooo: Tendang Bokongnya!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 46799,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "5054850": {
     "appId": 5054850,
     "name": "Clicker Inc.～世代交代で目指す巨大企業～",
@@ -685,12 +804,26 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5069820": {
+    "appId": 5069820,
+    "name": "Misteri Gerbang Giok",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "5091700": {
     "appId": 5091700,
     "name": "Special Delivery",
     "lastDiscountPercent": 20,
     "lastPrice": 16399,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5093800": {
+    "appId": 5093800,
+    "name": "异星归途 Alien Homebound",
+    "lastDiscountPercent": 20,
+    "lastPrice": 26799,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "5100200": {
     "appId": 5100200,
@@ -713,6 +846,13 @@
     "lastPrice": 72674,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5115440": {
+    "appId": 5115440,
+    "name": "Duck Duck Shoot!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "5132810": {
     "appId": 5132810,
     "name": "Sector Zero: Freedom",
@@ -733,6 +873,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 115199,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5152560": {
+    "appId": 5152560,
+    "name": "Quadrillion Carrots",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "5221760": {
     "appId": 5221760,
@@ -804,6 +951,13 @@
     "lastPrice": 80999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5316880": {
+    "appId": 5316880,
+    "name": "Hentai Tales: Papa Katsu APP - Healed With Her Boobs",
+    "lastDiscountPercent": 40,
+    "lastPrice": 9899,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "5320830": {
     "appId": 5320830,
     "name": "Beastforger Autobattle",
@@ -838,6 +992,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 119999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5379500": {
+    "appId": 5379500,
+    "name": "Kucing Biliar",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "5380410": {
     "appId": 5380410,
@@ -923,12 +1084,26 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5491610": {
+    "appId": 5491610,
+    "name": "Cat Chaos: Tidy Up!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "5498250": {
     "appId": 5498250,
     "name": "SALVOR TOWER DEFENSE",
     "lastDiscountPercent": 40,
     "lastPrice": 29188,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5519160": {
+    "appId": 5519160,
+    "name": "Tokyo Pawn Shop Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "5519530": {
     "appId": 5519530,
@@ -986,12 +1161,33 @@
     "lastPrice": 250749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5568840": {
+    "appId": 5568840,
+    "name": "Station KHE-7",
+    "lastDiscountPercent": 12,
+    "lastPrice": 44879,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5577120": {
+    "appId": 5577120,
+    "name": "Coaches Box 27",
+    "lastDiscountPercent": 10,
+    "lastPrice": 322199,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
   "5582130": {
     "appId": 5582130,
     "name": "Christmas TCG Tidy Up Together",
     "lastDiscountPercent": 30,
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5582420": {
+    "appId": 5582420,
+    "name": "Pick All the Cotton!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "5586820": {
     "appId": 5586820,
@@ -1013,6 +1209,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5591240": {
+    "appId": 5591240,
+    "name": "Spellstorm",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
   "5596280": {
     "appId": 5596280,
