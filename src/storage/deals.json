@@ -13,6 +13,13 @@
     "lastPrice": 87956,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "546560": {
+    "appId": 546560,
+    "name": "Half-Life: Alyx",
+    "lastDiscountPercent": 75,
+    "lastPrice": 138250,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "583750": {
     "appId": 583750,
     "name": "Akata's Adventure",
@@ -166,6 +173,13 @@
     "lastDiscountPercent": 75,
     "lastPrice": 152250,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "2212680": {
+    "appId": 2212680,
+    "name": "Evil Of Fate",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "2215430": {
     "appId": 2215430,
@@ -342,6 +356,13 @@
     "lastPrice": 57329,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3431530": {
+    "appId": 3431530,
+    "name": "Cyber Arena",
+    "lastDiscountPercent": 10,
+    "lastPrice": 121499,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "3447280": {
     "appId": 3447280,
     "name": "Fantasy World Manager",
@@ -419,6 +440,20 @@
     "lastPrice": 365000,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "3784750": {
+    "appId": 3784750,
+    "name": "Sea of Tranquility",
+    "lastDiscountPercent": 10,
+    "lastPrice": 93599,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "3788110": {
+    "appId": 3788110,
+    "name": "DungeonBox",
+    "lastDiscountPercent": 10,
+    "lastPrice": 208799,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "3814510": {
     "appId": 3814510,
     "name": "白线",
@@ -461,6 +496,13 @@
     "lastPrice": 129199,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "3935200": {
+    "appId": 3935200,
+    "name": "North Pole Workshop",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "3999520": {
     "appId": 3999520,
     "name": "Dream Broadcast Simulator",
@@ -495,6 +537,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 42749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4050260": {
+    "appId": 4050260,
+    "name": "King's Haven",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "4051500": {
     "appId": 4051500,
@@ -545,6 +594,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "4167640": {
+    "appId": 4167640,
+    "name": "Horde of Distraction",
+    "lastDiscountPercent": 40,
+    "lastPrice": 45977,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "4188310": {
     "appId": 4188310,
     "name": "爸爸的爸爸叫什么？",
@@ -594,6 +650,13 @@
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "4334960": {
+    "appId": 4334960,
+    "name": "Office Sluts",
+    "lastDiscountPercent": 40,
+    "lastPrice": 80999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "4348910": {
     "appId": 4348910,
     "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
@@ -601,12 +664,26 @@
     "lastPrice": 134910,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4359360": {
+    "appId": 4359360,
+    "name": "Scrappy Craft",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "4406990": {
     "appId": 4406990,
     "name": "Cafe Card",
     "lastDiscountPercent": 20,
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "4408560": {
+    "appId": 4408560,
+    "name": "Split Happens",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67927,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "4414620": {
     "appId": 4414620,
@@ -642,6 +719,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 99449,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4504970": {
+    "appId": 4504970,
+    "name": "AetherCycle",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "4505410": {
     "appId": 4505410,
@@ -720,6 +804,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4701930": {
+    "appId": 4701930,
+    "name": "Caracol - Wars of Religion in the 17th Century",
+    "lastDiscountPercent": 25,
+    "lastPrice": 139499,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "4706050": {
     "appId": 4706050,
     "name": "Heroic Gambit",
@@ -797,6 +888,13 @@
     "lastPrice": 65449,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "4868530": {
+    "appId": 4868530,
+    "name": "Slimy Dude",
+    "lastDiscountPercent": 15,
+    "lastPrice": 12159,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "4906410": {
     "appId": 4906410,
     "name": "Classroom 3B",
@@ -825,12 +923,26 @@
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4944890": {
+    "appId": 4944890,
+    "name": "Foosball Champs",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "4960910": {
     "appId": 4960910,
     "name": "Pinebrook Ski Resort",
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4983380": {
+    "appId": 4983380,
+    "name": "The Demon Wins",
+    "lastDiscountPercent": 30,
+    "lastPrice": 17499,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "4990940": {
     "appId": 4990940,
@@ -867,12 +979,26 @@
     "lastPrice": 46799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5020760": {
+    "appId": 5020760,
+    "name": "Kitchen Tidy",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "5044520": {
     "appId": 5044520,
     "name": "Sea Beast Odyssey",
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5051250": {
+    "appId": 5051250,
+    "name": "Sneak & Snitch",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "5054850": {
     "appId": 5054850,
@@ -1000,6 +1126,13 @@
     "lastPrice": 42499,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5213840": {
+    "appId": 5213840,
+    "name": "MEMOLOGY: THE 2000's",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "5221760": {
     "appId": 5221760,
     "name": "Send 'em Flying",
@@ -1070,6 +1203,13 @@
     "lastPrice": 150499,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5306780": {
+    "appId": 5306780,
+    "name": "Too Many Capybaras: Sort Together",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "5307180": {
     "appId": 5307180,
     "name": "Fuck Everything 👉👌💦",
@@ -1083,6 +1223,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 9899,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5320000": {
+    "appId": 5320000,
+    "name": "Sort the Red Pandas: Tidy Up & Shelve",
+    "lastDiscountPercent": 10,
+    "lastPrice": 52649,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "5320830": {
     "appId": 5320830,
@@ -1182,6 +1329,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5427110": {
+    "appId": 5427110,
+    "name": "Lost Bitcoin",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "5433930": {
     "appId": 5433930,
     "name": "Christmas VHS Store Tidy Up",
@@ -1202,6 +1356,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 43549,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5467360": {
+    "appId": 5467360,
+    "name": "University Architect",
+    "lastDiscountPercent": 10,
+    "lastPrice": 89999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "5469190": {
     "appId": 5469190,
@@ -1252,6 +1413,13 @@
     "lastPrice": 29188,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5505560": {
+    "appId": 5505560,
+    "name": "Shine in Shadows",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "5519160": {
     "appId": 5519160,
     "name": "Tokyo Pawn Shop Simulator",
@@ -1279,6 +1447,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5536190": {
+    "appId": 5536190,
+    "name": "Shellcrushers",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "5541730": {
     "appId": 5541730,
@@ -1328,6 +1503,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5564870": {
+    "appId": 5564870,
+    "name": "CREAMPIE GIRLS",
+    "lastDiscountPercent": 40,
+    "lastPrice": 23999,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "5567200": {
     "appId": 5567200,
@@ -1399,6 +1581,13 @@
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5595650": {
+    "appId": 5595650,
+    "name": "SARUR",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
   "5596280": {
     "appId": 5596280,
     "name": "Mall Chaos",
@@ -1433,6 +1622,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5623210": {
+    "appId": 5623210,
+    "name": "Last Latch",
+    "lastDiscountPercent": 30,
+    "lastPrice": 57399,
+    "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
   "5623320": {
     "appId": 5623320,
