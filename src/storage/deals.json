@@ -279,6 +279,13 @@
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "2932600": {
+    "appId": 2932600,
+    "name": "Float Your Goat",
+    "lastDiscountPercent": 25,
+    "lastPrice": 91296,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
   "2932720": {
     "appId": 2932720,
     "name": "Angelo and Deemon 2: Too Hell of a Quest",
@@ -566,6 +573,13 @@
     "lastPrice": 119000,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "4071450": {
+    "appId": 4071450,
+    "name": "Pink Light",
+    "lastDiscountPercent": 20,
+    "lastPrice": 83999,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
   "4075630": {
     "appId": 4075630,
     "name": "Bloomies",
@@ -629,6 +643,13 @@
     "lastPrice": 30599,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4264060": {
+    "appId": 4264060,
+    "name": "Town of Tinysville",
+    "lastDiscountPercent": 10,
+    "lastPrice": 85049,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
   "4279900": {
     "appId": 4279900,
     "name": "Wanderer Wheels - A Road Trip Trading Game",
@@ -663,6 +684,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 134910,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4357130": {
+    "appId": 4357130,
+    "name": "SnatchDeck",
+    "lastDiscountPercent": 25,
+    "lastPrice": 21749,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
   "4359360": {
     "appId": 4359360,
@@ -705,6 +733,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4459420": {
+    "appId": 4459420,
+    "name": "Moonlight Cornelia",
+    "lastDiscountPercent": 10,
+    "lastPrice": 145799,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
   "4459930": {
     "appId": 4459930,
@@ -846,6 +881,13 @@
     "lastPrice": 273699,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4799980": {
+    "appId": 4799980,
+    "name": "Krampus",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
   "4819580": {
     "appId": 4819580,
     "name": "Case Analyst",
@@ -915,6 +957,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4931020": {
+    "appId": 4931020,
+    "name": "神奇的知识又增加了！",
+    "lastDiscountPercent": 15,
+    "lastPrice": 17424,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
   "4932010": {
     "appId": 4932010,
@@ -1056,6 +1105,13 @@
     "lastPrice": 26799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5094290": {
+    "appId": 5094290,
+    "name": "Haunted House Hellshift",
+    "lastDiscountPercent": 30,
+    "lastPrice": 94499,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
   "5100200": {
     "appId": 5100200,
     "name": "Horny Orc Alchemist 🧪🔞",
@@ -1118,6 +1174,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5176820": {
+    "appId": 5176820,
+    "name": "DEAD TIME",
+    "lastDiscountPercent": 30,
+    "lastPrice": 47249,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
   "5208930": {
     "appId": 5208930,
@@ -1237,6 +1300,13 @@
     "lastDiscountPercent": 33,
     "lastPrice": 20099,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5322990": {
+    "appId": 5322990,
+    "name": "Tidy Teddy",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
   "5343280": {
     "appId": 5343280,
@@ -1392,6 +1462,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5481640": {
+    "appId": 5481640,
+    "name": "Grounds Crew",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
   "5491610": {
     "appId": 5491610,
     "name": "Cat Chaos: Tidy Up!",
@@ -1419,6 +1496,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5513230": {
+    "appId": 5513230,
+    "name": "Puzzle Duel: Animal Gem Battle",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
+  "5518660": {
+    "appId": 5518660,
+    "name": "Brownie Clicker",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
   "5519160": {
     "appId": 5519160,
