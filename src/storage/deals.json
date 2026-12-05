@@ -895,6 +895,13 @@
     "lastPrice": 80324,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4826880": {
+    "appId": 4826880,
+    "name": "Plunderfall",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
   "4848220": {
     "appId": 4848220,
     "name": "Jolly Junction: Chapter 1",
@@ -972,6 +979,13 @@
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4937730": {
+    "appId": 4937730,
+    "name": "Moonlit Journey:  Homestead",
+    "lastDiscountPercent": 15,
+    "lastPrice": 122399,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
   "4944890": {
     "appId": 4944890,
     "name": "Foosball Champs",
@@ -1020,6 +1034,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 57374,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "5002300": {
+    "appId": 5002300,
+    "name": "My Otaku Girlfriend",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
   "5015740": {
     "appId": 5015740,
@@ -1175,6 +1196,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5169130": {
+    "appId": 5169130,
+    "name": "Valliberum Memory Challenges",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
   "5176820": {
     "appId": 5176820,
     "name": "DEAD TIME",
@@ -1216,6 +1244,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33574,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5251600": {
+    "appId": 5251600,
+    "name": "Fish on the Floor",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
   "5262660": {
     "appId": 5262660,
@@ -1532,12 +1567,26 @@
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5523110": {
+    "appId": 5523110,
+    "name": "Elya:爱莉雅",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
   "5527800": {
     "appId": 5527800,
     "name": "No Asteroids",
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5533980": {
+    "appId": 5533980,
+    "name": "The Plushie Atelier",
+    "lastDiscountPercent": 20,
+    "lastPrice": 104799,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
   "5536190": {
     "appId": 5536190,
@@ -1574,12 +1623,33 @@
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5553910": {
+    "appId": 5553910,
+    "name": "ExcessiveFirepower",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
   "5554860": {
     "appId": 5554860,
     "name": "Seoul Zombie City",
     "lastDiscountPercent": 10,
     "lastPrice": 44999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5556050": {
+    "appId": 5556050,
+    "name": "Spot the Symbol",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5558520": {
+    "appId": 5558520,
+    "name": "Wakelocked",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
   "5560720": {
     "appId": 5560720,
@@ -1608,6 +1678,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 250749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5568800": {
+    "appId": 5568800,
+    "name": "FayFeather",
+    "lastDiscountPercent": 15,
+    "lastPrice": 13377,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
   "5568840": {
     "appId": 5568840,
@@ -1706,6 +1783,20 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5608850": {
+    "appId": 5608850,
+    "name": "ファンタジーアビス",
+    "lastDiscountPercent": 40,
+    "lastPrice": 225377,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5612110": {
+    "appId": 5612110,
+    "name": "Night of the Yokai",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
   "5617520": {
     "appId": 5617520,
