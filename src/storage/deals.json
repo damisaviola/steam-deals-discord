@@ -258,6 +258,13 @@
     "lastPrice": 93499,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "2872640": {
+    "appId": 2872640,
+    "name": "The Digital Void",
+    "lastDiscountPercent": 40,
+    "lastPrice": 28499,
+    "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
   "2909400": {
     "appId": 2909400,
     "name": "FINAL FANTASY VII REBIRTH",
@@ -965,6 +972,13 @@
     "lastPrice": 12159,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "4882300": {
+    "appId": 4882300,
+    "name": "ChannelVR",
+    "lastDiscountPercent": 25,
+    "lastPrice": 139499,
+    "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
   "4906410": {
     "appId": 4906410,
     "name": "Classroom 3B",
@@ -1497,6 +1511,13 @@
     "lastPrice": 43549,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5459660": {
+    "appId": 5459660,
+    "name": "Stock Den",
+    "lastDiscountPercent": 20,
+    "lastPrice": 36711,
+    "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
   "5467360": {
     "appId": 5467360,
     "name": "University Architect",
@@ -1510,6 +1531,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5470960": {
+    "appId": 5470960,
+    "name": "H-1B, Be Mine",
+    "lastDiscountPercent": 40,
+    "lastPrice": 40199,
+    "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
   },
   "5471250": {
     "appId": 5471250,
@@ -1797,6 +1825,20 @@
     "lastDiscountPercent": 30,
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5590870": {
+    "appId": 5590870,
+    "name": "Moscow Lizards vs Aliens",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
+  "5590880": {
+    "appId": 5590880,
+    "name": "Gop-Stop Increment: Defend the Block",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
   },
   "5591240": {
     "appId": 5591240,
