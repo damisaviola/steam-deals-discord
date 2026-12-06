@@ -580,6 +580,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4067410": {
+    "appId": 4067410,
+    "name": "Steam & Steel Railway Tycoon",
+    "lastDiscountPercent": 15,
+    "lastPrice": 77349,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
   "4070440": {
     "appId": 4070440,
     "name": "GoZen",
@@ -951,6 +958,13 @@
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4857010": {
+    "appId": 4857010,
+    "name": "Art Department Goddess Takes Invitation, Unaware Professor Is Killer",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
   "4860960": {
     "appId": 4860960,
     "name": "缚于邪神低语的少女 TheWhisperingGodBoundGirl",
@@ -971,6 +985,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 12159,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "4871900": {
+    "appId": 4871900,
+    "name": "Countess's Submission Pact",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
   "4882300": {
     "appId": 4882300,
@@ -1252,6 +1273,20 @@
     "lastPrice": 80999,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
   },
+  "5190480": {
+    "appId": 5190480,
+    "name": "装B之王",
+    "lastDiscountPercent": 15,
+    "lastPrice": 17424,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "5195050": {
+    "appId": 5195050,
+    "name": "Stack Inspector",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
   "5208930": {
     "appId": 5208930,
     "name": "Room Movers",
@@ -1392,12 +1427,26 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5338610": {
+    "appId": 5338610,
+    "name": "Geostrategy",
+    "lastDiscountPercent": 40,
+    "lastPrice": 57000,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
   "5343280": {
     "appId": 5343280,
     "name": "X-Ninja",
     "lastDiscountPercent": 10,
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5353020": {
+    "appId": 5353020,
+    "name": "3D Printing Store Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
   "5356210": {
     "appId": 5356210,
@@ -1510,6 +1559,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 43549,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5451750": {
+    "appId": 5451750,
+    "name": "Urai Tali",
+    "lastDiscountPercent": 20,
+    "lastPrice": 23999,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
   "5459660": {
     "appId": 5459660,
@@ -1657,6 +1713,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5532670": {
+    "appId": 5532670,
+    "name": "ONE MILLION CUBES",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
   "5533980": {
     "appId": 5533980,
@@ -1819,6 +1882,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5588680": {
+    "appId": 5588680,
+    "name": "弱者男性を救え Case.1 早瀬さくら",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
   "5589750": {
     "appId": 5589750,
     "name": "Tabletop Classics",
@@ -1854,12 +1924,26 @@
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "5595950": {
+    "appId": 5595950,
+    "name": "Pinball Bonanza Live",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
   "5596280": {
     "appId": 5596280,
     "name": "Mall Chaos",
     "lastDiscountPercent": 30,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5596640": {
+    "appId": 5596640,
+    "name": "ART NOIRE: Christmas",
+    "lastDiscountPercent": 40,
+    "lastPrice": 20999,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
   "5602250": {
     "appId": 5602250,
@@ -1888,6 +1972,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 225377,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5609070": {
+    "appId": 5609070,
+    "name": "Aim Trainer",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
   "5612110": {
     "appId": 5612110,
