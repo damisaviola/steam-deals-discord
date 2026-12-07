@@ -41,6 +41,13 @@
     "lastPrice": 117249,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "659920": {
+    "appId": 659920,
+    "name": "Transports",
+    "lastDiscountPercent": 30,
+    "lastPrice": 73499,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "1086940": {
     "appId": 1086940,
     "name": "Baldur's Gate 3",
@@ -321,6 +328,13 @@
     "lastPrice": 95199,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "3047000": {
+    "appId": 3047000,
+    "name": "FFS: Football Freekick Simulator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "3161250": {
     "appId": 3161250,
     "name": "Bleeding Nightmare | 血に染まる悪夢",
@@ -355,6 +369,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 54925,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3284200": {
+    "appId": 3284200,
+    "name": "Muri: Wildwoods",
+    "lastDiscountPercent": 15,
+    "lastPrice": 119000,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "3357650": {
     "appId": 3357650,
@@ -531,6 +552,13 @@
     "lastPrice": 22499,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "3915640": {
+    "appId": 3915640,
+    "name": "Cardoom",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "3931270": {
     "appId": 3931270,
     "name": "Wolf Plot",
@@ -642,6 +670,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 148799,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4139890": {
+    "appId": 4139890,
+    "name": "TROLLHEIM: GNOMES",
+    "lastDiscountPercent": 20,
+    "lastPrice": 199992,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "4143130": {
     "appId": 4143130,
@@ -937,6 +972,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
   },
+  "4783350": {
+    "appId": 4783350,
+    "name": "Retro Futbol",
+    "lastDiscountPercent": 20,
+    "lastPrice": 92799,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "4784820": {
     "appId": 4784820,
     "name": "Eldritch Tricks",
@@ -1084,12 +1126,26 @@
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4934790": {
+    "appId": 4934790,
+    "name": "Desktop Fighter",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "4937730": {
     "appId": 4937730,
     "name": "Moonlit Journey:  Homestead",
     "lastDiscountPercent": 15,
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "4943260": {
+    "appId": 4943260,
+    "name": "Tin Coffins",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "4944890": {
     "appId": 4944890,
@@ -1147,6 +1203,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
+  "5004450": {
+    "appId": 5004450,
+    "name": "TimeslotTV",
+    "lastDiscountPercent": 20,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5015740": {
     "appId": 5015740,
     "name": "Sooooooooooo: Tendang Bokongnya!",
@@ -1202,6 +1265,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "5069320": {
+    "appId": 5069320,
+    "name": "Portrise Idle",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5069820": {
     "appId": 5069820,
@@ -1280,6 +1350,20 @@
     "lastPrice": 101999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5122770": {
+    "appId": 5122770,
+    "name": "Pigeons Must Die!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "5126470": {
+    "appId": 5126470,
+    "name": "Tight Turn",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5132810": {
     "appId": 5132810,
     "name": "Sector Zero: Freedom",
@@ -1300,6 +1384,27 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
+  },
+  "5138990": {
+    "appId": 5138990,
+    "name": "Unharvest",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "5139780": {
+    "appId": 5139780,
+    "name": "Devour & Evolve",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "5146440": {
+    "appId": 5146440,
+    "name": "Solitaire & Cheats",
+    "lastDiscountPercent": 10,
+    "lastPrice": 26999,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5147620": {
     "appId": 5147620,
@@ -1329,6 +1434,13 @@
     "lastPrice": 70549,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
+  "5176050": {
+    "appId": 5176050,
+    "name": "Tavern: Tidy Up",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5176820": {
     "appId": 5176820,
     "name": "DEAD TIME",
@@ -1342,6 +1454,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 80999,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5183930": {
+    "appId": 5183930,
+    "name": "Abductables",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5190480": {
     "appId": 5190480,
@@ -1385,6 +1504,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5225630": {
+    "appId": 5225630,
+    "name": "Theorem Cards",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5244440": {
     "appId": 5244440,
     "name": "Sandpipers! The Sea-Quell",
@@ -1405,6 +1531,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5256860": {
+    "appId": 5256860,
+    "name": "Wobblebound",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5262660": {
     "appId": 5262660,
@@ -1609,6 +1742,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5407110": {
+    "appId": 5407110,
+    "name": "Hard To Get",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5408620": {
     "appId": 5408620,
     "name": "Garment Line",
@@ -1700,6 +1840,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5469450": {
+    "appId": 5469450,
+    "name": "Tiny Timber",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5470960": {
     "appId": 5470960,
     "name": "H-1B, Be Mine",
@@ -1728,12 +1875,26 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5478910": {
+    "appId": 5478910,
+    "name": "UNKNOWN PASSENGER 47",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27989,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
   "5481640": {
     "appId": 5481640,
     "name": "Grounds Crew",
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
+  "5489700": {
+    "appId": 5489700,
+    "name": "Tapal: AI Desktop Companion",
+    "lastDiscountPercent": 30,
+    "lastPrice": 46899,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5491610": {
     "appId": 5491610,
@@ -1783,6 +1944,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
+  "5516260": {
+    "appId": 5516260,
+    "name": "Defend Your Land",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5518660": {
     "appId": 5518660,
@@ -1839,6 +2007,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5531370": {
+    "appId": 5531370,
+    "name": "Dig The World",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5532670": {
     "appId": 5532670,
@@ -1979,6 +2154,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 322199,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5580450": {
+    "appId": 5580450,
+    "name": "牛马的涌现",
+    "lastDiscountPercent": 40,
+    "lastPrice": 20999,
+    "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
   "5582130": {
     "appId": 5582130,
