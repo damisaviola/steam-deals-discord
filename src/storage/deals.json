@@ -153,6 +153,13 @@
     "lastPrice": 864711,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "1635500": {
+    "appId": 1635500,
+    "name": "Elements Destiny",
+    "lastDiscountPercent": 15,
+    "lastPrice": 197199,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "1752080": {
     "appId": 1752080,
     "name": "HUNGER",
@@ -173,6 +180,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 23199,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "1840410": {
+    "appId": 1840410,
+    "name": "Knight of the Forgotten Realm",
+    "lastDiscountPercent": 25,
+    "lastPrice": 30660,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "1970220": {
     "appId": 1970220,
@@ -230,6 +244,13 @@
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "2249060": {
+    "appId": 2249060,
+    "name": "Edenfall: Legacy of the First Wardens",
+    "lastDiscountPercent": 15,
+    "lastPrice": 158099,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "2272360": {
     "appId": 2272360,
     "name": "Warhammer 40,000: Dawn of War IV",
@@ -250,6 +271,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 674250,
     "lastNotifiedAt": "2026-11-30T13:28:41.792Z"
+  },
+  "2552130": {
+    "appId": 2552130,
+    "name": "Unexpected Consequences",
+    "lastDiscountPercent": 30,
+    "lastPrice": 63699,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "2583700": {
     "appId": 2583700,
@@ -461,6 +489,13 @@
     "lastPrice": 121499,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "3437190": {
+    "appId": 3437190,
+    "name": "Always With You",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "3447280": {
     "appId": 3447280,
     "name": "Fantasy World Manager",
@@ -502,6 +537,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "3603420": {
+    "appId": 3603420,
+    "name": "Seven Nexus",
+    "lastDiscountPercent": 20,
+    "lastPrice": 227999,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "3655100": {
+    "appId": 3655100,
+    "name": "Worker: 7549",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "3680760": {
     "appId": 3680760,
@@ -558,6 +607,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 208799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "3794870": {
+    "appId": 3794870,
+    "name": "Cyan Breach",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "3814510": {
     "appId": 3814510,
@@ -635,6 +691,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53999,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "3971340": {
+    "appId": 3971340,
+    "name": "Something is Wrong with the Library",
+    "lastDiscountPercent": 10,
+    "lastPrice": 85049,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "3999520": {
     "appId": 3999520,
@@ -860,6 +923,13 @@
     "lastPrice": 21749,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "4357470": {
+    "appId": 4357470,
+    "name": "Pubes",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "4359360": {
     "appId": 4359360,
     "name": "Scrappy Craft",
@@ -993,6 +1063,13 @@
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4618750": {
+    "appId": 4618750,
+    "name": "Roll & Slay : Dice Caster",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44549,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "4631410": {
     "appId": 4631410,
     "name": "Long Rescue",
@@ -1007,6 +1084,13 @@
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4652840": {
+    "appId": 4652840,
+    "name": "Waddle Detour",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53100,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "4653750": {
     "appId": 4653750,
     "name": "The Brave Few",
@@ -1014,12 +1098,26 @@
     "lastPrice": 185599,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4654240": {
+    "appId": 4654240,
+    "name": "Beyond The Blight",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "4682990": {
     "appId": 4682990,
     "name": "Rune Caves: Eternal Echo",
     "lastDiscountPercent": 40,
     "lastPrice": 17999,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+  },
+  "4694210": {
+    "appId": 4694210,
+    "name": "Le Mans Ultimate - US Track Pack 3",
+    "lastDiscountPercent": 10,
+    "lastPrice": 323099,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "4699020": {
     "appId": 4699020,
@@ -1238,6 +1336,13 @@
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "4943660": {
+    "appId": 4943660,
+    "name": "La Famiglia",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "4944890": {
     "appId": 4944890,
     "name": "Foosball Champs",
@@ -1308,6 +1413,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "5004990": {
+    "appId": 5004990,
+    "name": "Runtime Terror",
+    "lastDiscountPercent": 20,
+    "lastPrice": 46799,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "5015740": {
     "appId": 5015740,
     "name": "Sooooooooooo: Tendang Bokongnya!",
@@ -1335,6 +1447,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5053270": {
+    "appId": 5053270,
+    "name": "Mithril",
+    "lastDiscountPercent": 25,
+    "lastPrice": 139499,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "5054850": {
     "appId": 5054850,
@@ -1538,6 +1657,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 18059,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
+  },
+  "5164050": {
+    "appId": 5164050,
+    "name": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
+    "lastDiscountPercent": 10,
+    "lastPrice": 100799,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "5169130": {
     "appId": 5169130,
@@ -1749,6 +1875,13 @@
     "lastPrice": 80999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5307680": {
+    "appId": 5307680,
+    "name": "Pickle Factory",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "5316880": {
     "appId": 5316880,
     "name": "Hentai Tales: Papa Katsu APP - Healed With Her Boobs",
@@ -1853,6 +1986,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 119999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5365460": {
+    "appId": 5365460,
+    "name": "幸運のイナバ様",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "5377410": {
+    "appId": 5377410,
+    "name": "King Dies Rich",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "5379500": {
     "appId": 5379500,
@@ -1973,6 +2120,13 @@
     "lastPrice": 40199,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5445180": {
+    "appId": 5445180,
+    "name": "Mochi Cats",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
   "5449540": {
     "appId": 5449540,
     "name": "The Veil Express",
@@ -2070,6 +2224,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5494430": {
+    "appId": 5494430,
+    "name": "Ink Watch",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "5495540": {
     "appId": 5495540,
@@ -2364,6 +2525,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5582750": {
+    "appId": 5582750,
+    "name": "HEIRS OF VARNA 灰冠の継承者",
+    "lastDiscountPercent": 25,
+    "lastPrice": 44249,
+    "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
   "5586820": {
     "appId": 5586820,
