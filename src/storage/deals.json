@@ -69,6 +69,20 @@
     "lastPrice": 73499,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "770470": {
+    "appId": 770470,
+    "name": "Modern Life",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "857650": {
+    "appId": 857650,
+    "name": "Trebuchet Hold’em",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "1030300": {
     "appId": 1030300,
     "name": "Hollow Knight: Silksong",
@@ -209,6 +223,13 @@
     "lastPrice": 129750,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "2097940": {
+    "appId": 2097940,
+    "name": "Theatre of War: Rearmed",
+    "lastDiscountPercent": 20,
+    "lastPrice": 87999,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "2138330": {
     "appId": 2138330,
     "name": "Cyberpunk 2077: Phantom Liberty",
@@ -251,6 +272,13 @@
     "lastPrice": 158099,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "2262630": {
+    "appId": 2262630,
+    "name": "Wish Upon A Llama",
+    "lastDiscountPercent": 10,
+    "lastPrice": 167399,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "2272360": {
     "appId": 2272360,
     "name": "Warhammer 40,000: Dawn of War IV",
@@ -271,6 +299,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 674250,
     "lastNotifiedAt": "2026-11-30T13:28:41.792Z"
+  },
+  "2484890": {
+    "appId": 2484890,
+    "name": "Deeper Still",
+    "lastDiscountPercent": 10,
+    "lastPrice": 193499,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "2552130": {
     "appId": 2552130,
@@ -552,6 +587,13 @@
     "lastPrice": 117899,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "3552220": {
+    "appId": 3552220,
+    "name": "Match Shot Chimera",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "3601810": {
     "appId": 3601810,
     "name": "Clear the Snow",
@@ -643,6 +685,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "3806530": {
+    "appId": 3806530,
+    "name": "OneMore",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "3814510": {
     "appId": 3814510,
     "name": "白线",
@@ -684,6 +733,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "3867450": {
+    "appId": 3867450,
+    "name": "SUPERPANEL",
+    "lastDiscountPercent": 10,
+    "lastPrice": 81899,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "3877860": {
     "appId": 3877860,
@@ -894,6 +950,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4231210": {
+    "appId": 4231210,
+    "name": "Inn Over Your Head",
+    "lastDiscountPercent": 35,
+    "lastPrice": 93599,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "4246560": {
     "appId": 4246560,
@@ -1132,6 +1195,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4651960": {
+    "appId": 4651960,
+    "name": "Quest Quest",
+    "lastDiscountPercent": 15,
+    "lastPrice": 74799,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "4652840": {
     "appId": 4652840,
@@ -1378,6 +1448,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4923360": {
+    "appId": 4923360,
+    "name": "Books & Blood",
+    "lastDiscountPercent": 15,
+    "lastPrice": 28899,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "4931020": {
     "appId": 4931020,
     "name": "神奇的知识又增加了！",
@@ -1391,6 +1468,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4933650": {
+    "appId": 4933650,
+    "name": "One More Shake",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31599,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "4934790": {
     "appId": 4934790,
@@ -1538,6 +1622,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5046870": {
+    "appId": 5046870,
+    "name": "Path of Broken Builds",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "5051250": {
     "appId": 5051250,
@@ -1699,6 +1790,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 60749,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5136810": {
+    "appId": 5136810,
+    "name": "Perfectly Folded",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "5137230": {
     "appId": 5137230,
@@ -2197,6 +2295,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5416700": {
+    "appId": 5416700,
+    "name": "Reddy & Smoky's Flappy Storm",
+    "lastDiscountPercent": 10,
+    "lastPrice": 12599,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "5417330": {
     "appId": 5417330,
     "name": "Sort Sort Yokai",
@@ -2323,6 +2428,13 @@
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5473430": {
+    "appId": 5473430,
+    "name": "Wartales - Expansion: Knights of Fardensa",
+    "lastDiscountPercent": 10,
+    "lastPrice": 194399,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "5474170": {
     "appId": 5474170,
     "name": "Punch Through",
@@ -2343,6 +2455,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
+  "5484940": {
+    "appId": 5484940,
+    "name": "World League Football",
+    "lastDiscountPercent": 15,
+    "lastPrice": 137699,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "5485740": {
     "appId": 5485740,
@@ -2526,6 +2645,13 @@
     "lastPrice": 95999,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "5541720": {
+    "appId": 5541720,
+    "name": "Gutter Scrap",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "5541730": {
     "appId": 5541730,
     "name": "Night Lab",
@@ -2631,6 +2757,13 @@
     "lastPrice": 44879,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5570670": {
+    "appId": 5570670,
+    "name": "SUNSWORN",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "5570980": {
     "appId": 5570980,
     "name": "Earthworks",
@@ -2679,6 +2812,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 44249,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "5582900": {
+    "appId": 5582900,
+    "name": "One More Potato",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
   "5586820": {
     "appId": 5586820,
@@ -2771,6 +2911,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "5599790": {
+    "appId": 5599790,
+    "name": "Chicken Origins",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
   "5602250": {
     "appId": 5602250,
     "name": "Rolling Toolman 3: Darkness",
@@ -2861,5 +3008,12 @@
     "lastDiscountPercent": 40,
     "lastPrice": 41999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5630370": {
+    "appId": 5630370,
+    "name": "Cozy Critter Empire",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   }
 }
