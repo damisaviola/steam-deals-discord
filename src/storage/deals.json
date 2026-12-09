@@ -405,6 +405,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "3065800": {
+    "appId": 3065800,
+    "name": "Marathon",
+    "lastDiscountPercent": 50,
+    "lastPrice": 224999,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
   "3161250": {
     "appId": 3161250,
     "name": "Bleeding Nightmare | 血に染まる悪夢",
@@ -446,6 +453,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 119000,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "3328940": {
+    "appId": 3328940,
+    "name": "The Isolated",
+    "lastDiscountPercent": 30,
+    "lastPrice": 6789,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
   },
   "3357650": {
     "appId": 3357650,
@@ -510,6 +524,13 @@
     "lastPrice": 182749,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3484010": {
+    "appId": 3484010,
+    "name": "Immortum",
+    "lastDiscountPercent": 25,
+    "lastPrice": 89999,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
   "3484610": {
     "appId": 3484610,
     "name": "Akashic Slingshot",
@@ -558,6 +579,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3694460": {
+    "appId": 3694460,
+    "name": "The Rift Machine",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "3700120": {
     "appId": 3700120,
@@ -628,6 +656,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
+  },
+  "3840100": {
+    "appId": 3840100,
+    "name": "Miraclawns",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "3849050": {
     "appId": 3849050,
@@ -761,6 +796,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 77349,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "4069520": {
+    "appId": 4069520,
+    "name": "Super Battle Golf",
+    "lastDiscountPercent": 40,
+    "lastPrice": 71999,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
   },
   "4070440": {
     "appId": 4070440,
@@ -1021,6 +1063,13 @@
     "lastPrice": 35249,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4530230": {
+    "appId": 4530230,
+    "name": "Loop One: Done",
+    "lastDiscountPercent": 20,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
   "4530370": {
     "appId": 4530370,
     "name": "Football Manager 27",
@@ -1196,12 +1245,26 @@
     "lastPrice": 80324,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4822910": {
+    "appId": 4822910,
+    "name": "H.I.V.E. UNIT",
+    "lastDiscountPercent": 20,
+    "lastPrice": 68399,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
   "4826880": {
     "appId": 4826880,
     "name": "Plunderfall",
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "4843140": {
+    "appId": 4843140,
+    "name": "YOLKA: 90s New Year Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "4848220": {
     "appId": 4848220,
@@ -1266,6 +1329,13 @@
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "4874970": {
+    "appId": 4874970,
+    "name": "Deck Forge",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
   "4876370": {
     "appId": 4876370,
     "name": "Gorgeous Mother & Daughter Submit to Me",
@@ -1279,6 +1349,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 139499,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
+  "4887270": {
+    "appId": 4887270,
+    "name": "When Pigs Fly",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "4906410": {
     "appId": 4906410,
@@ -1420,6 +1497,13 @@
     "lastPrice": 46799,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "5008370": {
+    "appId": 5008370,
+    "name": "Pokermancer",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
   "5015740": {
     "appId": 5015740,
     "name": "Sooooooooooo: Tendang Bokongnya!",
@@ -1427,12 +1511,26 @@
     "lastPrice": 46799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5020100": {
+    "appId": 5020100,
+    "name": "Tiny Industry",
+    "lastDiscountPercent": 25,
+    "lastPrice": 50249,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
   "5020760": {
     "appId": 5020760,
     "name": "Kitchen Tidy",
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5026980": {
+    "appId": 5026980,
+    "name": "My Snake Likes Apples",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "5044520": {
     "appId": 5044520,
@@ -1700,6 +1798,13 @@
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5189130": {
+    "appId": 5189130,
+    "name": "Gooner Theft Auto Sex",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
   "5190480": {
     "appId": 5190480,
     "name": "装B之王",
@@ -1734,6 +1839,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 24299,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5219760": {
+    "appId": 5219760,
+    "name": "Toñita",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
   },
   "5221760": {
     "appId": 5221760,
@@ -1924,6 +2036,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5343300": {
+    "appId": 5343300,
+    "name": "The Last Curator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 161099,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
   "5346510": {
     "appId": 5346510,
     "name": "Gantry VR",
@@ -1987,6 +2106,13 @@
     "lastPrice": 119999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5363310": {
+    "appId": 5363310,
+    "name": "Echoes of Another Sky",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
   "5365460": {
     "appId": 5365460,
     "name": "幸運のイナバ様",
@@ -2042,6 +2168,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 42499,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "5403760": {
+    "appId": 5403760,
+    "name": "OnlyFarms: Tidy Up!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "5405420": {
     "appId": 5405420,
@@ -2211,6 +2344,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5485740": {
+    "appId": 5485740,
+    "name": "Stolen Ballots, Stolen Kisses",
+    "lastDiscountPercent": 40,
+    "lastPrice": 40199,
+    "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
   "5489700": {
     "appId": 5489700,
     "name": "Tapal: AI Desktop Companion",
@@ -2329,6 +2469,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
+  },
+  "5525950": {
+    "appId": 5525950,
+    "name": "EYESIGHT",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "5527800": {
     "appId": 5527800,
@@ -2553,6 +2700,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "5589050": {
+    "appId": 5589050,
+    "name": "ドアを選んでください : 24 HOURS BEHIND THE DOOR",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
   "5589750": {
     "appId": 5589750,
