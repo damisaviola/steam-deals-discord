@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { normalizeSteamDeal, validateSteamResponse, getSteamDeals } from '../src/services/steam.service.js';
+import { normalizeSteamDeal, validateSteamResponse, getSteamDeals, extractGenres, fetchAppGenres, enrichDealsWithGenres } from '../src/services/steam.service.js';
 
 describe('Steam Store Service Tests', () => {
   const originalFetch = globalThis.fetch;
@@ -37,6 +37,7 @@ describe('Steam Store Service Tests', () => {
       expect(normalized.currency).toBe('IDR');
       expect(normalized.imageUrl).toBe('https://shared.akamai.steamstatic.com/header.jpg');
       expect(normalized.storeUrl).toBe('https://store.steampowered.com/app/1326470/');
+      expect(normalized.genres).toEqual([]);
     });
 
     it('should normalize deals with nested price schema (storesearch style)', () => {
@@ -84,7 +85,69 @@ describe('Steam Store Service Tests', () => {
     });
   });
 
-  describe('3. getSteamDeals API Fetching with Mocks', () => {
+  describe('3. Genre Extraction & Enrichment', () => {
+    it('should extract, clean, and deduplicate genre names', () => {
+      const genres = extractGenres({
+        genres: [
+          { id: '1', description: 'Action' },
+          { id: '3', description: 'RPG' },
+          { id: '1', description: 'Action' },
+          { id: '4', description: '  ' }
+        ]
+      });
+
+      expect(genres).toEqual(['Action', 'RPG']);
+      expect(extractGenres({})).toEqual([]);
+      expect(extractGenres(null)).toEqual([]);
+    });
+
+    it('should fetch genres for a single app and degrade gracefully on errors', async () => {
+      globalThis.fetch = vi.fn()
+        .mockResolvedValueOnce({
+          ok: true,
+          status: 200,
+          json: () => Promise.resolve({
+            '1091500': { success: true, data: { genres: [{ description: 'RPG' }] } }
+          })
+        })
+        .mockResolvedValueOnce({
+          ok: false,
+          status: 500,
+          statusText: 'Internal Server Error'
+        });
+
+      await expect(fetchAppGenres(1091500)).resolves.toEqual(['RPG']);
+      await expect(fetchAppGenres(999999)).resolves.toEqual([]);
+    });
+
+    it('should enrich multiple deals with genres while preserving order', async () => {
+      globalThis.fetch = vi.fn().mockImplementation((url) => {
+        const appId = url.match(/appids=(\d+)/)[1];
+        const genre = appId === '1' ? 'Action' : 'RPG';
+        return Promise.resolve({
+          ok: true,
+          status: 200,
+          json: () => Promise.resolve({
+            [appId]: { success: true, data: { genres: [{ description: genre }] } }
+          })
+        });
+      });
+
+      const deals = [
+        { id: 1, name: 'Game A' },
+        { id: 2, name: 'Game B' }
+      ];
+
+      const enriched = await enrichDealsWithGenres(deals, { concurrency: 2 });
+
+      expect(enriched).toEqual([
+        { id: 1, name: 'Game A', genres: ['Action'] },
+        { id: 2, name: 'Game B', genres: ['RPG'] }
+      ]);
+    });
+  });
+
+  describe('4. getSteamDeals API Fetching with Mocks', () => {
     it('should fetch, aggregate, and deduplicate deals from multiple endpoints', async () => {
       const mockCategoryData = {
         specials: {

@@ -4,7 +4,7 @@
  */
 
 import config, { validateConfig } from './config/index.js';
-import { getSteamDeals } from './services/steam.service.js';
+import { getSteamDeals, enrichDealsWithGenres } from './services/steam.service.js';
 import { sendDealsSequentially } from './services/discord.service.js';
 import { loadHistory, saveHistory, evaluateDuplicateDeals, recordNotifiedDeal } from './services/storage.service.js';
 import { filterAndSortDeals } from './utils/filters.js';
@@ -98,7 +98,14 @@ export async function run() {
         stats.sentCount = toNotify.length;
         // In dry run, we don't necessarily need to persist or we can persist if simulated
       } else {
-        const sendResults = await sendDealsSequentially(config.discord.webhookUrl, toNotify, {
+        // Enrich only the deals that will actually be sent to keep API usage low
+        const dealsToSend = await enrichDealsWithGenres(toNotify, {
+          countryCode: config.steam.countryCode,
+          language: config.steam.language,
+          timeoutMs: config.steam.timeoutMs
+        });
+
+        const sendResults = await sendDealsSequentially(config.discord.webhookUrl, dealsToSend, {
           username: config.discord.username,
           avatarUrl: config.discord.avatarUrl,
           embedColor: config.discord.embedColor,

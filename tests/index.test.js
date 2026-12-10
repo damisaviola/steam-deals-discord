@@ -18,6 +18,9 @@ describe('Main Application Orchestration & Logger Tests', () => {
     config.storage.path = testStoragePath;
     fs.writeFileSync(testStoragePath, '{}', 'utf-8');
     vi.restoreAllMocks();
+    vi.spyOn(steamService, 'enrichDealsWithGenres').mockImplementation(
+      async deals => deals.map(deal => ({ ...deal, genres: ['Action'] }))
+    );
   });
 
   afterEach(() => {

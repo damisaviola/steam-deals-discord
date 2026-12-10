@@ -16,6 +16,28 @@
 import logger from '../utils/logger.js';
 
 const STEAM_STORE_BASE = 'https://store.steampowered.com/api';
+const STEAM_APP_DETAILS_URL = 'https://store.steampowered.com/api/appdetails';
+
+/**
+ * Extracts a clean list of genre names from a Steam appdetails payload.
+ *
+ * @param {Object} appData - The `data` object returned by Steam appdetails API
+ * @returns {Array<string>} Unique genre names (e.g. ["Action", "RPG"])
+ */
+export function extractGenres(appData) {
+  if (!appData || typeof appData !== 'object') return [];
+
+  const rawGenres = Array.isArray(appData.genres) ? appData.genres : [];
+
+  const names = rawGenres
+    .map(genre => (typeof genre === 'string' ? genre : genre && genre.description))
+    .filter(Boolean)
+    .map(name => String(name).trim())
+    .filter(Boolean);
+
+  // Deduplicate while preserving order
+  return [...new Set(names)];
+}
 
 /**
  * Normalizes a raw Steam item from any Store API endpoint into a standard deal object.
@@ -79,6 +101,7 @@ export function normalizeSteamDeal(raw, currency = 'IDR') {
     currency: raw.currency || (raw.price && raw.price.currency) || currency,
     imageUrl,
     storeUrl,
+    genres: extractGenres(raw),
     discountExpiration: raw.discount_expiration || null
   };
 }
@@ -199,8 +222,92 @@ export async function getSteamDeals({ countryCode = 'ID', language = 'indonesian
   return results;
 }
 
+/**
+ * Fetches genre information for a single Steam app via the appdetails endpoint.
+ * Returns an empty array on any failure so notifications can still be delivered.
+ *
+ * @param {number} appId - Steam App ID
+ * @param {Object} [options]
+ * @param {string} [options.countryCode='ID']
+ * @param {string} [options.language='indonesian']
+ * @param {number} [options.timeoutMs=10000]
+ * @returns {Promise<Array<string>>} Genre names
+ */
+export async function fetchAppGenres(appId, { countryCode = 'ID', language = 'indonesian', timeoutMs = 10000 } = {}) {
+  if (!appId) return [];
+
+  const url = `${STEAM_APP_DETAILS_URL}?appids=${encodeURIComponent(appId)}&cc=${countryCode}&l=${language}`;
+
+  try {
+    const response = await fetch(url, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+        'Accept': 'application/json'
+      },
+      signal: AbortSignal.timeout(timeoutMs)
+    });
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status} ${response.statusText}`);
+    }
+
+    const data = await response.json();
+    const entry = data && data[String(appId)];
+
+    if (!entry || entry.success !== true || !entry.data) {
+      return [];
+    }
+
+    return extractGenres(entry.data);
+  } catch (err) {
+    logger.warn(`Failed to fetch genres for app ${appId}: ${err.message}`);
+    return [];
+  }
+}
+
+/**
+ * Enriches deals with genre information fetched from Steam appdetails.
+ * Uses a small concurrency pool to avoid hammering the Steam Store API.
+ *
+ * @param {Array<Object>} deals
+ * @param {Object} [options]
+ * @param {string} [options.countryCode='ID']
+ * @param {string} [options.language='indonesian']
+ * @param {number} [options.timeoutMs=10000]
+ * @param {number} [options.concurrency=4]
+ * @returns {Promise<Array<Object>>} New array of deals including `genres`
+ */
+export async function enrichDealsWithGenres(deals, { countryCode = 'ID', language = 'indonesian', timeoutMs = 10000, concurrency = 4 } = {}) {
+  if (!Array.isArray(deals) || deals.length === 0) {
+    return [];
+  }
+
+  const results = new Array(deals.length);
+  const workerCount = Math.max(1, Math.min(concurrency, deals.length));
+  let nextIndex = 0;
+
+  async function worker() {
+    while (nextIndex < deals.length) {
+      const currentIndex = nextIndex++;
+      const deal = deals[currentIndex];
+      const genres = await fetchAppGenres(deal.id, { countryCode, language, timeoutMs });
+      results[currentIndex] = { ...deal, genres };
+    }
+  }
+
+  await Promise.all(Array.from({ length: workerCount }, () => worker()));
+
+  const enrichedCount = results.filter(deal => deal.genres && deal.genres.length > 0).length;
+  logger.info(`Enriched ${enrichedCount}/${deals.length} deals with genre information.`);
+
+  return results;
+}
+
 export default {
   getSteamDeals,
   normalizeSteamDeal,
-  validateSteamResponse
+  validateSteamResponse,
+  extractGenres,
+  fetchAppGenres,
+  enrichDealsWithGenres
 };

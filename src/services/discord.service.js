@@ -22,6 +22,11 @@ export function buildDealEmbed(deal, { embedColor = '#1B2838' } = {}) {
   const normalPriceStr = formatRupiah(deal.originalPrice);
   const finalPriceStr = formatRupiah(deal.finalPrice);
 
+  const genres = Array.isArray(deal.genres)
+    ? deal.genres.map(genre => String(genre).trim()).filter(Boolean)
+    : [];
+  const genreStr = genres.length > 0 ? genres.join(', ') : 'Tidak diketahui';
+
   const description = [
     '🔥 **STEAM DEAL ALERT**',
     '',
@@ -57,6 +62,11 @@ export function buildDealEmbed(deal, { embedColor = '#1B2838' } = {}) {
         name: '🏷️ Harga Diskon',
         value: `**${finalPriceStr}**`,
         inline: true
+      },
+      {
+        name: '🎮 Genre',
+        value: truncateText(genreStr, 1024),
+        inline: false
       }
     ],
     footer: {

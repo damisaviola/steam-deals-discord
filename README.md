@@ -21,7 +21,10 @@ Steam Store API (IDR)
 [ Deduplikasi Cache ] ─── cek src/storage/deals.json
        │
        ├── Deal lama (harga sama) ──> Skip
-       └── Deal baru / beda harga ──> Discord Webhook (Embed)
+       └── Deal baru / beda harga ──> Enrich Genre (appdetails)
+                                             │
+                                             ▼
+                                      Discord Webhook (Embed)
                                              │
                                              ▼
                                      Update deals.json
@@ -32,6 +35,7 @@ Steam Store API (IDR)
 
 ### Karakteristik Teknis
 - **Sumber Data**: Endpoint resmi Steam Store API (`featuredcategories` & `featured`) dengan parameter `cc=ID&l=indonesian`.
+- **Genre Game**: Setiap game yang akan dikirim diperkaya dengan data genre dari endpoint `appdetails`, lalu ditampilkan pada field **🎮 Genre** di embed Discord. Jika genre tidak tersedia, ditampilkan `Tidak diketahui`.
 - **Parsing Mata Uang**: Menangani subunit harga Steam IDR (skala 100) menjadi nominal Rupiah bulat (`RpXXX.XXX`).
 - **Deduplikasi**: Berbasis hash/key Steam App ID di flat JSON file (`deals.json`). Mencegah notifikasi berulang kecuali terjadi perubahan harga atau persentase diskon.
 - **Resiliensi Jaringan**: Menangani Discord HTTP 429 (rate limit) secara dinamis menggunakan header `retry_after`, serta retry dengan *exponential backoff* pada HTTP 5xx.

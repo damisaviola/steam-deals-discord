@@ -28,7 +28,8 @@ describe('Discord Service Tests', () => {
       originalPrice: 699999,
       finalPrice: 349999,
       imageUrl: 'https://cdn.steam.com/header.jpg',
-      storeUrl: 'https://store.steampowered.com/app/1091500/'
+      storeUrl: 'https://store.steampowered.com/app/1091500/',
+      genres: ['RPG', 'Action']
     };
 
     it('should generate an informative, professional Discord Embed matching requirements', () => {
@@ -48,17 +49,27 @@ describe('Discord Service Tests', () => {
       expect(embed.description).toContain('[LIHAT DI STEAM]');
 
       // Fields checks
-      expect(embed.fields).toHaveLength(3);
+      expect(embed.fields).toHaveLength(4);
       expect(embed.fields[0].name).toContain('Diskon');
       expect(embed.fields[0].value).toContain('50%');
       expect(embed.fields[1].name).toContain('Normal');
       expect(embed.fields[1].value).toContain('Rp699.999');
       expect(embed.fields[2].name).toContain('Diskon');
       expect(embed.fields[2].value).toContain('Rp349.999');
+      expect(embed.fields[3].name).toContain('Genre');
+      expect(embed.fields[3].value).toBe('RPG, Action');
 
       // Footer & Timestamp
       expect(embed.footer.text).toContain('Steam Deals Notification');
       expect(embed.timestamp).toBeDefined();
+    });
+
+    it('should fall back to a placeholder when genre information is missing', () => {
+      const embed = buildDealEmbed({ ...sampleDeal, genres: [] });
+
+      const genreField = embed.fields.find(field => field.name.includes('Genre'));
+      expect(genreField).toBeDefined();
+      expect(genreField.value).toBe('Tidak diketahui');
     });
 
     it('should build webhook payload with allowed_mentions restricted', () => {
