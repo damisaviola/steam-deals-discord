@@ -13,12 +13,26 @@
     "lastPrice": 128999,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "129576": {
+    "appId": 129576,
+    "name": "Dying Light 2: Reloaded Edition",
+    "lastDiscountPercent": 90,
+    "lastPrice": 84900,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "251570": {
     "appId": 251570,
     "name": "7 Days to Die",
     "lastDiscountPercent": 45,
     "lastPrice": 186449,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+  },
+  "275850": {
+    "appId": 275850,
+    "name": "No Man's Sky",
+    "lastDiscountPercent": 60,
+    "lastPrice": 179999,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "367520": {
     "appId": 367520,
@@ -482,6 +496,13 @@
     "lastPrice": 54925,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3251040": {
+    "appId": 3251040,
+    "name": "Penguinstead",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "3284200": {
     "appId": 3284200,
     "name": "Muri: Wildwoods",
@@ -587,6 +608,13 @@
     "lastPrice": 117899,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "3542850": {
+    "appId": 3542850,
+    "name": "ATTENTION DEFICIT - A story about ADHD",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "3552220": {
     "appId": 3552220,
     "name": "Match Shot Chimera",
@@ -661,8 +689,8 @@
     "appId": 3768760,
     "name": "007 First Light",
     "lastDiscountPercent": 50,
-    "lastPrice": 365000,
-    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+    "lastPrice": 420000,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "3784750": {
     "appId": 3784750,
@@ -747,6 +775,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "3880790": {
+    "appId": 3880790,
+    "name": "Tinker's Ascent",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "3884860": {
     "appId": 3884860,
@@ -965,6 +1000,13 @@
     "lastPrice": 30599,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4247170": {
+    "appId": 4247170,
+    "name": "We Need More Nails",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39999,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "4258930": {
     "appId": 4258930,
     "name": "Modified Girl Eurie!",
@@ -1006,6 +1048,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "4334290": {
+    "appId": 4334290,
+    "name": "SURVIVOR 01",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "4334960": {
     "appId": 4334960,
@@ -1077,6 +1126,27 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4434550": {
+    "appId": 4434550,
+    "name": "GAME CHAT TRANSLATOR",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "4436130": {
+    "appId": 4436130,
+    "name": "Protect the President",
+    "lastDiscountPercent": 24,
+    "lastPrice": 75999,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "4452700": {
+    "appId": 4452700,
+    "name": "STAGE TOUR",
+    "lastDiscountPercent": 10,
+    "lastPrice": 384300,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "4452870": {
     "appId": 4452870,
     "name": "Harukuru. - Spring has come true?",
@@ -1104,6 +1174,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 99449,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4484810": {
+    "appId": 4484810,
+    "name": "Winter Whiskers",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "4504970": {
     "appId": 4504970,
@@ -1160,6 +1237,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4599200": {
+    "appId": 4599200,
+    "name": "The Terminal God",
+    "lastDiscountPercent": 20,
+    "lastPrice": 42892,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "4605230": {
     "appId": 4605230,
@@ -1658,6 +1742,20 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5056230": {
+    "appId": 5056230,
+    "name": "AFTERMATH: Bunker Trader",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "5062650": {
+    "appId": 5062650,
+    "name": "Crumbs",
+    "lastDiscountPercent": 20,
+    "lastPrice": 16052,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "5066010": {
     "appId": 5066010,
     "name": "Here Comes the Horde",
@@ -1692,6 +1790,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 76949,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5087400": {
+    "appId": 5087400,
+    "name": "Colony on the Run",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "5091700": {
     "appId": 5091700,
@@ -1875,6 +1980,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5176610": {
+    "appId": 5176610,
+    "name": "Ultracapitalism",
+    "lastDiscountPercent": 40,
+    "lastPrice": 104999,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "5176820": {
     "appId": 5176820,
     "name": "DEAD TIME",
@@ -1930,6 +2042,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 42499,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5209580": {
+    "appId": 5209580,
+    "name": "Raftcraft",
+    "lastDiscountPercent": 10,
+    "lastPrice": 38699,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "5213840": {
     "appId": 5213840,
@@ -2260,6 +2379,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5393780": {
+    "appId": 5393780,
+    "name": "Devil inc.",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
   "5403010": {
     "appId": 5403010,
     "name": "魔塔",
@@ -2497,6 +2623,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5495940": {
+    "appId": 5495940,
+    "name": "White Line North: Dog Sled Racing",
+    "lastDiscountPercent": 10,
+    "lastPrice": 161099,
+    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
   "5498250": {
     "appId": 5498250,
