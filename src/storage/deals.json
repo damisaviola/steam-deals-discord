@@ -41,6 +41,13 @@
     "lastPrice": 179999,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "361420": {
+    "appId": 361420,
+    "name": "ASTRONEER",
+    "lastDiscountPercent": 90,
+    "lastPrice": 24599,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "367520": {
     "appId": 367520,
     "name": "Hollow Knight",
@@ -685,12 +692,33 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "3551950": {
+    "appId": 3551950,
+    "name": "Tribes",
+    "lastDiscountPercent": 15,
+    "lastPrice": 77349,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "3552220": {
     "appId": 3552220,
     "name": "Match Shot Chimera",
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "3578080": {
+    "appId": 3578080,
+    "name": "Wee Boats",
+    "lastDiscountPercent": 30,
+    "lastPrice": 13649,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "3591010": {
+    "appId": 3591010,
+    "name": "Sea Drillers",
+    "lastDiscountPercent": 10,
+    "lastPrice": 145799,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "3601810": {
     "appId": 3601810,
@@ -852,6 +880,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 81899,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "3867520": {
+    "appId": 3867520,
+    "name": "Frozen Feathers",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "3877860": {
     "appId": 3877860,
@@ -1511,6 +1546,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4750590": {
+    "appId": 4750590,
+    "name": "On the Green: Endless Golf",
+    "lastDiscountPercent": 15,
+    "lastPrice": 101999,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "4763810": {
     "appId": 4763810,
     "name": "Used Car Dealer Simulator",
@@ -1651,6 +1693,13 @@
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "4873130": {
+    "appId": 4873130,
+    "name": "MMOS: MMO Simulator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "4874970": {
     "appId": 4874970,
     "name": "Deck Forge",
@@ -1783,6 +1832,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 149399,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "4974360": {
+    "appId": 4974360,
+    "name": "PYR",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "4980420": {
     "appId": 4980420,
@@ -2162,6 +2218,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5140630": {
+    "appId": 5140630,
+    "name": "Over The Gnome!",
+    "lastDiscountPercent": 30,
+    "lastPrice": 47249,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "5146440": {
     "appId": 5146440,
     "name": "Solitaire & Cheats",
@@ -2175,6 +2238,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 115199,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5148610": {
+    "appId": 5148610,
+    "name": "Drums & Steel",
+    "lastDiscountPercent": 30,
+    "lastPrice": 47249,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "5149680": {
+    "appId": 5149680,
+    "name": "Kiosco Simulator",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79912,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "5149950": {
     "appId": 5149950,
@@ -2273,6 +2350,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "5203100": {
+    "appId": 5203100,
+    "name": "boxBox:Together!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44549,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "5207770": {
     "appId": 5207770,
@@ -2617,6 +2701,13 @@
     "lastPrice": 123199,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "5370690": {
+    "appId": 5370690,
+    "name": "Keep Evading",
+    "lastDiscountPercent": 10,
+    "lastPrice": 18449,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "5377410": {
     "appId": 5377410,
     "name": "King Dies Rich",
@@ -2651,6 +2742,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5387340": {
+    "appId": 5387340,
+    "name": "Seasonal Reset: Christmas Edition",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "5391090": {
     "appId": 5391090,
@@ -2785,6 +2883,13 @@
     "lastPrice": 43549,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5450140": {
+    "appId": 5450140,
+    "name": "Stock Car Classics: Championship Season",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "5451750": {
     "appId": 5451750,
     "name": "Urai Tali",
@@ -2855,6 +2960,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5478190": {
+    "appId": 5478190,
+    "name": "DeCube",
+    "lastDiscountPercent": 10,
+    "lastPrice": 49499,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "5478910": {
     "appId": 5478910,
     "name": "UNKNOWN PASSENGER 47",
@@ -2896,6 +3008,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "5490890": {
+    "appId": 5490890,
+    "name": "MicroRacers: RC Multiplayer",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "5491610": {
     "appId": 5491610,
@@ -3233,6 +3352,13 @@
     "lastPrice": 44879,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5569590": {
+    "appId": 5569590,
+    "name": "Video Haven Saturday: Tidy Up the Video Store",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
   "5570670": {
     "appId": 5570670,
     "name": "SUNSWORN",
@@ -3302,6 +3428,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "5586370": {
+    "appId": 5586370,
+    "name": "Strange Plains",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "5586820": {
     "appId": 5586820,
@@ -3449,6 +3582,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5613250": {
+    "appId": 5613250,
+    "name": "Surviveroids",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "5613670": {
+    "appId": 5613670,
+    "name": "BLACKSITE SHIFT",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
   "5615060": {
     "appId": 5615060,
