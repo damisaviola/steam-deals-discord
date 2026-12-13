@@ -258,6 +258,13 @@
     "lastPrice": 299500,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "1925530": {
+    "appId": 1925530,
+    "name": "Medusa Frontier",
+    "lastDiscountPercent": 50,
+    "lastPrice": 10249,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "1970220": {
     "appId": 1970220,
     "name": "Walk Hero",
@@ -524,6 +531,13 @@
     "lastPrice": 224999,
     "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
   },
+  "3079720": {
+    "appId": 3079720,
+    "name": "Wonderful Handhelds",
+    "lastDiscountPercent": 40,
+    "lastPrice": 17999,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "3099830": {
     "appId": 3099830,
     "name": "Darkest Darkness",
@@ -656,6 +670,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 115199,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "3447230": {
+    "appId": 3447230,
+    "name": "A Long Journey",
+    "lastDiscountPercent": 12,
+    "lastPrice": 80079,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "3447280": {
     "appId": 3447280,
@@ -923,6 +944,13 @@
     "lastPrice": 171999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3900700": {
+    "appId": 3900700,
+    "name": "Noël macabre",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "3904080": {
     "appId": 3904080,
     "name": "Fishing Tales: Neko's Journey",
@@ -1027,6 +1055,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4059810": {
+    "appId": 4059810,
+    "name": "OKEverything: Realm of Humanity",
+    "lastDiscountPercent": 20,
+    "lastPrice": 72799,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "4066570": {
     "appId": 4066570,
@@ -1286,6 +1321,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 44999,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "4377090": {
+    "appId": 4377090,
+    "name": "Fiery Queen of Ruins Carriage",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "4406990": {
     "appId": 4406990,
@@ -1658,6 +1700,13 @@
     "lastPrice": 80324,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4821930": {
+    "appId": 4821930,
+    "name": "Toxic Dating Simulator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "4822910": {
     "appId": 4822910,
     "name": "H.I.V.E. UNIT",
@@ -1812,6 +1861,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4907220": {
+    "appId": 4907220,
+    "name": "Fall Off Reach",
+    "lastDiscountPercent": 25,
+    "lastPrice": 70874,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "4922070": {
     "appId": 4922070,
     "name": "查无此人",
@@ -1832,6 +1888,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 28899,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "4924040": {
+    "appId": 4924040,
+    "name": "Professor & Reporter Bow to Me",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "4931020": {
     "appId": 4931020,
@@ -2484,6 +2547,13 @@
     "lastPrice": 17424,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "5193510": {
+    "appId": 5193510,
+    "name": "麻将：百相牌",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "5195050": {
     "appId": 5195050,
     "name": "Stack Inspector",
@@ -2771,6 +2841,13 @@
     "lastPrice": 57000,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "5339480": {
+    "appId": 5339480,
+    "name": "Terra Machina",
+    "lastDiscountPercent": 20,
+    "lastPrice": 46799,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "5341170": {
     "appId": 5341170,
     "name": "Tricolore: Learn French",
@@ -2791,6 +2868,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 161099,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
+  "5343420": {
+    "appId": 5343420,
+    "name": "Iron & Arrow",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "5346510": {
     "appId": 5346510,
@@ -2938,6 +3022,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5384430": {
+    "appId": 5384430,
+    "name": "Light Hunters: Journey",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42074,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "5387340": {
     "appId": 5387340,
@@ -3352,6 +3443,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5521210": {
+    "appId": 5521210,
+    "name": "Tiny Patch",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44323,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "5522780": {
     "appId": 5522780,
     "name": "Pistara",
@@ -3471,6 +3569,13 @@
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "5540650": {
+    "appId": 5540650,
+    "name": "Radio Fox Hunt",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
   "5541720": {
     "appId": 5541720,
     "name": "Gutter Scrap",
@@ -3554,6 +3659,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5557100": {
+    "appId": 5557100,
+    "name": "フィルネティアの魔法雑貨店",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
   "5558520": {
     "appId": 5558520,
