@@ -139,6 +139,13 @@
     "lastPrice": 209999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "1149460": {
+    "appId": 1149460,
+    "name": "ICARUS",
+    "lastDiscountPercent": 90,
+    "lastPrice": 30799,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "1150220": {
     "appId": 1150220,
     "name": "Dying Light 2: Stay Human Digital Extras Edition",
@@ -209,6 +216,13 @@
     "lastPrice": 138749,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "1623730": {
+    "appId": 1623730,
+    "name": "Palworld",
+    "lastDiscountPercent": 30,
+    "lastPrice": 172199,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "1624417": {
     "appId": 1624417,
     "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
@@ -271,6 +285,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 42499,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "2000530": {
+    "appId": 2000530,
+    "name": "Terminal Madness - Revelations",
+    "lastDiscountPercent": 25,
+    "lastPrice": 71999,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "2001120": {
     "appId": 2001120,
@@ -398,6 +419,13 @@
     "lastPrice": 25499,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
   },
+  "2585860": {
+    "appId": 2585860,
+    "name": "Ruins To Fortress",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "2638890": {
     "appId": 2638890,
     "name": "Onimusha: Way of the Sword",
@@ -502,6 +530,13 @@
     "lastDiscountPercent": 72,
     "lastPrice": 281120,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "2951440": {
+    "appId": 2951440,
+    "name": "Retro Rail: Japan!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "2971390": {
     "appId": 2971390,
@@ -741,12 +776,26 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "3561090": {
+    "appId": 3561090,
+    "name": "與色情漫畫家的同居生活",
+    "lastDiscountPercent": 10,
+    "lastPrice": 93599,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "3578080": {
     "appId": 3578080,
     "name": "Wee Boats",
     "lastDiscountPercent": 30,
     "lastPrice": 13649,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "3585490": {
+    "appId": 3585490,
+    "name": "Standard Procedures",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "3591010": {
     "appId": 3591010,
@@ -810,6 +859,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 72799,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "3702190": {
+    "appId": 3702190,
+    "name": "夺回公主",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "3714450": {
     "appId": 3714450,
@@ -958,6 +1014,13 @@
     "lastPrice": 171999,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3885770": {
+    "appId": 3885770,
+    "name": "Darkphobia",
+    "lastDiscountPercent": 15,
+    "lastPrice": 88399,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "3900700": {
     "appId": 3900700,
     "name": "Noël macabre",
@@ -999,6 +1062,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53999,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "3963060": {
+    "appId": 3963060,
+    "name": "Celestial Lumina",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "3971340": {
     "appId": 3971340,
@@ -1812,6 +1882,13 @@
     "lastPrice": 65449,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "4864570": {
+    "appId": 4864570,
+    "name": "Dakota Keys and the Secret of the Ancients",
+    "lastDiscountPercent": 10,
+    "lastPrice": 158399,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "4867690": {
     "appId": 4867690,
     "name": "哐哐开宝箱",
@@ -1881,6 +1958,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 139499,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "4893850": {
+    "appId": 4893850,
+    "name": "The Serena Villa Files",
+    "lastDiscountPercent": 10,
+    "lastPrice": 157499,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "4898730": {
     "appId": 4898730,
@@ -2322,6 +2406,13 @@
     "lastDiscountPercent": 34,
     "lastPrice": 23099,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5093720": {
+    "appId": 5093720,
+    "name": "BATTLE HAREM",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "5093800": {
     "appId": 5093800,
@@ -2847,6 +2938,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 38249,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5307120": {
+    "appId": 5307120,
+    "name": "A Place for Hue",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "5307180": {
     "appId": 5307180,
@@ -3401,6 +3499,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5482890": {
+    "appId": 5482890,
+    "name": "Node Wars",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39398,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "5484940": {
     "appId": 5484940,
     "name": "World League Football",
@@ -3947,6 +4052,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5588160": {
+    "appId": 5588160,
+    "name": "One Twisted Boxing Day",
+    "lastDiscountPercent": 35,
+    "lastPrice": 22749,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "5588680": {
     "appId": 5588680,
     "name": "弱者男性を救え Case.1 早瀬さくら",
@@ -3988,6 +4100,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5593450": {
+    "appId": 5593450,
+    "name": "DAN DAN THE TIER LIST TOGETHER!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "5595650": {
     "appId": 5595650,
@@ -4066,6 +4185,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "5606700": {
+    "appId": 5606700,
+    "name": "The Sky Demon: Christmas Edition",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
   "5606970": {
     "appId": 5606970,
     "name": "We Have a Robot Problem",
@@ -4107,6 +4233,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "5614080": {
+    "appId": 5614080,
+    "name": "Mirrored Realms: Grotwin Shores Awakenings",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
   "5614760": {
     "appId": 5614760,
