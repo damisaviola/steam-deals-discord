@@ -202,6 +202,13 @@
     "lastPrice": 95800,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "1459800": {
+    "appId": 1459800,
+    "name": "Fakutori",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "1462040": {
     "appId": 1462040,
     "name": "FINAL FANTASY VII REMAKE INTERGRADE",
@@ -1567,6 +1574,13 @@
     "lastPrice": 78599,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "4458000": {
+    "appId": 4458000,
+    "name": "Pull It Together",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "4459420": {
     "appId": 4459420,
     "name": "Moonlight Cornelia",
@@ -1930,6 +1944,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50999,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
+  },
+  "4836000": {
+    "appId": 4836000,
+    "name": "30 Days: The Last Melody",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
   "4839700": {
     "appId": 4839700,
@@ -2477,6 +2498,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5068550": {
+    "appId": 5068550,
+    "name": "Egg Rush",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5069320": {
     "appId": 5069320,
     "name": "Portrise Idle",
@@ -2791,6 +2819,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 70549,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5169450": {
+    "appId": 5169450,
+    "name": "Hexwell",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
   "5172630": {
     "appId": 5172630,
@@ -3163,6 +3198,13 @@
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "5337690": {
+    "appId": 5337690,
+    "name": "Tiny Airline",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53999,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5338610": {
     "appId": 5338610,
     "name": "Geostrategy",
@@ -3387,6 +3429,13 @@
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "5400270": {
+    "appId": 5400270,
+    "name": "Inquisitio",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5403010": {
     "appId": 5403010,
     "name": "魔塔",
@@ -3428,6 +3477,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
+  },
+  "5415440": {
+    "appId": 5415440,
+    "name": "Pelatih Bidik Gadis Gotik - Aim Trainer",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
   "5416700": {
     "appId": 5416700,
@@ -3772,6 +3828,13 @@
     "lastPrice": 161099,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "5496730": {
+    "appId": 5496730,
+    "name": "Streets Ahead: City Builder",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5498250": {
     "appId": 5498250,
     "name": "SALVOR TOWER DEFENSE",
@@ -3989,6 +4052,13 @@
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "5538640": {
+    "appId": 5538640,
+    "name": "Doujin Shop Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 121599,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5538840": {
     "appId": 5538840,
     "name": "ButtonBox",
@@ -4192,6 +4262,13 @@
     "lastPrice": 38349,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
+  "5575920": {
+    "appId": 5575920,
+    "name": "One More Pop",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5577120": {
     "appId": 5577120,
     "name": "Coaches Box 27",
@@ -4303,6 +4380,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
+  "5589520": {
+    "appId": 5589520,
+    "name": "50 Trillion Grains Of Sand",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
   "5589750": {
     "appId": 5589750,
@@ -4451,6 +4535,13 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "5609150": {
+    "appId": 5609150,
+    "name": "Earth-ish",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5612110": {
     "appId": 5612110,
     "name": "Night of the Yokai",
@@ -4563,6 +4654,20 @@
     "lastPrice": 41999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5625810": {
+    "appId": 5625810,
+    "name": "Import Bees",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
+  "5628850": {
+    "appId": 5628850,
+    "name": "The Misprint: One in a Million Words",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5630370": {
     "appId": 5630370,
     "name": "Cozy Critter Empire",
@@ -4598,6 +4703,13 @@
     "lastPrice": 50249,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
+  "5648760": {
+    "appId": 5648760,
+    "name": "Rival Squirrels",
+    "lastDiscountPercent": 40,
+    "lastPrice": 35399,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
   "5648870": {
     "appId": 5648870,
     "name": "HOLE.",
@@ -4611,6 +4723,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 14046,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5655280": {
+    "appId": 5655280,
+    "name": "Christmas Gingerbread Cookie Shop",
+    "lastDiscountPercent": 19,
+    "lastPrice": 47747,
+    "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
   "5657410": {
     "appId": 5657410,
