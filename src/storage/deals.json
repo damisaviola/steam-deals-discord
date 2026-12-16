@@ -468,6 +468,13 @@
     "lastPrice": 42749,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "2845310": {
+    "appId": 2845310,
+    "name": "Hoodies Squad: Alcoholypse",
+    "lastDiscountPercent": 29,
+    "lastPrice": 119279,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "2849750": {
     "appId": 2849750,
     "name": "KILLDOZER SIMULATOR",
@@ -586,6 +593,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 52499,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
+  },
+  "3137010": {
+    "appId": 3137010,
+    "name": "Meat Engine",
+    "lastDiscountPercent": 10,
+    "lastPrice": 76949,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "3156770": {
     "appId": 3156770,
@@ -1231,6 +1245,13 @@
     "lastPrice": 93599,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "4134240": {
+    "appId": 4134240,
+    "name": "NIGHTFALL SURGE",
+    "lastDiscountPercent": 30,
+    "lastPrice": 41299,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "4139890": {
     "appId": 4139890,
     "name": "TROLLHEIM: GNOMES",
@@ -1686,6 +1707,13 @@
     "lastPrice": 44549,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "4631260": {
+    "appId": 4631260,
+    "name": "Slay the GoblinZ",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42074,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "4631410": {
     "appId": 4631410,
     "name": "Long Rescue",
@@ -1902,6 +1930,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50999,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
+  },
+  "4839700": {
+    "appId": 4839700,
+    "name": "100 Raft Cats",
+    "lastDiscountPercent": 10,
+    "lastPrice": 18449,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "4843140": {
     "appId": 4843140,
@@ -2344,6 +2379,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "5037940": {
+    "appId": 5037940,
+    "name": "Linked Wheels",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35549,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "5044520": {
     "appId": 5044520,
     "name": "Sea Beast Odyssey",
@@ -2518,6 +2560,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
+  },
+  "5099420": {
+    "appId": 5099420,
+    "name": "THE FIRST ZOMBIE",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "5100200": {
     "appId": 5100200,
@@ -3401,6 +3450,20 @@
     "lastPrice": 115199,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5418200": {
+    "appId": 5418200,
+    "name": "なら☆こい　〜古代人なれど恋したひ〜",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5418500": {
+    "appId": 5418500,
+    "name": "Kingdom Cometh",
+    "lastDiscountPercent": 15,
+    "lastPrice": 101999,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "5420410": {
     "appId": 5420410,
     "name": "Lebamap",
@@ -3498,6 +3561,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 23999,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "5455430": {
+    "appId": 5455430,
+    "name": "Let It Snow",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "5456880": {
     "appId": 5456880,
@@ -3653,6 +3723,13 @@
     "lastPrice": 55799,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "5491580": {
+    "appId": 5491580,
+    "name": "Oink & Coin",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33147,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "5491610": {
     "appId": 5491610,
     "name": "Cat Chaos: Tidy Up!",
@@ -3785,6 +3862,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 44323,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
+  "5522120": {
+    "appId": 5522120,
+    "name": "Bumper Face",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "5522780": {
     "appId": 5522780,
@@ -4094,6 +4178,20 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-12T12:58:48.523Z"
   },
+  "5574450": {
+    "appId": 5574450,
+    "name": "Cozy Holiday 2",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5574720": {
+    "appId": 5574720,
+    "name": "Church Tycoon",
+    "lastDiscountPercent": 35,
+    "lastPrice": 38349,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "5577120": {
     "appId": 5577120,
     "name": "Coaches Box 27",
@@ -4226,6 +4324,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
+  "5590910": {
+    "appId": 5590910,
+    "name": "Car Showroom Rush: Tidy Up Together",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "5591240": {
     "appId": 5591240,
@@ -4465,12 +4570,33 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "5631190": {
+    "appId": 5631190,
+    "name": "La bibliothèque d’Eastenberg",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5638870": {
+    "appId": 5638870,
+    "name": "Tinsel Gang: Spruce It Up!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
   "5643690": {
     "appId": 5643690,
     "name": "Quickdrive",
     "lastDiscountPercent": 30,
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5644030": {
+    "appId": 5644030,
+    "name": "Tontics: Gallery Heist",
+    "lastDiscountPercent": 25,
+    "lastPrice": 50249,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
   "5648870": {
     "appId": 5648870,
@@ -4485,5 +4611,12 @@
     "lastDiscountPercent": 40,
     "lastPrice": 14046,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5657410": {
+    "appId": 5657410,
+    "name": "SoundBound",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   }
 }
