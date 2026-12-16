@@ -440,6 +440,13 @@
     "lastPrice": 291600,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "2711210": {
+    "appId": 2711210,
+    "name": "Mind Keeper",
+    "lastDiscountPercent": 40,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "2732480": {
     "appId": 2732480,
     "name": "Emery Hearts",
@@ -600,6 +607,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 237915,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "3216520": {
+    "appId": 3216520,
+    "name": "Sandcastle",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "3224600": {
     "appId": 3224600,
@@ -1287,6 +1301,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4225720": {
+    "appId": 4225720,
+    "name": "O My Cozy",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "4226410": {
     "appId": 4226410,
     "name": "Velthurin",
@@ -1336,6 +1357,13 @@
     "lastPrice": 63275,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4281530": {
+    "appId": 4281530,
+    "name": "The Village Rises",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "4294030": {
     "appId": 4294030,
     "name": "Tavernia",
@@ -1363,6 +1391,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "4327690": {
+    "appId": 4327690,
+    "name": "How to Train Your Spirit: The Exorcism of a Busty Ghost",
+    "lastDiscountPercent": 10,
+    "lastPrice": 136799,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "4334290": {
     "appId": 4334290,
@@ -1419,6 +1454,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
+  "4382360": {
+    "appId": 4382360,
+    "name": "Lucky Sip",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "4406990": {
     "appId": 4406990,
@@ -1721,6 +1763,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4714190": {
+    "appId": 4714190,
+    "name": "Lucha Pop!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "4738100": {
     "appId": 4738100,
     "name": "10 Million Pixels",
@@ -1756,6 +1805,13 @@
     "lastPrice": 101999,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
+  "4754300": {
+    "appId": 4754300,
+    "name": "SZKELETAL: Kelaparan Kentang Estrogen Dracul",
+    "lastDiscountPercent": 30,
+    "lastPrice": 66500,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "4763810": {
     "appId": 4763810,
     "name": "Used Car Dealer Simulator",
@@ -1776,6 +1832,13 @@
     "lastDiscountPercent": 33,
     "lastPrice": 90449,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4788370": {
+    "appId": 4788370,
+    "name": "TypeSlingers",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "4793350": {
     "appId": 4793350,
@@ -1818,6 +1881,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "4826100": {
+    "appId": 4826100,
+    "name": "Bakery Simulator Online",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "4826880": {
     "appId": 4826880,
@@ -1916,6 +1986,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "4873010": {
+    "appId": 4873010,
+    "name": "Together in Pieces: Jigsaw Puzzles",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "4873130": {
     "appId": 4873130,
@@ -2098,6 +2175,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 149399,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "4967630": {
+    "appId": 4967630,
+    "name": "Starfall Samurai",
+    "lastDiscountPercent": 20,
+    "lastPrice": 43999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "4969780": {
     "appId": 4969780,
@@ -2659,6 +2743,13 @@
     "lastPrice": 70549,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
   },
+  "5172630": {
+    "appId": 5172630,
+    "name": "PROJECT SENA",
+    "lastDiscountPercent": 20,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "5176050": {
     "appId": 5176050,
     "name": "Tavern: Tidy Up",
@@ -2925,6 +3016,13 @@
     "lastPrice": 61200,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "5303410": {
+    "appId": 5303410,
+    "name": "Freeway Fever",
+    "lastDiscountPercent": 10,
+    "lastPrice": 100799,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "5306540": {
     "appId": 5306540,
     "name": "Groundwork Simulator",
@@ -2980,6 +3078,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 9899,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5317130": {
+    "appId": 5317130,
+    "name": "Panic at the Pole",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "5320000": {
     "appId": 5320000,
@@ -3246,6 +3351,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
+  "5403890": {
+    "appId": 5403890,
+    "name": "Campfire Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "5405420": {
     "appId": 5405420,
@@ -3611,6 +3723,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "5507400": {
+    "appId": 5507400,
+    "name": "Rocket Lamps",
+    "lastDiscountPercent": 25,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
   "5507760": {
     "appId": 5507760,
     "name": "Tonari Days: Your Desktop Companion",
@@ -3785,6 +3904,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5538840": {
+    "appId": 5538840,
+    "name": "ButtonBox",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "5540650": {
     "appId": 5540650,
@@ -3995,6 +4121,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 20999,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "5580470": {
+    "appId": 5580470,
+    "name": "Touhou Chihaya Battle Festival",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
   "5582130": {
     "appId": 5582130,
