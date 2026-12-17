@@ -16,9 +16,9 @@
   "108600": {
     "appId": 108600,
     "name": "Project Zomboid",
-    "lastDiscountPercent": 40,
-    "lastPrice": 128999,
-    "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+    "lastDiscountPercent": 33,
+    "lastPrice": 144049,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "129576": {
     "appId": 129576,
@@ -104,6 +104,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "814380": {
+    "appId": 814380,
+    "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+    "lastDiscountPercent": 50,
+    "lastPrice": 445500,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "857650": {
     "appId": 857650,
     "name": "Trebuchet Hold’em",
@@ -128,9 +135,9 @@
   "1086940": {
     "appId": 1086940,
     "name": "Baldur's Gate 3",
-    "lastDiscountPercent": 30,
-    "lastPrice": 489999,
-    "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+    "lastDiscountPercent": 35,
+    "lastPrice": 454999,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "1091500": {
     "appId": 1091500,
@@ -173,6 +180,13 @@
     "lastDiscountPercent": 90,
     "lastPrice": 39900,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "1245620": {
+    "appId": 1245620,
+    "name": "ELDEN RING",
+    "lastDiscountPercent": 35,
+    "lastPrice": 389350,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "1304930": {
     "appId": 1304930,
@@ -384,6 +398,20 @@
     "lastPrice": 629300,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "2358720": {
+    "appId": 2358720,
+    "name": "Black Myth: Wukong",
+    "lastDiscountPercent": 30,
+    "lastPrice": 489999,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "2406770": {
+    "appId": 2406770,
+    "name": "Bodycam",
+    "lastDiscountPercent": 25,
+    "lastPrice": 213749,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "2464880": {
     "appId": 2464880,
     "name": "Terracards",
@@ -475,6 +503,13 @@
     "lastPrice": 42749,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "2826540": {
+    "appId": 2826540,
+    "name": "Invaders Tower Defense Online",
+    "lastDiscountPercent": 75,
+    "lastPrice": 7249,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "2845310": {
     "appId": 2845310,
     "name": "Hoodies Squad: Alcoholypse",
@@ -488,6 +523,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 44999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "2868840": {
+    "appId": 2868840,
+    "name": "Slay the Spire 2",
+    "lastDiscountPercent": 20,
+    "lastPrice": 168800,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "2870790": {
     "appId": 2870790,
@@ -1287,6 +1329,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "4145560": {
+    "appId": 4145560,
+    "name": "Five Nights at Blackjack's",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "4145840": {
     "appId": 4145840,
     "name": "Her in the Abyss",
@@ -1567,6 +1616,13 @@
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "4430290": {
+    "appId": 4430290,
+    "name": "Mudheim",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "4434550": {
     "appId": 4434550,
     "name": "GAME CHAT TRANSLATOR",
@@ -1668,9 +1724,9 @@
   "4530370": {
     "appId": 4530370,
     "name": "Football Manager 27",
-    "lastDiscountPercent": 10,
-    "lastPrice": 585000,
-    "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+    "lastDiscountPercent": 20,
+    "lastPrice": 520000,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "4547820": {
     "appId": 4547820,
@@ -2022,6 +2078,13 @@
     "lastPrice": 80324,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4849900": {
+    "appId": 4849900,
+    "name": "Whenster",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "4854120": {
     "appId": 4854120,
     "name": "Ski Lines: Trail Map",
@@ -2120,6 +2183,13 @@
     "lastPrice": 128699,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
   },
+  "4877120": {
+    "appId": 4877120,
+    "name": "AJ's Anomaly",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "4882300": {
     "appId": 4882300,
     "name": "ChannelVR",
@@ -2168,6 +2238,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 70874,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
+  "4909910": {
+    "appId": 4909910,
+    "name": "Monotony Idle",
+    "lastDiscountPercent": 50,
+    "lastPrice": 14999,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "4916510": {
     "appId": 4916510,
@@ -2336,6 +2413,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 43874,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "4989850": {
+    "appId": 4989850,
+    "name": "不一样的合成：生生不息 Genesis: From Water to Stars",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "4990940": {
     "appId": 4990940,
@@ -2659,6 +2743,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
   },
+  "5099290": {
+    "appId": 5099290,
+    "name": "Dub Night Live",
+    "lastDiscountPercent": 25,
+    "lastPrice": 22499,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5099420": {
     "appId": 5099420,
     "name": "THE FIRST ZOMBIE",
@@ -2960,6 +3051,13 @@
     "lastPrice": 17424,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "5190820": {
+    "appId": 5190820,
+    "name": "Sticker Chaos",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5193510": {
     "appId": 5193510,
     "name": "麻将：百相牌",
@@ -3149,6 +3247,13 @@
     "lastPrice": 85049,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
   },
+  "5277580": {
+    "appId": 5277580,
+    "name": "The Nugget",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5278970": {
     "appId": 5278970,
     "name": "Sketchy Warfare",
@@ -3190,6 +3295,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 74699,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5293250": {
+    "appId": 5293250,
+    "name": "Sweet Figurine",
+    "lastDiscountPercent": 10,
+    "lastPrice": 8999,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "5301730": {
     "appId": 5301730,
@@ -3344,6 +3456,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
+  "5346440": {
+    "appId": 5346440,
+    "name": "Territory Battle",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "5346510": {
     "appId": 5346510,
@@ -3674,6 +3793,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "5438330": {
+    "appId": 5438330,
+    "name": "Hotel Milgram",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5440850": {
     "appId": 5440850,
     "name": "Motor Park Architect",
@@ -3736,6 +3862,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5455490": {
+    "appId": 5455490,
+    "name": "hold space.",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "5456880": {
     "appId": 5456880,
@@ -4136,6 +4269,13 @@
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5527970": {
+    "appId": 5527970,
+    "name": "POPINTOGETHER",
+    "lastDiscountPercent": 29,
+    "lastPrice": 36209,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5528200": {
     "appId": 5528200,
     "name": "IcerKid",
@@ -4255,6 +4395,13 @@
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
   },
+  "5548340": {
+    "appId": 5548340,
+    "name": "SimRail - The Railway Simulator: Lublin Region",
+    "lastDiscountPercent": 10,
+    "lastPrice": 113685,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5549260": {
     "appId": 5549260,
     "name": "Ten Million Ducks",
@@ -4324,6 +4471,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5562610": {
+    "appId": 5562610,
+    "name": "ちゅきちゅきおおかみさんとうしさん",
+    "lastDiscountPercent": 10,
+    "lastPrice": 167399,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5563200": {
+    "appId": 5563200,
+    "name": "Napoleon at War",
+    "lastDiscountPercent": 10,
+    "lastPrice": 167399,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "5563330": {
     "appId": 5563330,
@@ -4822,6 +4983,13 @@
     "lastPrice": 41999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5623770": {
+    "appId": 5623770,
+    "name": "Doombell Dungeon",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
   "5625810": {
     "appId": 5625810,
     "name": "Import Bees",
@@ -4849,6 +5017,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5631220": {
+    "appId": 5631220,
+    "name": "The Lost Hearts Ball",
+    "lastDiscountPercent": 10,
+    "lastPrice": 167399,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "5636030": {
     "appId": 5636030,
@@ -4933,6 +5108,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5682110": {
+    "appId": 5682110,
+    "name": "Archimedes III: Done with the Wind",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
   "5735060": {
     "appId": 5735060,
