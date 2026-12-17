@@ -601,6 +601,20 @@
     "lastPrice": 52499,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "3109980": {
+    "appId": 3109980,
+    "name": "救命！我被美女XX了！",
+    "lastDiscountPercent": 10,
+    "lastPrice": 81899,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "3113670": {
+    "appId": 3113670,
+    "name": "The Barkeeper",
+    "lastDiscountPercent": 20,
+    "lastPrice": 77600,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
   "3137010": {
     "appId": 3137010,
     "name": "Meat Engine",
@@ -2253,6 +2267,13 @@
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "4948070": {
+    "appId": 4948070,
+    "name": "さくらいろプリズム Beyond the Bloom",
+    "lastDiscountPercent": 10,
+    "lastPrice": 117899,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
   "4951760": {
     "appId": 4951760,
     "name": "Road to FIRE",
@@ -2952,6 +2973,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "5199350": {
+    "appId": 5199350,
+    "name": "Little Hamster: Find and Organize",
+    "lastDiscountPercent": 25,
+    "lastPrice": 69749,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
   "5203100": {
     "appId": 5203100,
@@ -3835,6 +3863,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5482300": {
+    "appId": 5482300,
+    "name": "Emerald Space Courier",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
   "5482890": {
     "appId": 5482890,
     "name": "Node Wars",
@@ -3953,6 +3988,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 44999,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5503480": {
+    "appId": 5503480,
+    "name": "Nine Legion",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
   "5505560": {
     "appId": 5505560,
@@ -4591,6 +4633,13 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5603120": {
+    "appId": 5603120,
+    "name": "Save the North Pole",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
   "5603860": {
     "appId": 5603860,
     "name": "Recently Extinct",
@@ -4738,6 +4787,13 @@
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5622200": {
+    "appId": 5622200,
+    "name": "Sorting Waifu Figures!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
   "5622730": {
     "appId": 5622730,
     "name": "Silent Hunt: Horror Escape",
@@ -4794,6 +4850,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
+  "5636030": {
+    "appId": 5636030,
+    "name": "ぷにぽんドリーム",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
   "5638870": {
     "appId": 5638870,
     "name": "Tinsel Gang: Spruce It Up!",
@@ -4849,5 +4912,33 @@
     "lastDiscountPercent": 20,
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5659190": {
+    "appId": 5659190,
+    "name": "Melon-Gustard",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5663190": {
+    "appId": 5663190,
+    "name": "One Tank Town",
+    "lastDiscountPercent": 39,
+    "lastPrice": 73199,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5663220": {
+    "appId": 5663220,
+    "name": "Rumbleborn",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5735060": {
+    "appId": 5735060,
+    "name": "Auto Supply Simulator",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   }
 }
