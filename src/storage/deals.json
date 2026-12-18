@@ -62,6 +62,13 @@
     "lastPrice": 87956,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "413150": {
+    "appId": 413150,
+    "name": "Stardew Valley",
+    "lastDiscountPercent": 40,
+    "lastPrice": 69599,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "546560": {
     "appId": 546560,
     "name": "Half-Life: Alyx",
@@ -198,9 +205,9 @@
   "1326470": {
     "appId": 1326470,
     "name": "Sons Of The Forest",
-    "lastDiscountPercent": 72,
-    "lastPrice": 68879,
-    "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+    "lastDiscountPercent": 73,
+    "lastPrice": 66419,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "1412913": {
     "appId": 1412913,
@@ -264,6 +271,13 @@
     "lastDiscountPercent": 90,
     "lastPrice": 15299,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
+  },
+  "1737110": {
+    "appId": 1737110,
+    "name": "Endeavor: Rite of Passage",
+    "lastDiscountPercent": 33,
+    "lastPrice": 111219,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "1752080": {
     "appId": 1752080,
@@ -930,6 +944,13 @@
     "lastPrice": 17424,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "3651540": {
+    "appId": 3651540,
+    "name": "Peeping Office Worker",
+    "lastDiscountPercent": 10,
+    "lastPrice": 151199,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "3655100": {
     "appId": 3655100,
     "name": "Worker: 7549",
@@ -978,6 +999,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 157499,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "3718890": {
+    "appId": 3718890,
+    "name": "Chill with You : Lo-Fi Story - Room & Cozy Activities Expansion",
+    "lastDiscountPercent": 10,
+    "lastPrice": 72224,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "3734220": {
     "appId": 3734220,
@@ -1427,6 +1455,13 @@
     "lastPrice": 93599,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "4234730": {
+    "appId": 4234730,
+    "name": "Chuppy Saves the Day",
+    "lastDiscountPercent": 15,
+    "lastPrice": 32299,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "4234750": {
     "appId": 4234750,
     "name": "Kaiju Princess: Super Survivor Showdown",
@@ -1566,6 +1601,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
+  "4381530": {
+    "appId": 4381530,
+    "name": "Space Slinger",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "4382360": {
     "appId": 4382360,
@@ -1910,6 +1952,13 @@
     "lastPrice": 139499,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "4702440": {
+    "appId": 4702440,
+    "name": "Sunder",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "4706050": {
     "appId": 4706050,
     "name": "Heroic Gambit",
@@ -1966,6 +2015,13 @@
     "lastPrice": 66500,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "4757770": {
+    "appId": 4757770,
+    "name": "Anomaly Sweepers",
+    "lastDiscountPercent": 40,
+    "lastPrice": 78599,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "4763810": {
     "appId": 4763810,
     "name": "Used Car Dealer Simulator",
@@ -2021,6 +2077,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 80324,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4820840": {
+    "appId": 4820840,
+    "name": "SudoPop",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "4821930": {
     "appId": 4821930,
@@ -2351,6 +2414,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "4936880": {
+    "appId": 4936880,
+    "name": "Cell-Grinder: APOPTOSIS",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "4937730": {
     "appId": 4937730,
     "name": "Moonlit Journey:  Homestead",
@@ -2645,6 +2715,13 @@
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "5052200": {
+    "appId": 5052200,
+    "name": "Never Stop Climbing",
+    "lastDiscountPercent": 20,
+    "lastPrice": 61599,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5053270": {
     "appId": 5053270,
     "name": "Mithril",
@@ -2735,6 +2812,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 76949,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5085940": {
+    "appId": 5085940,
+    "name": "Blood, Paws & Spears",
+    "lastDiscountPercent": 39,
+    "lastPrice": 45749,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5087400": {
     "appId": 5087400,
@@ -3085,6 +3169,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 80999,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5183150": {
+    "appId": 5183150,
+    "name": "Chronicles of Prozis",
+    "lastDiscountPercent": 30,
+    "lastPrice": 46899,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5183930": {
     "appId": 5183930,
@@ -3674,6 +3765,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5382550": {
+    "appId": 5382550,
+    "name": "Trust No Fruit",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5384430": {
     "appId": 5384430,
     "name": "Light Hunters: Journey",
@@ -3702,12 +3800,26 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5392400": {
+    "appId": 5392400,
+    "name": "HUNGRY MART: Last Pick",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5393780": {
     "appId": 5393780,
     "name": "Devil inc.",
     "lastDiscountPercent": 30,
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "5395260": {
+    "appId": 5395260,
+    "name": "JAPAN BUS SIMULATOR",
+    "lastDiscountPercent": 25,
+    "lastPrice": 215249,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5400270": {
     "appId": 5400270,
@@ -3758,6 +3870,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5409750": {
+    "appId": 5409750,
+    "name": "Futa World: When the Innocent Streamer Goes Offline",
+    "lastDiscountPercent": 40,
+    "lastPrice": 9899,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5415440": {
     "appId": 5415440,
     "name": "Pelatih Bidik Gadis Gotik - Aim Trainer",
@@ -3806,6 +3925,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
+  },
+  "5422920": {
+    "appId": 5422920,
+    "name": "World of Two Worlds",
+    "lastDiscountPercent": 50,
+    "lastPrice": 46499,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5423650": {
     "appId": 5423650,
@@ -3897,6 +4023,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
+  },
+  "5447380": {
+    "appId": 5447380,
+    "name": "让破落宗门再次伟大",
+    "lastDiscountPercent": 25,
+    "lastPrice": 89999,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5449540": {
     "appId": 5449540,
@@ -4038,6 +4171,13 @@
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
   },
+  "5476140": {
+    "appId": 5476140,
+    "name": "KALAT",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5478190": {
     "appId": 5478190,
     "name": "DeCube",
@@ -4086,6 +4226,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 39398,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "5484800": {
+    "appId": 5484800,
+    "name": "HOMELESS 1999",
+    "lastDiscountPercent": 25,
+    "lastPrice": 107249,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5484940": {
     "appId": 5484940,
@@ -4507,6 +4654,13 @@
     "lastPrice": 23999,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5552740": {
+    "appId": 5552740,
+    "name": "Broadcast Storm",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5553180": {
     "appId": 5553180,
     "name": "Vandalism",
@@ -4878,6 +5032,13 @@
     "lastPrice": 29999,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "5597250": {
+    "appId": 5597250,
+    "name": "The Witch Is Out",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
   "5598520": {
     "appId": 5598520,
     "name": "The Garden of Forgotten Blooms",
@@ -4940,6 +5101,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5608650": {
+    "appId": 5608650,
+    "name": "我在异界当祭品",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5608850": {
     "appId": 5608850,
@@ -5227,6 +5395,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5668740": {
+    "appId": 5668740,
+    "name": "Asteroid Company",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
   "5682110": {
     "appId": 5682110,
