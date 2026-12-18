@@ -335,6 +335,13 @@
     "lastPrice": 42499,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "1999830": {
+    "appId": 1999830,
+    "name": "Pin City",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "2000530": {
     "appId": 2000530,
     "name": "Terminal Madness - Revelations",
@@ -804,6 +811,20 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "3399660": {
+    "appId": 3399660,
+    "name": "Ant Mill Inc",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "3405340": {
+    "appId": 3405340,
+    "name": "Megabonk",
+    "lastDiscountPercent": 45,
+    "lastPrice": 50049,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "3412590": {
     "appId": 3412590,
     "name": "Mystic 6",
@@ -1230,6 +1251,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 85049,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "3976150": {
+    "appId": 3976150,
+    "name": "Sonki's Lagoon",
+    "lastDiscountPercent": 20,
+    "lastPrice": 30799,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "3992000": {
     "appId": 3992000,
@@ -1826,6 +1854,13 @@
     "lastPrice": 520000,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "4542520": {
+    "appId": 4542520,
+    "name": "Motelia",
+    "lastDiscountPercent": 40,
+    "lastPrice": 19999,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "4547820": {
     "appId": 4547820,
     "name": "Lusty Tavern Rush",
@@ -2344,6 +2379,13 @@
     "lastPrice": 139499,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
   },
+  "4892750": {
+    "appId": 4892750,
+    "name": "Santa's Escape",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "4893850": {
     "appId": 4893850,
     "name": "The Serena Villa Files",
@@ -2721,6 +2763,20 @@
     "lastDiscountPercent": 40,
     "lastPrice": 30599,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "5041810": {
+    "appId": 5041810,
+    "name": "My Naughty Secretary: Private Overtime",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "5042640": {
+    "appId": 5042640,
+    "name": "Butt Brawl: Survival",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5044520": {
     "appId": 5044520,
@@ -3709,6 +3765,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5356890": {
+    "appId": 5356890,
+    "name": "Bloom & Dine",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5358400": {
     "appId": 5358400,
     "name": "Idle Cultivator: Ascend Together",
@@ -3849,12 +3912,26 @@
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
+  "5389730": {
+    "appId": 5389730,
+    "name": "Tamer Tactics",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75999,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5391090": {
     "appId": 5391090,
     "name": "大赢家",
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5392270": {
+    "appId": 5392270,
+    "name": "Swish and Flick: Tidy Up Together",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5392290": {
     "appId": 5392290,
@@ -3890,6 +3967,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
+  "5402750": {
+    "appId": 5402750,
+    "name": "Number Bound",
+    "lastDiscountPercent": 10,
+    "lastPrice": 34649,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5403010": {
     "appId": 5403010,
@@ -3953,6 +4037,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 12599,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "5417090": {
+    "appId": 5417090,
+    "name": "Finders and Keepers",
+    "lastDiscountPercent": 15,
+    "lastPrice": 91200,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5417330": {
     "appId": 5417330,
@@ -4121,6 +4212,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 23999,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "5454350": {
+    "appId": 5454350,
+    "name": "Mallet Knights: The Puck of Destiny.",
+    "lastDiscountPercent": 25,
+    "lastPrice": 89999,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5455430": {
     "appId": 5455430,
@@ -4422,6 +4520,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5503500": {
+    "appId": 5503500,
+    "name": "Rage Trip",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5505560": {
     "appId": 5505560,
@@ -5340,6 +5445,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "5622990": {
+    "appId": 5622990,
+    "name": "Soulbanner",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5623210": {
     "appId": 5623210,
     "name": "Last Latch",
@@ -5367,6 +5479,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5624970": {
+    "appId": 5624970,
+    "name": "Worm Harvest",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5625810": {
     "appId": 5625810,
@@ -5403,6 +5522,13 @@
     "lastPrice": 167399,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "5631920": {
+    "appId": 5631920,
+    "name": "Wild Isle: Seasons of Adventure",
+    "lastDiscountPercent": 10,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5636030": {
     "appId": 5636030,
     "name": "ぷにぽんドリーム",
@@ -5424,6 +5550,13 @@
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
   },
+  "5640230": {
+    "appId": 5640230,
+    "name": "Royal Risk",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5643690": {
     "appId": 5643690,
     "name": "Quickdrive",
@@ -5438,6 +5571,13 @@
     "lastPrice": 50249,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
+  "5644060": {
+    "appId": 5644060,
+    "name": "Lost Wallet",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5648760": {
     "appId": 5648760,
     "name": "Rival Squirrels",
@@ -5451,6 +5591,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
+  },
+  "5651700": {
+    "appId": 5651700,
+    "name": "Dwarf Explorers",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5651710": {
     "appId": 5651710,
@@ -5494,12 +5641,33 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "5667170": {
+    "appId": 5667170,
+    "name": "Käpt’n Krabbenkopp Eine Handvoll Seemannsgarn",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "5667570": {
+    "appId": 5667570,
+    "name": "Block Bash",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
   "5668740": {
     "appId": 5668740,
     "name": "Asteroid Company",
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "5671510": {
+    "appId": 5671510,
+    "name": "Brawlmancer",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
   "5682110": {
     "appId": 5682110,
