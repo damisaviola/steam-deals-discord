@@ -153,6 +153,13 @@
     "lastPrice": 209999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "1145350": {
+    "appId": 1145350,
+    "name": "Hades II",
+    "lastDiscountPercent": 40,
+    "lastPrice": 147599,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "1149460": {
     "appId": 1149460,
     "name": "ICARUS",
@@ -643,6 +650,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "3065180": {
+    "appId": 3065180,
+    "name": "Dolls: The Hunt",
+    "lastDiscountPercent": 40,
+    "lastPrice": 51299,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "3065800": {
     "appId": 3065800,
     "name": "Marathon",
@@ -684,6 +698,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 76949,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "3155670": {
+    "appId": 3155670,
+    "name": "ユメザメの仮説",
+    "lastDiscountPercent": 10,
+    "lastPrice": 93599,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
   "3156770": {
     "appId": 3156770,
@@ -1770,6 +1791,13 @@
     "lastPrice": 40086,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "4507500": {
+    "appId": 4507500,
+    "name": "Socks Pair Up",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "4512150": {
     "appId": 4512150,
     "name": "SICRUN",
@@ -2028,6 +2056,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "4777450": {
+    "appId": 4777450,
+    "name": "Cooperate! Angel idol! 連動!天使偶像!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 18449,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
   "4783350": {
     "appId": 4783350,
@@ -2540,6 +2575,13 @@
     "lastPrice": 101999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "4993790": {
+    "appId": 4993790,
+    "name": "Lonely Dung Beetle",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "4995880": {
     "appId": 4995880,
     "name": "CaTHaRSiS〜The last of atelier〜",
@@ -2673,6 +2715,13 @@
     "lastPrice": 35549,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
+  "5041590": {
+    "appId": 5041590,
+    "name": "Portal Deep",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "5044520": {
     "appId": 5044520,
     "name": "Sea Beast Odyssey",
@@ -2763,6 +2812,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 16052,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "5065610": {
+    "appId": 5065610,
+    "name": "Echoes of Eternity 2",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60749,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
   "5066010": {
     "appId": 5066010,
@@ -3554,6 +3610,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
+  },
+  "5329090": {
+    "appId": 5329090,
+    "name": "Fridge Organizer",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27649,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
   "5337690": {
     "appId": 5337690,
@@ -4367,6 +4430,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "5506080": {
+    "appId": 5506080,
+    "name": "Fantasy League Simulator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "5507400": {
     "appId": 5507400,
     "name": "Rocket Lamps",
@@ -5060,6 +5130,13 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5602280": {
+    "appId": 5602280,
+    "name": "Songstride",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "5603120": {
     "appId": 5603120,
     "name": "Save the North Pole",
@@ -5151,6 +5228,13 @@
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
+  "5613610": {
+    "appId": 5613610,
+    "name": "Pocket Armies",
+    "lastDiscountPercent": 20,
+    "lastPrice": 19999,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "5613670": {
     "appId": 5613670,
     "name": "BLACKSITE SHIFT",
@@ -5221,6 +5305,13 @@
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5619600": {
+    "appId": 5619600,
+    "name": "Die Neue Krone – Aufstieg zum Kaiser",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "5620120": {
     "appId": 5620120,
     "name": "Sort & Sorcery",
@@ -5262,6 +5353,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 41999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5623500": {
+    "appId": 5623500,
+    "name": "Through the Varnish",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
   "5623770": {
     "appId": 5623770,
@@ -5410,11 +5508,25 @@
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "5709890": {
+    "appId": 5709890,
+    "name": "Gamble Taker",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
   "5735060": {
     "appId": 5735060,
     "name": "Auto Supply Simulator",
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5785520": {
+    "appId": 5785520,
+    "name": "Isekai: Waifu Overlord - New Year DLC",
+    "lastDiscountPercent": 40,
+    "lastPrice": 283799,
+    "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   }
 }
