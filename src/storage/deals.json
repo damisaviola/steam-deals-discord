@@ -510,6 +510,13 @@
     "lastPrice": 728000,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "2661880": {
+    "appId": 2661880,
+    "name": "T-Ghoul :: Dorobou Yameta Youkei Poppu!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 77349,
+    "lastNotifiedAt": "2026-12-19T20:43:05.236Z"
+  },
   "2668510": {
     "appId": 2668510,
     "name": "Red Dead Redemption",
@@ -1395,9 +1402,9 @@
   "4080220": {
     "appId": 4080220,
     "name": "EA SPORTS FC™ 27",
-    "lastDiscountPercent": 50,
-    "lastPrice": 399500,
-    "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+    "lastDiscountPercent": 60,
+    "lastPrice": 319600,
+    "lastNotifiedAt": "2026-12-19T20:43:05.236Z"
   },
   "4093130": {
     "appId": 4093130,
@@ -3456,6 +3463,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 38699,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "5209780": {
+    "appId": 5209780,
+    "name": "Vinaigrette 3",
+    "lastDiscountPercent": 25,
+    "lastPrice": 22499,
+    "lastNotifiedAt": "2026-12-19T20:43:05.236Z"
   },
   "5213840": {
     "appId": 5213840,
@@ -5697,6 +5711,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "5636340": {
+    "appId": 5636340,
+    "name": "Life Ruckus",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-19T20:43:05.236Z"
+  },
   "5638870": {
     "appId": 5638870,
     "name": "Tinsel Gang: Spruce It Up!",
@@ -5794,6 +5815,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5657800": {
+    "appId": 5657800,
+    "name": "FateTrigger",
+    "lastDiscountPercent": 40,
+    "lastPrice": 18044,
+    "lastNotifiedAt": "2026-12-19T20:43:05.236Z"
   },
   "5657820": {
     "appId": 5657820,
