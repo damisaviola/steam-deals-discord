@@ -34,6 +34,13 @@
     "lastPrice": 186449,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "266410": {
+    "appId": 266410,
+    "name": "iRacing",
+    "lastDiscountPercent": 60,
+    "lastPrice": 41859,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "275850": {
     "appId": 275850,
     "name": "No Man's Sky",
@@ -635,6 +642,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "2968500": {
+    "appId": 2968500,
+    "name": "剑箫行",
+    "lastDiscountPercent": 15,
+    "lastPrice": 16574,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "2971390": {
     "appId": 2971390,
@@ -1560,6 +1574,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "4293020": {
+    "appId": 4293020,
+    "name": "Cousin's Playtime",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "4294030": {
     "appId": 4294030,
     "name": "Tavernia",
@@ -1805,12 +1826,26 @@
     "lastPrice": 99449,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4468700": {
+    "appId": 4468700,
+    "name": "Basecoat: Mini Painting Studio",
+    "lastDiscountPercent": 15,
+    "lastPrice": 250749,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "4484810": {
     "appId": 4484810,
     "name": "Winter Whiskers",
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "4496780": {
+    "appId": 4496780,
+    "name": "Ling Player",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39999,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "4504970": {
     "appId": 4504970,
@@ -2568,6 +2603,13 @@
     "lastPrice": 66149,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
   },
+  "4954910": {
+    "appId": 4954910,
+    "name": "Scam With Your Friends",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75599,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "4960910": {
     "appId": 4960910,
     "name": "Pinebrook Ski Resort",
@@ -2889,6 +2931,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "5061380": {
+    "appId": 5061380,
+    "name": "New Dawn Protocol",
+    "lastDiscountPercent": 10,
+    "lastPrice": 258299,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "5062650": {
     "appId": 5062650,
@@ -3247,6 +3296,13 @@
     "lastPrice": 18059,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5163240": {
+    "appId": 5163240,
+    "name": "TrackBlitz",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "5164050": {
     "appId": 5164050,
     "name": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
@@ -3407,6 +3463,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 134249,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "5215890": {
+    "appId": 5215890,
+    "name": "Kisah Perantau: Cuci Piring",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "5219760": {
     "appId": 5219760,
@@ -3569,12 +3632,26 @@
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5286470": {
+    "appId": 5286470,
+    "name": "Unending Empires",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "5286760": {
     "appId": 5286760,
     "name": "Imp Pact",
     "lastDiscountPercent": 20,
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+  },
+  "5289010": {
+    "appId": 5289010,
+    "name": "Awaiting Orders: Machi",
+    "lastDiscountPercent": 20,
+    "lastPrice": 46799,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "5292920": {
     "appId": 5292920,
@@ -3603,6 +3680,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 100799,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
+  "5305270": {
+    "appId": 5305270,
+    "name": "Letters from the Springs",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "5306540": {
     "appId": 5306540,
@@ -4142,6 +4226,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "5427820": {
+    "appId": 5427820,
+    "name": "Cargo Boats",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "5433930": {
     "appId": 5433930,
@@ -5319,6 +5410,13 @@
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5607410": {
+    "appId": 5607410,
+    "name": "CRACK TOSS!™",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "5608650": {
     "appId": 5608650,
     "name": "我在异界当祭品",
@@ -5634,6 +5732,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5644850": {
+    "appId": 5644850,
+    "name": "Nobunaga Arena - Premium",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
   "5648760": {
     "appId": 5648760,
     "name": "Rival Squirrels",
@@ -5675,6 +5780,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5657820": {
+    "appId": 5657820,
+    "name": "101 Dogs Hidden in Cancun",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
   "5659190": {
     "appId": 5659190,
