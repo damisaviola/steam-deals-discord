@@ -1665,6 +1665,13 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "4386140": {
+    "appId": 4386140,
+    "name": "Arrow Hell",
+    "lastDiscountPercent": 34,
+    "lastPrice": 23099,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
+  },
   "4406990": {
     "appId": 4406990,
     "name": "Cafe Card",
@@ -1867,6 +1874,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 139499,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
+  },
+  "4548520": {
+    "appId": 4548520,
+    "name": "Neon Syntax",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
   "4565900": {
     "appId": 4565900,
@@ -2127,6 +2141,13 @@
     "lastPrice": 273699,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4799200": {
+    "appId": 4799200,
+    "name": "Neophyte Protocol",
+    "lastDiscountPercent": 40,
+    "lastPrice": 46199,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
+  },
   "4799980": {
     "appId": 4799980,
     "name": "Krampus",
@@ -2224,6 +2245,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
+  },
+  "4845370": {
+    "appId": 4845370,
+    "name": "STICKBIT",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
   "4848220": {
     "appId": 4848220,
@@ -3673,6 +3701,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 27649,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "5335510": {
+    "appId": 5335510,
+    "name": "Moon Sweepers",
+    "lastDiscountPercent": 20,
+    "lastPrice": 68399,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
   "5337690": {
     "appId": 5337690,
@@ -5487,12 +5522,26 @@
     "lastPrice": 70549,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5625660": {
+    "appId": 5625660,
+    "name": "Hollow Barrage",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
+  },
   "5625810": {
     "appId": 5625810,
     "name": "Import Bees",
     "lastDiscountPercent": 25,
     "lastPrice": 38249,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
+  "5626810": {
+    "appId": 5626810,
+    "name": "Boombots",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
   "5628850": {
     "appId": 5628850,
@@ -5542,6 +5591,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5639400": {
+    "appId": 5639400,
+    "name": "The Lost Counter",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
   "5640040": {
     "appId": 5640040,
