@@ -4045,6 +4045,13 @@
     "lastPrice": 42074,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
+  "5387270": {
+    "appId": 5387270,
+    "name": "Pirates' Spat",
+    "lastDiscountPercent": 30,
+    "lastPrice": 41299,
+    "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
+  },
   "5387340": {
     "appId": 5387340,
     "name": "Seasonal Reset: Christmas Edition",
@@ -5683,6 +5690,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "5630840": {
+    "appId": 5630840,
+    "name": "Don't Forget Your Belongings",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21599,
+    "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
+  },
   "5631190": {
     "appId": 5631190,
     "name": "La bibliothèque d’Eastenberg",
@@ -5809,6 +5823,13 @@
     "lastPrice": 47747,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
+  "5656080": {
+    "appId": 5656080,
+    "name": "Salvage Wars",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
+  },
   "5657410": {
     "appId": 5657410,
     "name": "SoundBound",
@@ -5906,6 +5927,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5686440": {
+    "appId": 5686440,
+    "name": "MischKartell",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
+  },
+  "5692010": {
+    "appId": 5692010,
+    "name": "ファンタジーアビス2",
+    "lastDiscountPercent": 40,
+    "lastPrice": 472370,
+    "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
   },
   "5709890": {
     "appId": 5709890,
