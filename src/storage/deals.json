@@ -3149,6 +3149,13 @@
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5125370": {
+    "appId": 5125370,
+    "name": "涂鸦学院",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
+  },
   "5126470": {
     "appId": 5126470,
     "name": "Tight Turn",
@@ -4345,6 +4352,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 89999,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "5454370": {
+    "appId": 5454370,
+    "name": "Rubblebound",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
   },
   "5455430": {
     "appId": 5455430,
@@ -5788,6 +5802,13 @@
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
+  "5658460": {
+    "appId": 5658460,
+    "name": "Not Sunk Yet!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
+  },
   "5659190": {
     "appId": 5659190,
     "name": "Melon-Gustard",
@@ -5830,6 +5851,20 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
+  "5670490": {
+    "appId": 5670490,
+    "name": "The Battle of Santa Claus",
+    "lastDiscountPercent": 10,
+    "lastPrice": 136799,
+    "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
+  },
+  "5671300": {
+    "appId": 5671300,
+    "name": "Meme City Mayhem",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
+  },
   "5671510": {
     "appId": 5671510,
     "name": "Brawlmancer",
@@ -5857,6 +5892,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5767180": {
+    "appId": 5767180,
+    "name": "Digital Bench",
+    "lastDiscountPercent": 15,
+    "lastPrice": 122399,
+    "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
   },
   "5785520": {
     "appId": 5785520,
