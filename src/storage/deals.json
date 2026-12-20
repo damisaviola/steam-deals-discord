@@ -223,6 +223,13 @@
     "lastPrice": 66419,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
+  "1375140": {
+    "appId": 1375140,
+    "name": "The BridgeMancer",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-20T02:51:36.320Z"
+  },
   "1412913": {
     "appId": 1412913,
     "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
@@ -1427,6 +1434,13 @@
     "lastPrice": 41299,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
   },
+  "4138540": {
+    "appId": 4138540,
+    "name": "Stuck in a Trench",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-20T02:51:36.320Z"
+  },
   "4139890": {
     "appId": 4139890,
     "name": "TROLLHEIM: GNOMES",
@@ -1993,6 +2007,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 44549,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "4630030": {
+    "appId": 4630030,
+    "name": "PieceMonsters",
+    "lastDiscountPercent": 40,
+    "lastPrice": 29699,
+    "lastNotifiedAt": "2026-12-20T02:51:36.320Z"
   },
   "4631260": {
     "appId": 4631260,
@@ -5878,6 +5899,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5666520": {
+    "appId": 5666520,
+    "name": "StarBurst Incremental",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-20T02:51:36.320Z"
   },
   "5667170": {
     "appId": 5667170,
