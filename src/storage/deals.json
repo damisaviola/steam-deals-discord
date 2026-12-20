@@ -1469,6 +1469,13 @@
     "lastPrice": 24299,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "4148090": {
+    "appId": 4148090,
+    "name": "SpaceRabbit",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
+  },
   "4156300": {
     "appId": 4156300,
     "name": "Fragment Collapse",
@@ -2967,6 +2974,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "5057770": {
+    "appId": 5057770,
+    "name": "StoneEra",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
+  },
   "5061380": {
     "appId": 5061380,
     "name": "New Dawn Protocol",
@@ -4073,6 +4087,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
+  "5384040": {
+    "appId": 5384040,
+    "name": "Clayboo",
+    "lastDiscountPercent": 28,
+    "lastPrice": 28005,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
+  },
   "5384430": {
     "appId": 5384430,
     "name": "Light Hunters: Journey",
@@ -4794,6 +4815,13 @@
     "lastPrice": 11199,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
   },
+  "5515130": {
+    "appId": 5515130,
+    "name": "The Thorns of War",
+    "lastDiscountPercent": 20,
+    "lastPrice": 185599,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
+  },
   "5516260": {
     "appId": 5516260,
     "name": "Defend Your Land",
@@ -5452,6 +5480,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "5600410": {
+    "appId": 5600410,
+    "name": "逆旋",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
+  },
   "5602250": {
     "appId": 5602250,
     "name": "Rolling Toolman 3: Darkness",
@@ -5640,6 +5675,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5618800": {
+    "appId": 5618800,
+    "name": "Brick by Brick - Winter Town 2026",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
   },
   "5618940": {
     "appId": 5618940,
@@ -6018,6 +6060,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
+  "5677900": {
+    "appId": 5677900,
+    "name": "My Strange Plant",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
   },
   "5682110": {
     "appId": 5682110,
