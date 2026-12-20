@@ -2064,6 +2064,13 @@
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "4658470": {
+    "appId": 4658470,
+    "name": "Goldfish Simulator",
+    "lastDiscountPercent": 40,
+    "lastPrice": 12299,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
   "4682990": {
     "appId": 4682990,
     "name": "Rune Caves: Eternal Echo",
@@ -3625,6 +3632,13 @@
     "lastPrice": 53999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5267460": {
+    "appId": 5267460,
+    "name": "Manabit",
+    "lastDiscountPercent": 40,
+    "lastPrice": 104999,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
   "5275590": {
     "appId": 5275590,
     "name": "Dirt Town",
@@ -4248,6 +4262,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
   },
+  "5422310": {
+    "appId": 5422310,
+    "name": "Unbury the Gamer Girl",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
   "5422920": {
     "appId": 5422920,
     "name": "World of Two Worlds",
@@ -4436,6 +4457,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5466790": {
+    "appId": 5466790,
+    "name": "HappyBirthdayOnline",
+    "lastDiscountPercent": 10,
+    "lastPrice": 12599,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
   },
   "5467120": {
     "appId": 5467120,
@@ -5494,6 +5522,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
+  "5608760": {
+    "appId": 5608760,
+    "name": "Pixel Pushers",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
   "5608850": {
     "appId": 5608850,
     "name": "ファンタジーアビス",
@@ -5969,6 +6004,20 @@
     "lastDiscountPercent": 10,
     "lastPrice": 24299,
     "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
+  },
+  "5673250": {
+    "appId": 5673250,
+    "name": "Window Engine",
+    "lastDiscountPercent": 20,
+    "lastPrice": 11999,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
+  "5673600": {
+    "appId": 5673600,
+    "name": "1,000,000 Zombies",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
   },
   "5682110": {
     "appId": 5682110,
