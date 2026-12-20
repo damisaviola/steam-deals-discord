@@ -4556,6 +4556,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5482030": {
+    "appId": 5482030,
+    "name": "Everlamp",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
+  },
   "5482300": {
     "appId": 5482300,
     "name": "Emerald Space Courier",
@@ -4884,6 +4891,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5530250": {
+    "appId": 5530250,
+    "name": "Ho Ho Hang On!",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
   },
   "5531370": {
     "appId": 5531370,
@@ -5949,6 +5963,13 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5672410": {
+    "appId": 5672410,
+    "name": "Plug the strip",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
+  },
   "5682110": {
     "appId": 5682110,
     "name": "Archimedes III: Done with the Wind",
@@ -5962,6 +5983,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
+  },
+  "5687000": {
+    "appId": 5687000,
+    "name": "Folding to you",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
   },
   "5692010": {
     "appId": 5692010,
