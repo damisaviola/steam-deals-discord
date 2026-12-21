@@ -1084,6 +1084,13 @@
     "lastPrice": 476999,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "3742700": {
+    "appId": 3742700,
+    "name": "TheDowsing / ダウジング",
+    "lastDiscountPercent": 10,
+    "lastPrice": 34199,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "3764200": {
     "appId": 3764200,
     "name": "Resident Evil Requiem",
@@ -1524,6 +1531,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35549,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
+  },
+  "4211920": {
+    "appId": 4211920,
+    "name": "Risky Renovations",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "4219400": {
     "appId": 4219400,
@@ -2302,6 +2316,13 @@
     "lastPrice": 50999,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "4828800": {
+    "appId": 4828800,
+    "name": "Petualangan Alice di Desktop",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "4830110": {
     "appId": 4830110,
     "name": "Did You See That?",
@@ -2315,6 +2336,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
+  "4838120": {
+    "appId": 4838120,
+    "name": "KOUSAI TOSHI",
+    "lastDiscountPercent": 20,
+    "lastPrice": 148799,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "4839700": {
     "appId": 4839700,
@@ -2470,6 +2498,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "4880380": {
+    "appId": 4880380,
+    "name": "ReDead Frontline",
+    "lastDiscountPercent": 40,
+    "lastPrice": 40199,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "4882300": {
     "appId": 4882300,
     "name": "ChannelVR",
@@ -2602,6 +2637,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "4936160": {
+    "appId": 4936160,
+    "name": "Prop Hazard",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "4936880": {
     "appId": 4936880,
@@ -3842,6 +3884,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "5319080": {
+    "appId": 5319080,
+    "name": "Iron Trails",
+    "lastDiscountPercent": 20,
+    "lastPrice": 229599,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5320000": {
     "appId": 5320000,
     "name": "Sort the Red Pandas: Tidy Up & Shelve",
@@ -4150,6 +4199,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "5391910": {
+    "appId": 5391910,
+    "name": "Project 14",
+    "lastDiscountPercent": 10,
+    "lastPrice": 134283,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5392270": {
     "appId": 5392270,
     "name": "Swish and Flick: Tidy Up Together",
@@ -4226,6 +4282,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5407040": {
+    "appId": 5407040,
+    "name": "Family X Project",
+    "lastDiscountPercent": 30,
+    "lastPrice": 167472,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "5407110": {
     "appId": 5407110,
@@ -4317,6 +4380,13 @@
     "lastDiscountPercent": 50,
     "lastPrice": 46499,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "5423040": {
+    "appId": 5423040,
+    "name": "Ashes of the Swarm",
+    "lastDiscountPercent": 10,
+    "lastPrice": 22499,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "5423650": {
     "appId": 5423650,
@@ -4723,6 +4793,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
+  },
+  "5494590": {
+    "appId": 5494590,
+    "name": "Anef Liffa : Tree of Hope",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "5495540": {
     "appId": 5495540,
@@ -5683,6 +5760,13 @@
     "lastPrice": 23410,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
   },
+  "5614840": {
+    "appId": 5614840,
+    "name": "Salva's Ludo",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5615060": {
     "appId": 5615060,
     "name": "Cartel Cargo Simulator: Open World Tycoon",
@@ -5823,6 +5907,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
+  "5628190": {
+    "appId": 5628190,
+    "name": "Hanger University: School of Explosive Arts",
+    "lastDiscountPercent": 15,
+    "lastPrice": 22949,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5628850": {
     "appId": 5628850,
     "name": "The Misprint: One in a Million Words",
@@ -5907,6 +5998,13 @@
     "lastPrice": 74699,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5640890": {
+    "appId": 5640890,
+    "name": "Pen the Fat!",
+    "lastDiscountPercent": 35,
+    "lastPrice": 43549,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5643690": {
     "appId": 5643690,
     "name": "Quickdrive",
@@ -5962,6 +6060,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 14046,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5652860": {
+    "appId": 5652860,
+    "name": "Delve & Ditch",
+    "lastDiscountPercent": 17,
+    "lastPrice": 92959,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
   "5655280": {
     "appId": 5655280,
@@ -6047,6 +6152,13 @@
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5668580": {
+    "appId": 5668580,
+    "name": "Sorokoviny",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5668740": {
     "appId": 5668740,
     "name": "Asteroid Company",
@@ -6131,6 +6243,13 @@
     "lastPrice": 472370,
     "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
   },
+  "5695030": {
+    "appId": 5695030,
+    "name": "登顶仙途",
+    "lastDiscountPercent": 10,
+    "lastPrice": 48599,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
   "5709890": {
     "appId": 5709890,
     "name": "Gamble Taker",
@@ -6165,5 +6284,12 @@
     "lastDiscountPercent": 40,
     "lastPrice": 283799,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "5794720": {
+    "appId": 5794720,
+    "name": "Kupas Cat Tembok",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   }
 }
