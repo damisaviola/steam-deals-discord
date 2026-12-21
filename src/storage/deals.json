@@ -727,6 +727,13 @@
     "lastPrice": 77600,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "3124600": {
+    "appId": 3124600,
+    "name": "of the Devil - Episode 3",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "3137010": {
     "appId": 3137010,
     "name": "Meat Engine",
@@ -964,6 +971,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
+  },
+  "3556350": {
+    "appId": 3556350,
+    "name": "DRAFTYCAR 2",
+    "lastDiscountPercent": 20,
+    "lastPrice": 104799,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "3561090": {
     "appId": 3561090,
@@ -2029,6 +2043,13 @@
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "4610140": {
+    "appId": 4610140,
+    "name": "Birdflop",
+    "lastDiscountPercent": 10,
+    "lastPrice": 69299,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "4618750": {
     "appId": 4618750,
     "name": "Roll & Slay : Dice Caster",
@@ -2063,6 +2084,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "4651290": {
+    "appId": 4651290,
+    "name": "Parasomnia Verum 2",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "4651960": {
     "appId": 4651960,
@@ -2694,6 +2722,13 @@
     "lastPrice": 66149,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
   },
+  "4953640": {
+    "appId": 4953640,
+    "name": "Shoot Some Rocks",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "4954910": {
     "appId": 4954910,
     "name": "Scam With Your Friends",
@@ -3114,6 +3149,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "5089170": {
+    "appId": 5089170,
+    "name": "The Last Match",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5089270": {
     "appId": 5089270,
     "name": "Genius Witch's Roper Ranch",
@@ -3267,6 +3309,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5128700": {
+    "appId": 5128700,
+    "name": "JUST SHOVEL IT!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 59499,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5129770": {
     "appId": 5129770,
@@ -3491,6 +3540,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "5186840": {
+    "appId": 5186840,
+    "name": "Boat Trip",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5189130": {
     "appId": 5189130,
@@ -4339,6 +4395,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "5417450": {
+    "appId": 5417450,
+    "name": "Cat's Endless Stroll",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5417970": {
     "appId": 5417970,
     "name": "ConsoleMouse",
@@ -4492,6 +4555,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 89999,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "5448320": {
+    "appId": 5448320,
+    "name": "Sheep Loop",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5449540": {
     "appId": 5449540,
@@ -4829,6 +4899,13 @@
     "lastPrice": 38249,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
+  "5497210": {
+    "appId": 5497210,
+    "name": "Leaf Sorter Revolution",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5498250": {
     "appId": 5498250,
     "name": "SALVOR TOWER DEFENSE",
@@ -4863,6 +4940,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "5504360": {
+    "appId": 5504360,
+    "name": "Raise the Army From Zero Tactical RPG",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5505560": {
     "appId": 5505560,
@@ -5095,6 +5179,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "5535290": {
+    "appId": 5535290,
+    "name": "RINO RUSH 2",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5536190": {
     "appId": 5536190,
     "name": "Shellcrushers",
@@ -5277,6 +5368,13 @@
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5563690": {
+    "appId": 5563690,
+    "name": "Jelly Heads",
+    "lastDiscountPercent": 40,
+    "lastPrice": 35399,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5564870": {
     "appId": 5564870,
     "name": "CREAMPIE GIRLS",
@@ -5332,6 +5430,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59087,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
+  },
+  "5572000": {
+    "appId": 5572000,
+    "name": "Defend With Guns",
+    "lastDiscountPercent": 25,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5573660": {
     "appId": 5573660,
@@ -5535,6 +5640,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "5595110": {
+    "appId": 5595110,
+    "name": "Little Shit Farm",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5595650": {
     "appId": 5595650,
@@ -5921,6 +6033,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
+  "5629270": {
+    "appId": 5629270,
+    "name": "Retro District - Game Store Simulator",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5630370": {
     "appId": 5630370,
     "name": "Cozy Critter Empire",
@@ -6075,6 +6194,13 @@
     "lastPrice": 47747,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
+  "5655890": {
+    "appId": 5655890,
+    "name": "Void Bounty",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
   "5656080": {
     "appId": 5656080,
     "name": "Salvage Wars",
@@ -6207,6 +6333,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
+  "5674600": {
+    "appId": 5674600,
+    "name": "Athletics: Summer '96",
+    "lastDiscountPercent": 10,
+    "lastPrice": 100799,
+    "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
   "5677900": {
     "appId": 5677900,
