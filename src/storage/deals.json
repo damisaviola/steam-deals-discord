@@ -559,6 +559,13 @@
     "lastPrice": 165599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "2784470": {
+    "appId": 2784470,
+    "name": "9 Kings",
+    "lastDiscountPercent": 55,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-22T09:42:10.142Z"
+  },
   "2792390": {
     "appId": 2792390,
     "name": "Nukes on the Loose",
@@ -2988,6 +2995,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
+  "5028130": {
+    "appId": 5028130,
+    "name": "The Callahan Curse",
+    "lastDiscountPercent": 15,
+    "lastPrice": 182749,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
   "5029850": {
     "appId": 5029850,
     "name": "Torque Trails: Beyond Limits",
@@ -3491,6 +3505,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5154680": {
+    "appId": 5154680,
+    "name": "Little Colony",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
   "5155170": {
     "appId": 5155170,
@@ -4703,12 +4724,26 @@
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
   },
+  "5457150": {
+    "appId": 5457150,
+    "name": "Hopwood",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
   "5459660": {
     "appId": 5459660,
     "name": "Stock Den",
     "lastDiscountPercent": 20,
     "lastPrice": 36711,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
+  "5465260": {
+    "appId": 5465260,
+    "name": "Snow and Loathing",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
   "5466380": {
     "appId": 5466380,
@@ -5276,6 +5311,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5538470": {
+    "appId": 5538470,
+    "name": "SCRAPFLUX",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
   "5538640": {
     "appId": 5538640,
@@ -6159,6 +6201,13 @@
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5633030": {
+    "appId": 5633030,
+    "name": "Werewolf: Akademi Buzzrow",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
   "5636030": {
     "appId": 5636030,
     "name": "ぷにぽんドリーム",
@@ -6214,6 +6263,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 43549,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5641170": {
+    "appId": 5641170,
+    "name": "Idle Isle",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
   "5643690": {
     "appId": 5643690,
@@ -6334,6 +6390,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "5659500": {
+    "appId": 5659500,
+    "name": "Cinder Vigil",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
   "5663190": {
     "appId": 5663190,
     "name": "One Tank Town",
@@ -6432,6 +6495,13 @@
     "lastPrice": 100799,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5676360": {
+    "appId": 5676360,
+    "name": "星际自由港",
+    "lastDiscountPercent": 40,
+    "lastPrice": 67199,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
   "5677900": {
     "appId": 5677900,
     "name": "My Strange Plant",
@@ -6439,12 +6509,33 @@
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
   },
+  "5678790": {
+    "appId": 5678790,
+    "name": "Open Or Not",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
+  "5678940": {
+    "appId": 5678940,
+    "name": "Nostalgia OS",
+    "lastDiscountPercent": 25,
+    "lastPrice": 20249,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
   "5682110": {
     "appId": 5682110,
     "name": "Archimedes III: Done with the Wind",
     "lastDiscountPercent": 20,
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5685030": {
+    "appId": 5685030,
+    "name": "DOPAGAKI FINAL FLASH",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
   "5686440": {
     "appId": 5686440,
@@ -6473,6 +6564,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 48599,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5695110": {
+    "appId": 5695110,
+    "name": "Foxfire Shrine Panic",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
   "5709890": {
     "appId": 5709890,
