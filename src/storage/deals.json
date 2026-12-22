@@ -111,6 +111,13 @@
     "lastPrice": 73499,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "720830": {
+    "appId": 720830,
+    "name": "Subtransit Drive",
+    "lastDiscountPercent": 10,
+    "lastPrice": 229499,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "770470": {
     "appId": 770470,
     "name": "Modern Life",
@@ -397,6 +404,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 209999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "2179180": {
+    "appId": 2179180,
+    "name": "Hex Party",
+    "lastDiscountPercent": 23,
+    "lastPrice": 92399,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "2183900": {
     "appId": 2183900,
@@ -2015,6 +2029,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
+  "4556500": {
+    "appId": 4556500,
+    "name": "JASON, Coming of Age - Lexie Loft",
+    "lastDiscountPercent": 15,
+    "lastPrice": 95199,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "4565900": {
     "appId": 4565900,
     "name": "SkateFPS",
@@ -2063,6 +2084,13 @@
     "lastDiscountPercent": 17,
     "lastPrice": 48969,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
+  },
+  "4604660": {
+    "appId": 4604660,
+    "name": "Honel's Identification",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "4605230": {
     "appId": 4605230,
@@ -2792,6 +2820,13 @@
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
+  "4960680": {
+    "appId": 4960680,
+    "name": "Morpheus",
+    "lastDiscountPercent": 10,
+    "lastPrice": 93599,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "4960910": {
     "appId": 4960910,
     "name": "Pinebrook Ski Resort",
@@ -3015,6 +3050,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35549,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5038440": {
+    "appId": 5038440,
+    "name": "The Gentleman's Rise",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5041590": {
     "appId": 5041590,
@@ -3387,6 +3429,13 @@
     "lastPrice": 224999,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
   },
+  "5131800": {
+    "appId": 5131800,
+    "name": "Hero of the Kingdom: Echoes",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5132810": {
     "appId": 5132810,
     "name": "Sector Zero: Freedom",
@@ -3407,6 +3456,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5135690": {
+    "appId": 5135690,
+    "name": "Pertemuan dengan Dunia: AIRA",
+    "lastDiscountPercent": 10,
+    "lastPrice": 76949,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5136810": {
     "appId": 5136810,
@@ -3569,6 +3625,13 @@
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "5173990": {
+    "appId": 5173990,
+    "name": "NÖBET",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5176050": {
     "appId": 5176050,
     "name": "Tavern: Tidy Up",
@@ -3590,6 +3653,13 @@
     "lastPrice": 47249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5179020": {
+    "appId": 5179020,
+    "name": "YBR-You Break Rocks",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5180060": {
     "appId": 5180060,
     "name": "IS THIS FEMBOY TAKEN⁉️",
@@ -3603,6 +3673,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "5183520": {
+    "appId": 5183520,
+    "name": "Wish Impossible",
+    "lastDiscountPercent": 30,
+    "lastPrice": 59150,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5183930": {
     "appId": 5183930,
@@ -3778,6 +3855,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 46199,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
+  },
+  "5250940": {
+    "appId": 5250940,
+    "name": "Astrovein",
+    "lastDiscountPercent": 15,
+    "lastPrice": 80324,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5251600": {
     "appId": 5251600,
@@ -4444,6 +4528,13 @@
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5408580": {
+    "appId": 5408580,
+    "name": "Mayhem TV",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5408620": {
     "appId": 5408620,
     "name": "Garment Line",
@@ -4899,6 +4990,13 @@
     "lastPrice": 39398,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
+  "5484370": {
+    "appId": 5484370,
+    "name": "Catnip Wars 2: Empires",
+    "lastDiscountPercent": 40,
+    "lastPrice": 111599,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5484800": {
     "appId": 5484800,
     "name": "HOMELESS 1999",
@@ -5340,6 +5438,13 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
+  "5541350": {
+    "appId": 5541350,
+    "name": "From Cave to Shelf",
+    "lastDiscountPercent": 15,
+    "lastPrice": 48883,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5541720": {
     "appId": 5541720,
     "name": "Gutter Scrap",
@@ -5395,6 +5500,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 23999,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5552700": {
+    "appId": 5552700,
+    "name": "天谴棋圣",
+    "lastDiscountPercent": 10,
+    "lastPrice": 63899,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5552740": {
     "appId": 5552740,
@@ -5592,6 +5704,13 @@
     "lastPrice": 322199,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5577780": {
+    "appId": 5577780,
+    "name": "LOOT MULE",
+    "lastDiscountPercent": 30,
+    "lastPrice": 46899,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5578850": {
     "appId": 5578850,
     "name": "Rizz The Goth Girl 🖤🔞",
@@ -5696,6 +5815,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 22749,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "5588290": {
+    "appId": 5588290,
+    "name": "JUST CLIMB, AI!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5588680": {
     "appId": 5588680,
@@ -6397,6 +6523,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
+  "5661290": {
+    "appId": 5661290,
+    "name": "Anomaly Apartment",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
   "5663190": {
     "appId": 5663190,
     "name": "One Tank Town",
@@ -6410,6 +6543,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5664800": {
+    "appId": 5664800,
+    "name": "La Revolution Simulator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 75404,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5666520": {
     "appId": 5666520,
@@ -6522,6 +6662,20 @@
     "lastDiscountPercent": 25,
     "lastPrice": 20249,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
+  "5678970": {
+    "appId": 5678970,
+    "name": "Mega 2612 Sound Former",
+    "lastDiscountPercent": 35,
+    "lastPrice": 186549,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
+  "5679980": {
+    "appId": 5679980,
+    "name": "Midnight Garage",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
   "5682110": {
     "appId": 5682110,
