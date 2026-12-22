@@ -132,6 +132,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "873270": {
+    "appId": 873270,
+    "name": "Rolled Out!",
+    "lastDiscountPercent": 25,
+    "lastPrice": 81749,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
   "996580": {
     "appId": 996580,
     "name": "Spyro™ Reignited Trilogy",
@@ -1021,6 +1028,13 @@
     "lastPrice": 227999,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "3629570": {
+    "appId": 3629570,
+    "name": "Red Core Division",
+    "lastDiscountPercent": 25,
+    "lastPrice": 35624,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
   "3633500": {
     "appId": 3633500,
     "name": "Mystic Cleaver",
@@ -1391,6 +1405,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 77349,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "4068370": {
+    "appId": 4068370,
+    "name": "Medieval Prison Cell Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 29994,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "4069520": {
     "appId": 4069520,
@@ -1826,6 +1847,13 @@
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "4433840": {
+    "appId": 4433840,
+    "name": "Starlit Archive: Idle Collector",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
   "4434550": {
     "appId": 4434550,
     "name": "GAME CHAT TRANSLATOR",
@@ -2057,6 +2085,13 @@
     "lastPrice": 44549,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "4628340": {
+    "appId": 4628340,
+    "name": "Color Cruiser",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35549,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
   "4630030": {
     "appId": 4630030,
     "name": "PieceMonsters",
@@ -2077,6 +2112,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "4634150": {
+    "appId": 4634150,
+    "name": "Grape Stomper",
+    "lastDiscountPercent": 15,
+    "lastPrice": 48024,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "4636700": {
     "appId": 4636700,
@@ -2238,6 +2280,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 18449,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "4781800": {
+    "appId": 4781800,
+    "name": "Zoocatchers",
+    "lastDiscountPercent": 35,
+    "lastPrice": 50049,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "4783350": {
     "appId": 4783350,
@@ -3912,6 +3961,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "5311470": {
+    "appId": 5311470,
+    "name": "popwork 职场爆爆乐",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
   "5312030": {
     "appId": 5312030,
     "name": "Bulb Keeper: Tidy up the Night",
@@ -3981,6 +4037,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 27649,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "5332210": {
+    "appId": 5332210,
+    "name": "SUSHISNK",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "5335510": {
     "appId": 5335510,
@@ -4177,6 +4240,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 40199,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
+  },
+  "5378420": {
+    "appId": 5378420,
+    "name": "KUROHI",
+    "lastDiscountPercent": 26,
+    "lastPrice": 106559,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "5379500": {
     "appId": 5379500,
@@ -4429,6 +4499,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
+  },
+  "5421520": {
+    "appId": 5421520,
+    "name": "EAT Your Way Out",
+    "lastDiscountPercent": 38,
+    "lastPrice": 24799,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "5422310": {
     "appId": 5422310,
@@ -6040,6 +6117,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5630310": {
+    "appId": 5630310,
+    "name": "坦克大战2026",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
   "5630370": {
     "appId": 5630370,
     "name": "Cozy Critter Empire",
@@ -6088,6 +6172,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-19T20:43:05.236Z"
+  },
+  "5637710": {
+    "appId": 5637710,
+    "name": "ORB1TAL: Fragment",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
   },
   "5638870": {
     "appId": 5638870,
