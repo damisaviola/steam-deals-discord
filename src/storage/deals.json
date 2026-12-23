@@ -342,6 +342,20 @@
     "lastPrice": 148799,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "1809530": {
+    "appId": 1809530,
+    "name": "Renryuu: Ascension",
+    "lastDiscountPercent": 56,
+    "lastPrice": 42239,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
+  "1828470": {
+    "appId": 1828470,
+    "name": "Lost In Socks",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "1838980": {
     "appId": 1838980,
     "name": "Polyion",
@@ -418,6 +432,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 209999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
+  },
+  "2144220": {
+    "appId": 2144220,
+    "name": "ダンジョンアーティファクト",
+    "lastDiscountPercent": 20,
+    "lastPrice": 72799,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "2179180": {
     "appId": 2179180,
@@ -1385,6 +1406,13 @@
     "lastPrice": 30799,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "3990050": {
+    "appId": 3990050,
+    "name": "The Bone Dancer's Bane",
+    "lastDiscountPercent": 34,
+    "lastPrice": 73919,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "3992000": {
     "appId": 3992000,
     "name": "FC Tycoon 2027",
@@ -1728,6 +1756,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "4289520": {
+    "appId": 4289520,
+    "name": "Spherelimina",
+    "lastDiscountPercent": 35,
+    "lastPrice": 35749,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "4293020": {
     "appId": 4293020,
     "name": "Cousin's Playtime",
@@ -1923,6 +1958,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "4430400": {
+    "appId": 4430400,
+    "name": "Little Backpack",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "4433840": {
     "appId": 4433840,
@@ -2301,6 +2343,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "4705180": {
+    "appId": 4705180,
+    "name": "Black Void: HXV",
+    "lastDiscountPercent": 40,
+    "lastPrice": 18044,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "4706050": {
     "appId": 4706050,
@@ -3092,6 +3141,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5026310": {
+    "appId": 5026310,
+    "name": "OVERSWARM",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "5026520": {
     "appId": 5026520,
@@ -4227,6 +4283,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "5323510": {
+    "appId": 5323510,
+    "name": "TITAN ARENA",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5324080": {
     "appId": 5324080,
     "name": "地下城：提灯人",
@@ -4934,6 +4997,13 @@
     "lastPrice": 36711,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
   },
+  "5463680": {
+    "appId": 5463680,
+    "name": "Path of Cultivation",
+    "lastDiscountPercent": 20,
+    "lastPrice": 89599,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5465260": {
     "appId": 5465260,
     "name": "Snow and Loathing",
@@ -4996,6 +5066,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 40199,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
+  "5471150": {
+    "appId": 5471150,
+    "name": "Useless Spider Idle Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "5471250": {
     "appId": 5471250,
@@ -5564,6 +5641,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
   },
+  "5541860": {
+    "appId": 5541860,
+    "name": "Driftage",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5543010": {
     "appId": 5543010,
     "name": "Harbourside",
@@ -5795,12 +5879,33 @@
     "lastPrice": 29999,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5572070": {
+    "appId": 5572070,
+    "name": "Trifactor",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5573660": {
     "appId": 5573660,
     "name": "VehicleLog",
     "lastDiscountPercent": 40,
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-12T12:58:48.523Z"
+  },
+  "5573710": {
+    "appId": 5573710,
+    "name": "Mass3D",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
+  "5573730": {
+    "appId": 5573730,
+    "name": "AeroStudio 3D",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "5574450": {
     "appId": 5574450,
@@ -6145,6 +6250,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "5604780": {
+    "appId": 5604780,
+    "name": "Sarah Baker and the Temple of Hope",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5606700": {
     "appId": 5606700,
     "name": "The Sky Demon: Christmas Edition",
@@ -6424,6 +6536,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 38249,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
+  "5626680": {
+    "appId": 5626680,
+    "name": "Go to Bed!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "5626810": {
     "appId": 5626810,
@@ -6712,6 +6831,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
+  "5660390": {
+    "appId": 5660390,
+    "name": "Thistlewick: Town Under Siege",
+    "lastDiscountPercent": 15,
+    "lastPrice": 38223,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5661290": {
     "appId": 5661290,
     "name": "Anomaly Apartment",
@@ -6957,6 +7083,20 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
+  "5719970": {
+    "appId": 5719970,
+    "name": "Dig Addict",
+    "lastDiscountPercent": 40,
+    "lastPrice": 49799,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
+  "5734460": {
+    "appId": 5734460,
+    "name": "Christmas Gnomes",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
   "5734700": {
     "appId": 5734700,
     "name": "Football Coach Life Simulator",
@@ -6984,6 +7124,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
+  },
+  "5773980": {
+    "appId": 5773980,
+    "name": "KAVRO",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
   "5780980": {
     "appId": 5780980,
