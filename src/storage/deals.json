@@ -244,12 +244,26 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-20T02:51:36.320Z"
   },
+  "1412860": {
+    "appId": 1412860,
+    "name": "Elementality",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "1412913": {
     "appId": 1412913,
     "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
     "lastDiscountPercent": 65,
     "lastPrice": 501550,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "1417650": {
+    "appId": 1417650,
+    "name": "Jaeger",
+    "lastDiscountPercent": 20,
+    "lastPrice": 121599,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "1426210": {
     "appId": 1426210,
@@ -1077,6 +1091,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "3655270": {
+    "appId": 3655270,
+    "name": "Wildseed",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "3670480": {
     "appId": 3670480,
     "name": "Anomaly Manual: Aquarium",
@@ -1238,6 +1259,13 @@
     "lastPrice": 53949,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "3861270": {
+    "appId": 3861270,
+    "name": "Pip sellfish",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "3867450": {
     "appId": 3867450,
     "name": "SUPERPANEL",
@@ -1258,6 +1286,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "3880050": {
+    "appId": 3880050,
+    "name": "Amanita",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "3880790": {
     "appId": 3880790,
@@ -1300,6 +1335,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
+  },
+  "3928370": {
+    "appId": 3928370,
+    "name": "Aquaidle",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35549,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "3928950": {
     "appId": 3928950,
@@ -1847,6 +1889,13 @@
     "lastPrice": 137699,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "4425200": {
+    "appId": 4425200,
+    "name": "WattWorks",
+    "lastDiscountPercent": 10,
+    "lastPrice": 34267,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "4427280": {
     "appId": 4427280,
     "name": "Lingering Shadow",
@@ -2007,6 +2056,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 520000,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "4536740": {
+    "appId": 4536740,
+    "name": "Echoes",
+    "lastDiscountPercent": 15,
+    "lastPrice": 72674,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "4542520": {
     "appId": 4542520,
@@ -2652,6 +2708,13 @@
     "lastPrice": 157499,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
+  "4895030": {
+    "appId": 4895030,
+    "name": "Backrooms Clicker",
+    "lastDiscountPercent": 30,
+    "lastPrice": 34649,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "4898730": {
     "appId": 4898730,
     "name": "全小将",
@@ -2805,6 +2868,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 66149,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "4953020": {
+    "appId": 4953020,
+    "name": "Oniro",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "4953640": {
     "appId": 4953640,
@@ -3897,6 +3967,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "5262380": {
+    "appId": 5262380,
+    "name": "Desperado Chess",
+    "lastDiscountPercent": 38,
+    "lastPrice": 47739,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "5262660": {
     "appId": 5262660,
@@ -5543,6 +5620,13 @@
     "lastPrice": 44999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5555420": {
+    "appId": 5555420,
+    "name": "Sled Rush",
+    "lastDiscountPercent": 30,
+    "lastPrice": 20402,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "5556050": {
     "appId": 5556050,
     "name": "Spot the Symbol",
@@ -5640,6 +5724,13 @@
     "lastDiscountPercent": 12,
     "lastPrice": 44879,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5569420": {
+    "appId": 5569420,
+    "name": "Hentai Academy: The Last Summer We Lied",
+    "lastDiscountPercent": 30,
+    "lastPrice": 58099,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "5569590": {
     "appId": 5569590,
@@ -5788,6 +5879,13 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "5583510": {
+    "appId": 5583510,
+    "name": "Ore A Billion",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "5586370": {
     "appId": 5586370,
     "name": "Strange Plains",
@@ -5843,6 +5941,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 29749,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
+  },
+  "5589680": {
+    "appId": 5589680,
+    "name": "North Pole Returns",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "5589750": {
     "appId": 5589750,
@@ -6004,6 +6109,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "5606780": {
+    "appId": 5606780,
+    "name": "Hippos Hate Lava: Moon Rescue",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "5606970": {
     "appId": 5606970,
@@ -6320,6 +6432,13 @@
     "lastPrice": 167399,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "5631240": {
+    "appId": 5631240,
+    "name": "Art of Beauty",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "5631920": {
     "appId": 5631920,
     "name": "Wild Isle: Seasons of Adventure",
@@ -6396,6 +6515,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
+  "5642770": {
+    "appId": 5642770,
+    "name": "Casino Magnate Clicker",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "5643690": {
     "appId": 5643690,
@@ -6593,6 +6719,13 @@
     "lastPrice": 136799,
     "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
   },
+  "5670970": {
+    "appId": 5670970,
+    "name": "Santa Ate My Friends: Christmas Together",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "5671300": {
     "appId": 5671300,
     "name": "Meme City Mayhem",
@@ -6705,6 +6838,20 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
   },
+  "5687430": {
+    "appId": 5687430,
+    "name": "Under The Cap",
+    "lastDiscountPercent": 11,
+    "lastPrice": 59629,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
+  "5687670": {
+    "appId": 5687670,
+    "name": "Bailey The Bounty Hunter",
+    "lastDiscountPercent": 25,
+    "lastPrice": 10499,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
   "5692010": {
     "appId": 5692010,
     "name": "ファンタジーアビス2",
@@ -6753,6 +6900,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
+  },
+  "5780980": {
+    "appId": 5780980,
+    "name": "Draft Day Sports: College Basketball 27",
+    "lastDiscountPercent": 10,
+    "lastPrice": 330299,
+    "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
   "5785520": {
     "appId": 5785520,
