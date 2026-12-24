@@ -118,6 +118,13 @@
     "lastPrice": 229499,
     "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
+  "756360": {
+    "appId": 756360,
+    "name": "LINCH",
+    "lastDiscountPercent": 40,
+    "lastPrice": 29399,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "770470": {
     "appId": 770470,
     "name": "Modern Life",
@@ -1336,6 +1343,13 @@
     "lastPrice": 88399,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
+  "3888480": {
+    "appId": 3888480,
+    "name": "Little Re-collector",
+    "lastDiscountPercent": 15,
+    "lastPrice": 111349,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "3900700": {
     "appId": 3900700,
     "name": "Noël macabre",
@@ -1994,6 +2008,13 @@
     "lastPrice": 75999,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "4438840": {
+    "appId": 4438840,
+    "name": "Upadillo",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "4452700": {
     "appId": 4452700,
     "name": "STAGE TOUR",
@@ -2084,6 +2105,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 35249,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "4519230": {
+    "appId": 4519230,
+    "name": "Penguin Pirates",
+    "lastDiscountPercent": 10,
+    "lastPrice": 81899,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "4526950": {
     "appId": 4526950,
@@ -2309,6 +2337,13 @@
     "lastPrice": 12299,
     "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
   },
+  "4668830": {
+    "appId": 4668830,
+    "name": "SPACEL",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42074,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "4682990": {
     "appId": 4682990,
     "name": "Rune Caves: Eternal Echo",
@@ -2364,6 +2399,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
+  },
+  "4720350": {
+    "appId": 4720350,
+    "name": "Ariki",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "4738100": {
     "appId": 4738100,
@@ -2736,6 +2778,13 @@
     "lastPrice": 139499,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
   },
+  "4883910": {
+    "appId": 4883910,
+    "name": "Seize Siege TD",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33574,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "4887270": {
     "appId": 4887270,
     "name": "When Pigs Fly",
@@ -3051,6 +3100,13 @@
     "lastPrice": 68399,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "4998980": {
+    "appId": 4998980,
+    "name": "Stellar Orbit",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "4999380": {
     "appId": 4999380,
     "name": "Haunted! But Sorted.",
@@ -3141,6 +3197,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5021430": {
+    "appId": 5021430,
+    "name": "Beat Ten",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42253,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5026310": {
     "appId": 5026310,
@@ -3653,6 +3716,13 @@
     "lastPrice": 69609,
     "lastNotifiedAt": "2026-12-21T00:01:44.854Z"
   },
+  "5145160": {
+    "appId": 5145160,
+    "name": "Set, Bounce, Cheese!",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5146440": {
     "appId": 5146440,
     "name": "Solitaire & Cheats",
@@ -3771,6 +3841,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
+  "5174850": {
+    "appId": 5174850,
+    "name": "Relocate Motorhomes Simulator",
+    "lastDiscountPercent": 20,
+    "lastPrice": 185599,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5176050": {
     "appId": 5176050,
@@ -4163,6 +4240,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 8999,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5300330": {
+    "appId": 5300330,
+    "name": "Drift Riot",
+    "lastDiscountPercent": 33,
+    "lastPrice": 96479,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5301730": {
     "appId": 5301730,
@@ -4773,6 +4857,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-07T05:13:25.309Z"
   },
+  "5420820": {
+    "appId": 5420820,
+    "name": "Manga Shop: Tidy Up!",
+    "lastDiscountPercent": 25,
+    "lastPrice": 44249,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5421520": {
     "appId": 5421520,
     "name": "EAT Your Way Out",
@@ -4828,6 +4919,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
+  },
+  "5430380": {
+    "appId": 5430380,
+    "name": "Banker Milo: Tidy Up the Bank",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5433930": {
     "appId": 5433930,
@@ -5214,6 +5312,13 @@
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5490130": {
+    "appId": 5490130,
+    "name": "Amezida",
+    "lastDiscountPercent": 10,
+    "lastPrice": 85167,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5490890": {
     "appId": 5490890,
     "name": "MicroRacers: RC Multiplayer",
@@ -5340,6 +5445,13 @@
     "lastPrice": 115199,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5504880": {
+    "appId": 5504880,
+    "name": "PenguinIsland",
+    "lastDiscountPercent": 15,
+    "lastPrice": 22949,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5505560": {
     "appId": 5505560,
     "name": "Shine in Shadows",
@@ -5409,6 +5521,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 71999,
     "lastNotifiedAt": "2026-12-21T00:01:44.854Z"
+  },
+  "5518400": {
+    "appId": 5518400,
+    "name": "A Game About Digging For Worms",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5518660": {
     "appId": 5518660,
@@ -6131,6 +6250,13 @@
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5591880": {
+    "appId": 5591880,
+    "name": "Rogue AI Ate My Love Life",
+    "lastDiscountPercent": 40,
+    "lastPrice": 23999,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5593450": {
     "appId": 5593450,
     "name": "DAN DAN THE TIER LIST TOGETHER!",
@@ -6256,6 +6382,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
+  "5605790": {
+    "appId": 5605790,
+    "name": "I, TANK",
+    "lastDiscountPercent": 40,
+    "lastPrice": 17557,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5606700": {
     "appId": 5606700,
@@ -6418,6 +6551,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5617580": {
+    "appId": 5617580,
+    "name": "Break Reality",
+    "lastDiscountPercent": 40,
+    "lastPrice": 35399,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5618230": {
     "appId": 5618230,
     "name": "SNOWBALLZ",
@@ -6494,6 +6634,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 57399,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "5623270": {
+    "appId": 5623270,
+    "name": "The Last Core: PANOPTICON",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5623320": {
     "appId": 5623320,
@@ -7055,6 +7202,13 @@
     "lastPrice": 10499,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "5690770": {
+    "appId": 5690770,
+    "name": "Truck or Treat",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
   "5692010": {
     "appId": 5692010,
     "name": "ファンタジーアビス2",
@@ -7075,6 +7229,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
+  "5695310": {
+    "appId": 5695310,
+    "name": "Mugkeeper: Tidy Up the Grand Mug Hall!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
   "5709890": {
     "appId": 5709890,
