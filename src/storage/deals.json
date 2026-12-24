@@ -209,6 +209,13 @@
     "lastPrice": 219750,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "1189410": {
+    "appId": 1189410,
+    "name": "Whisperwood Idle",
+    "lastDiscountPercent": 25,
+    "lastPrice": 20249,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "1209970": {
     "appId": 1209970,
     "name": "Blind Descent",
@@ -1069,6 +1076,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "3586090": {
+    "appId": 3586090,
+    "name": "クトゥルフ神話RPG 水晶の呼び声 Plus",
+    "lastDiscountPercent": 25,
+    "lastPrice": 121499,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
   "3591010": {
     "appId": 3591010,
@@ -2071,6 +2085,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "4487590": {
+    "appId": 4487590,
+    "name": "Chicken Inc.",
+    "lastDiscountPercent": 23,
+    "lastPrice": 38499,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "4496780": {
     "appId": 4496780,
     "name": "Ling Player",
@@ -2883,6 +2904,13 @@
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
+  "4926900": {
+    "appId": 4926900,
+    "name": "Bato Battle",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "4931020": {
     "appId": 4931020,
     "name": "神奇的知识又增加了！",
@@ -3309,6 +3337,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 85049,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
+  },
+  "5050200": {
+    "appId": 5050200,
+    "name": "Gold Seller",
+    "lastDiscountPercent": 25,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
   "5051250": {
     "appId": 5051250,
@@ -3905,6 +3940,13 @@
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-07T17:53:51.431Z"
   },
+  "5184500": {
+    "appId": 5184500,
+    "name": "F-2 MISSIONS: CASE ONE",
+    "lastDiscountPercent": 15,
+    "lastPrice": 197199,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "5186840": {
     "appId": 5186840,
     "name": "Boat Trip",
@@ -4030,6 +4072,20 @@
     "lastDiscountPercent": 25,
     "lastPrice": 26249,
     "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
+  "5219870": {
+    "appId": 5219870,
+    "name": "Academy Anomaly",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
+  "5221280": {
+    "appId": 5221280,
+    "name": "Dinosaur Quiz Trivia - Prehistoric Brain Challenge",
+    "lastDiscountPercent": 10,
+    "lastPrice": 69299,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
   "5221760": {
     "appId": 5221760,
@@ -5697,6 +5753,20 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5535820": {
+    "appId": 5535820,
+    "name": "Little Cooks",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
+  "5535980": {
+    "appId": 5535980,
+    "name": "Sprout",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "5536190": {
     "appId": 5536190,
     "name": "Shellcrushers",
@@ -6775,6 +6845,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
+  "5633310": {
+    "appId": 5633310,
+    "name": "HT desktop",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29823,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "5636030": {
     "appId": 5636030,
     "name": "ぷにぽんドリーム",
@@ -6845,6 +6922,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "5643400": {
+    "appId": 5643400,
+    "name": "Cyclomachy",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "5643690": {
     "appId": 5643690,
     "name": "Quickdrive",
@@ -6886,6 +6970,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
+  },
+  "5649130": {
+    "appId": 5649130,
+    "name": "No Questions Asked? As If!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 136799,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
   "5651700": {
     "appId": 5651700,
@@ -7230,12 +7321,33 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
   },
+  "5695160": {
+    "appId": 5695160,
+    "name": "IROMIZU: Pour & Paint",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39999,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "5695310": {
     "appId": 5695310,
     "name": "Mugkeeper: Tidy Up the Grand Mug Hall!",
     "lastDiscountPercent": 15,
     "lastPrice": 29749,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
+  "5696360": {
+    "appId": 5696360,
+    "name": "ROLLKEEPER",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
+  "5704030": {
+    "appId": 5704030,
+    "name": "Party Party Time Super",
+    "lastDiscountPercent": 29,
+    "lastPrice": 47569,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
   "5709890": {
     "appId": 5709890,
@@ -7244,12 +7356,26 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
+  "5716050": {
+    "appId": 5716050,
+    "name": "かんかくリンク",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
   "5719970": {
     "appId": 5719970,
     "name": "Dig Addict",
     "lastDiscountPercent": 40,
     "lastPrice": 49799,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
+  "5733600": {
+    "appId": 5733600,
+    "name": "Four Seasons Yard",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
   "5734460": {
     "appId": 5734460,
