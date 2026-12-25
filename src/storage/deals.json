@@ -1228,8 +1228,8 @@
     "appId": 3768760,
     "name": "007 First Light",
     "lastDiscountPercent": 50,
-    "lastPrice": 420000,
-    "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+    "lastPrice": 365000,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "3771980": {
     "appId": 3771980,
@@ -2448,6 +2448,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
+  "4730460": {
+    "appId": 4730460,
+    "name": "Eternal Debt: Hatch and Gun",
+    "lastDiscountPercent": 25,
+    "lastPrice": 62249,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "4738100": {
     "appId": 4738100,
@@ -4927,6 +4934,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
+  "5416430": {
+    "appId": 5416430,
+    "name": "The Hero's Legacy",
+    "lastDiscountPercent": 40,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5416700": {
     "appId": 5416700,
     "name": "Reddy & Smoky's Flappy Storm",
@@ -5823,12 +5837,26 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "5534330": {
+    "appId": 5534330,
+    "name": "MIRROR MANNEQUINS",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5535290": {
     "appId": 5535290,
     "name": "RINO RUSH 2",
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
+  "5535330": {
+    "appId": 5535330,
+    "name": "sportsbook",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "5535820": {
     "appId": 5535820,
@@ -6040,6 +6068,13 @@
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5562400": {
+    "appId": 5562400,
+    "name": "SCRAPSODY",
+    "lastDiscountPercent": 25,
+    "lastPrice": 44249,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5562610": {
     "appId": 5562610,
     "name": "ちゅきちゅきおおかみさんとうしさん",
@@ -6067,6 +6102,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 35399,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
+  "5564230": {
+    "appId": 5564230,
+    "name": "MouseJailer",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "5564870": {
     "appId": 5564870,
@@ -6495,6 +6537,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
+  "5602400": {
+    "appId": 5602400,
+    "name": "你的美腿",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5603120": {
     "appId": 5603120,
     "name": "Save the North Pole",
@@ -6676,6 +6725,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5615030": {
+    "appId": 5615030,
+    "name": "Spare Parts: Episode 3",
+    "lastDiscountPercent": 10,
+    "lastPrice": 129599,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "5615060": {
     "appId": 5615060,
@@ -7181,6 +7237,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "5664190": {
+    "appId": 5664190,
+    "name": "花园玩具守护者",
+    "lastDiscountPercent": 25,
+    "lastPrice": 17558,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5664800": {
     "appId": 5664800,
     "name": "La Revolution Simulator",
@@ -7222,6 +7285,20 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "5669440": {
+    "appId": 5669440,
+    "name": "Antwork",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21599,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
+  "5670360": {
+    "appId": 5670360,
+    "name": "Dominoes at Home",
+    "lastDiscountPercent": 40,
+    "lastPrice": 14999,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "5670490": {
     "appId": 5670490,
@@ -7405,6 +7482,13 @@
     "lastPrice": 10499,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "5689490": {
+    "appId": 5689490,
+    "name": "Sexy Alchemy: Her Private Collection",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5690770": {
     "appId": 5690770,
     "name": "Truck or Treat",
@@ -7460,6 +7544,13 @@
     "lastDiscountPercent": 29,
     "lastPrice": 47569,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
+  "5707090": {
+    "appId": 5707090,
+    "name": "Techmak Classic Games",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "5709890": {
     "appId": 5709890,
@@ -7531,6 +7622,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
   },
+  "5765180": {
+    "appId": 5765180,
+    "name": "The Ancients",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
   "5765340": {
     "appId": 5765340,
     "name": "Krampus: A Christmas Horror",
@@ -7551,6 +7649,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
+  },
+  "5771780": {
+    "appId": 5771780,
+    "name": "Santa's Plush Sorter",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
   "5773980": {
     "appId": 5773980,
