@@ -48,6 +48,13 @@
     "lastPrice": 179999,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "284160": {
+    "appId": 284160,
+    "name": "BeamNG.drive",
+    "lastDiscountPercent": 20,
+    "lastPrice": 165599,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "361420": {
     "appId": 361420,
     "name": "ASTRONEER",
@@ -216,6 +223,13 @@
     "lastPrice": 20249,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
+  "1203620": {
+    "appId": 1203620,
+    "name": "Enshrouded",
+    "lastDiscountPercent": 20,
+    "lastPrice": 279999,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "1209970": {
     "appId": 1209970,
     "name": "Blind Descent",
@@ -251,12 +265,26 @@
     "lastPrice": 66419,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
   },
+  "1361330": {
+    "appId": 1361330,
+    "name": "Симулятор Бухания Online",
+    "lastDiscountPercent": 39,
+    "lastPrice": 8539,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "1375140": {
     "appId": 1375140,
     "name": "The BridgeMancer",
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-20T02:51:36.320Z"
+  },
+  "1408080": {
+    "appId": 1408080,
+    "name": "Minigame Madness",
+    "lastDiscountPercent": 40,
+    "lastPrice": 54599,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "1412860": {
     "appId": 1412860,
@@ -818,6 +846,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "3129900": {
+    "appId": 3129900,
+    "name": "Murmurs of Fear - A whisper of loneliness",
+    "lastDiscountPercent": 25,
+    "lastPrice": 62249,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "3137010": {
     "appId": 3137010,
     "name": "Meat Engine",
@@ -1013,6 +1048,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 182749,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3476280": {
+    "appId": 3476280,
+    "name": "Brickrium",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39398,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "3484010": {
     "appId": 3484010,
@@ -1721,6 +1763,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
+  "4219000": {
+    "appId": 4219000,
+    "name": "World without Time",
+    "lastDiscountPercent": 17,
+    "lastPrice": 82999,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "4219400": {
     "appId": 4219400,
     "name": "A Dazzling Affair: Forbidden Trysts with a Coworker",
@@ -2407,6 +2456,13 @@
     "lastPrice": 42074,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
+  "4669140": {
+    "appId": 4669140,
+    "name": "The Real Guest",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "4682990": {
     "appId": 4682990,
     "name": "Rune Caves: Eternal Echo",
@@ -2561,6 +2617,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
   },
+  "4770630": {
+    "appId": 4770630,
+    "name": "Shelf Preservation",
+    "lastDiscountPercent": 25,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "4777450": {
     "appId": 4777450,
     "name": "Cooperate! Angel idol! 連動!天使偶像!",
@@ -2693,6 +2756,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 65449,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
+  },
+  "4832890": {
+    "appId": 4832890,
+    "name": "A Healer's Almanac",
+    "lastDiscountPercent": 15,
+    "lastPrice": 122399,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "4836000": {
     "appId": 4836000,
@@ -5865,6 +5935,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
+  "5525960": {
+    "appId": 5525960,
+    "name": "Crown & Claw",
+    "lastDiscountPercent": 15,
+    "lastPrice": 197199,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "5527640": {
     "appId": 5527640,
     "name": "Craft The World - Primal Craft",
@@ -5899,6 +5976,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5530100": {
+    "appId": 5530100,
+    "name": "Kotatsu Cat",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21599,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "5530250": {
     "appId": 5530250,
@@ -6348,6 +6432,13 @@
     "lastPrice": 322199,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5577700": {
+    "appId": 5577700,
+    "name": "Wheels Optional",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "5577780": {
     "appId": 5577780,
     "name": "LOOT MULE",
@@ -6550,6 +6641,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "5590960": {
+    "appId": 5590960,
+    "name": "Biathlon Manager 2027",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "5591240": {
     "appId": 5591240,
@@ -7251,6 +7349,13 @@
     "lastPrice": 136799,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
+  "5651240": {
+    "appId": 5651240,
+    "name": "摸鱼修个仙",
+    "lastDiscountPercent": 10,
+    "lastPrice": 27000,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "5651700": {
     "appId": 5651700,
     "name": "Dwarf Explorers",
@@ -7398,6 +7503,13 @@
     "lastPrice": 75404,
     "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
+  "5665460": {
+    "appId": 5665460,
+    "name": "Destroy The Datacenter",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "5666520": {
     "appId": 5666520,
     "name": "StarBurst Incremental",
@@ -7439,6 +7551,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 21599,
     "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
+  "5669820": {
+    "appId": 5669820,
+    "name": "ASHBOUND: The Ember Oath",
+    "lastDiscountPercent": 33,
+    "lastPrice": 23449,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "5670360": {
     "appId": 5670360,
@@ -7607,6 +7726,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 158099,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
+  },
+  "5685630": {
+    "appId": 5685630,
+    "name": "After-Hours Dungeon",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "5686440": {
     "appId": 5686440,
@@ -7811,6 +7937,13 @@
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
   },
+  "5770870": {
+    "appId": 5770870,
+    "name": "Makarov Engineering Suite",
+    "lastDiscountPercent": 15,
+    "lastPrice": 122399,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
   "5771780": {
     "appId": 5771780,
     "name": "Santa's Plush Sorter",
@@ -7824,6 +7957,20 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
+  },
+  "5778650": {
+    "appId": 5778650,
+    "name": "The Last Blizzard",
+    "lastDiscountPercent": 15,
+    "lastPrice": 22949,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5779910": {
+    "appId": 5779910,
+    "name": "Larp It",
+    "lastDiscountPercent": 30,
+    "lastPrice": 46899,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "5780980": {
     "appId": 5780980,
@@ -7845,6 +7992,20 @@
     "lastDiscountPercent": 40,
     "lastPrice": 283799,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "5788790": {
+    "appId": 5788790,
+    "name": "Dig Me Out",
+    "lastDiscountPercent": 25,
+    "lastPrice": 44249,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5790540": {
+    "appId": 5790540,
+    "name": "Museum Curator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
   "5794720": {
     "appId": 5794720,
