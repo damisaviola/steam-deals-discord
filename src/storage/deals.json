@@ -1161,6 +1161,13 @@
     "lastPrice": 227999,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "3625250": {
+    "appId": 3625250,
+    "name": "Square Off",
+    "lastDiscountPercent": 30,
+    "lastPrice": 52499,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
   "3629570": {
     "appId": 3629570,
     "name": "Red Core Division",
@@ -1209,6 +1216,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3686020": {
+    "appId": 3686020,
+    "name": "Cozy Trails",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "3694460": {
     "appId": 3694460,
@@ -2309,6 +2323,13 @@
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "4598920": {
+    "appId": 4598920,
+    "name": "辉石纪元 The Pyroxene Ages",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
   "4599200": {
     "appId": 4599200,
     "name": "The Terminal God",
@@ -2826,6 +2847,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 80324,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4849600": {
+    "appId": 4849600,
+    "name": "The Rise Of The Slime King",
+    "lastDiscountPercent": 25,
+    "lastPrice": 15374,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "4849900": {
     "appId": 4849900,
@@ -3513,6 +3541,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5043970": {
+    "appId": 5043970,
+    "name": "Splitbeat",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
   "5044520": {
     "appId": 5044520,
     "name": "Sea Beast Odyssey",
@@ -4149,6 +4184,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 47249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
+  "5178860": {
+    "appId": 5178860,
+    "name": "Super Monster Tag",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "5179020": {
     "appId": 5179020,
@@ -5284,6 +5326,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
+  "5428300": {
+    "appId": 5428300,
+    "name": "MOI",
+    "lastDiscountPercent": 20,
+    "lastPrice": 15999,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
   "5430090": {
     "appId": 5430090,
     "name": "Worm Song",
@@ -5360,6 +5409,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 40199,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5443930": {
+    "appId": 5443930,
+    "name": "挂机练功房",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "5445180": {
     "appId": 5445180,
@@ -5934,6 +5990,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5519820": {
+    "appId": 5519820,
+    "name": "BUBBA PEG SURVIVORS",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "5521210": {
     "appId": 5521210,
@@ -7195,6 +7258,13 @@
     "lastPrice": 70549,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5625270": {
+    "appId": 5625270,
+    "name": "Hentai Clicker: Holly is streaming",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
   "5625470": {
     "appId": 5625470,
     "name": "Train Keeper",
@@ -7320,6 +7390,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 29823,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
+  "5633730": {
+    "appId": 5633730,
+    "name": "Montamon",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "5636030": {
     "appId": 5636030,
@@ -8119,12 +8196,26 @@
     "lastPrice": 44249,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
+  "5789620": {
+    "appId": 5789620,
+    "name": "Micro Bench",
+    "lastDiscountPercent": 15,
+    "lastPrice": 122399,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
   "5790540": {
     "appId": 5790540,
     "name": "Museum Curator",
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5793640": {
+    "appId": 5793640,
+    "name": "Trust Me, I'm a Builder",
+    "lastDiscountPercent": 30,
+    "lastPrice": 46899,
+    "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
   "5794720": {
     "appId": 5794720,
