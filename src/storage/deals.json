@@ -3506,6 +3506,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "5030960": {
+    "appId": 5030960,
+    "name": "PAWN SHIFT",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
+  },
   "5037940": {
     "appId": 5037940,
     "name": "Linked Wheels",
@@ -4843,6 +4850,13 @@
     "lastPrice": 35099,
     "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
+  "5343140": {
+    "appId": 5343140,
+    "name": "A.M.B.E.R. PROTOCOL",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
+  },
   "5343280": {
     "appId": 5343280,
     "name": "X-Ninja",
@@ -5339,6 +5353,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 35399,
     "lastNotifiedAt": "2026-12-12T12:58:48.523Z"
+  },
+  "5425390": {
+    "appId": 5425390,
+    "name": "Nebula",
+    "lastDiscountPercent": 20,
+    "lastPrice": 141429,
+    "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
   },
   "5427110": {
     "appId": 5427110,
@@ -8063,6 +8084,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
+  "5697060": {
+    "appId": 5697060,
+    "name": "Life of Dotheg",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
+  },
   "5704030": {
     "appId": 5704030,
     "name": "Party Party Time Super",
@@ -8314,5 +8342,12 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5823570": {
+    "appId": 5823570,
+    "name": "Survival Tidy Up",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42393,
+    "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
   }
 }
