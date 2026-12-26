@@ -1623,6 +1623,13 @@
     "lastPrice": 83999,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
   },
+  "4074240": {
+    "appId": 4074240,
+    "name": "Combo Smith",
+    "lastDiscountPercent": 30,
+    "lastPrice": 52499,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
+  },
   "4075630": {
     "appId": 4075630,
     "name": "Bloomies",
@@ -3702,6 +3709,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5066730": {
+    "appId": 5066730,
+    "name": "Look Again",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-26T17:07:53.991Z"
+  },
   "5068550": {
     "appId": 5068550,
     "name": "Egg Rush",
@@ -3722,6 +3736,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5070490": {
+    "appId": 5070490,
+    "name": "读博模拟器",
+    "lastDiscountPercent": 18,
+    "lastPrice": 24599,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
   "5073740": {
     "appId": 5073740,
@@ -4668,6 +4689,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-08T17:27:19.017Z"
   },
+  "5309380": {
+    "appId": 5309380,
+    "name": "Hidden Front",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
+  },
   "5311470": {
     "appId": 5311470,
     "name": "popwork 职场爆爆乐",
@@ -4807,6 +4835,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 229599,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
+  },
+  "5342180": {
+    "appId": 5342180,
+    "name": "Shovel That Snow: Nordic Cleaner",
+    "lastDiscountPercent": 40,
+    "lastPrice": 35099,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
   "5343280": {
     "appId": 5343280,
@@ -6747,6 +6782,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
+  "5589210": {
+    "appId": 5589210,
+    "name": "Kerajaan Nonogram",
+    "lastDiscountPercent": 25,
+    "lastPrice": 22499,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
+  },
   "5589520": {
     "appId": 5589520,
     "name": "50 Trillion Grains Of Sand",
@@ -7818,6 +7860,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-23T09:22:22.305Z"
   },
+  "5673770": {
+    "appId": 5673770,
+    "name": "Bloom Match",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-26T17:07:53.991Z"
+  },
   "5674600": {
     "appId": 5674600,
     "name": "Athletics: Summer '96",
@@ -7958,6 +8007,13 @@
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
+  "5690530": {
+    "appId": 5690530,
+    "name": "Jiggliest Jelly",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
+  },
   "5690770": {
     "appId": 5690770,
     "name": "Truck or Treat",
@@ -8084,6 +8140,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "5737190": {
+    "appId": 5737190,
+    "name": "MOTHERSHIP Defence",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-26T17:07:53.991Z"
+  },
   "5761910": {
     "appId": 5761910,
     "name": "Lovin Lemons",
@@ -8139,6 +8202,20 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
+  "5772680": {
+    "appId": 5772680,
+    "name": "Diecast Collector: Tidy Up",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
+  },
+  "5772870": {
+    "appId": 5772870,
+    "name": "Pocket Lives",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
   "5773980": {
     "appId": 5773980,
@@ -8203,12 +8280,26 @@
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
+  "5789790": {
+    "appId": 5789790,
+    "name": "The Rite of Quellath",
+    "lastDiscountPercent": 20,
+    "lastPrice": 83199,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
+  },
   "5790540": {
     "appId": 5790540,
     "name": "Museum Curator",
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5792360": {
+    "appId": 5792360,
+    "name": "Don't Lowball My Art",
+    "lastDiscountPercent": 15,
+    "lastPrice": 106249,
+    "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
   "5793640": {
     "appId": 5793640,
