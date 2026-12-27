@@ -188,6 +188,13 @@
     "lastPrice": 209999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "1144200": {
+    "appId": 1144200,
+    "name": "Ready or Not",
+    "lastDiscountPercent": 60,
+    "lastPrice": 102399,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "1145350": {
     "appId": 1145350,
     "name": "Hades II",
@@ -845,6 +852,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
+  },
+  "3127090": {
+    "appId": 3127090,
+    "name": "SphereFront",
+    "lastDiscountPercent": 40,
+    "lastPrice": 35399,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
   "3129900": {
     "appId": 3129900,
@@ -2420,6 +2434,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 48024,
     "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
+  "4635690": {
+    "appId": 4635690,
+    "name": "天空，草地，我的小鱼",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
   "4636700": {
     "appId": 4636700,
@@ -4332,6 +4353,13 @@
     "lastPrice": 44549,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
   },
+  "5205550": {
+    "appId": 5205550,
+    "name": "SEDUCTION GYM",
+    "lastDiscountPercent": 40,
+    "lastPrice": 65999,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "5207770": {
     "appId": 5207770,
     "name": "Seperated!",
@@ -5487,6 +5515,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
   },
+  "5446640": {
+    "appId": 5446640,
+    "name": "STATIC",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "5447380": {
     "appId": 5447380,
     "name": "让破落宗门再次伟大",
@@ -6579,6 +6614,13 @@
     "lastPrice": 26249,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
+  "5573650": {
+    "appId": 5573650,
+    "name": "ProtoForge",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "5573660": {
     "appId": 5573660,
     "name": "VehicleLog",
@@ -7027,6 +7069,13 @@
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "5606800": {
+    "appId": 5606800,
+    "name": "Improper Ideology, Proper Affair",
+    "lastDiscountPercent": 40,
+    "lastPrice": 23999,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "5606970": {
     "appId": 5606970,
     "name": "We Have a Robot Problem",
@@ -7173,6 +7222,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
+  "5615040": {
+    "appId": 5615040,
+    "name": "핵심간호술기 시뮬레이터 (CNSS)",
+    "lastDiscountPercent": 20,
+    "lastPrice": 75704,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
   "5615060": {
     "appId": 5615060,
@@ -7460,6 +7516,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 8399,
     "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
+  "5634740": {
+    "appId": 5634740,
+    "name": "Gnomebody At Home",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
   "5636030": {
     "appId": 5636030,
@@ -8007,6 +8070,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
   },
+  "5687070": {
+    "appId": 5687070,
+    "name": "Victory's Grave: Air Cav",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "5687430": {
     "appId": 5687430,
     "name": "Under The Cap",
@@ -8111,6 +8181,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "5714360": {
+    "appId": 5714360,
+    "name": "Prison Market",
+    "lastDiscountPercent": 10,
+    "lastPrice": 151199,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
   "5714680": {
     "appId": 5714680,
@@ -8273,6 +8350,13 @@
     "lastPrice": 330299,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "5783200": {
+    "appId": 5783200,
+    "name": "Boom and Bust: A Minister's Dilemma",
+    "lastDiscountPercent": 15,
+    "lastPrice": 117299,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
   "5784420": {
     "appId": 5784420,
     "name": "That Mini Putt Game",
@@ -8342,6 +8426,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5807630": {
+    "appId": 5807630,
+    "name": "Vector Siege",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
   "5823570": {
     "appId": 5823570,
