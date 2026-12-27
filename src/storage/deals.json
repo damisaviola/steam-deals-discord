@@ -3898,6 +3898,13 @@
     "lastPrice": 72674,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5109620": {
+    "appId": 5109620,
+    "name": "Esports Dynasty Manager",
+    "lastDiscountPercent": 15,
+    "lastPrice": 61624,
+    "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
+  },
   "5113930": {
     "appId": 5113930,
     "name": "履歴死ョ",
@@ -5514,6 +5521,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
+  },
+  "5445570": {
+    "appId": 5445570,
+    "name": "The Hardest Game Ever",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
   },
   "5446640": {
     "appId": 5446640,
@@ -7636,6 +7650,13 @@
     "lastPrice": 95999,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
+  "5647400": {
+    "appId": 5647400,
+    "name": "Glitch: Living Patch",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
+  },
   "5648760": {
     "appId": 5648760,
     "name": "Rival Squirrels",
@@ -8427,12 +8448,26 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
+  "5795260": {
+    "appId": 5795260,
+    "name": "Urai Pulau Ini!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
+  },
   "5807630": {
     "appId": 5807630,
     "name": "Vector Siege",
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
+  "5811120": {
+    "appId": 5811120,
+    "name": "NEONOVA Puzzle: Yellow",
+    "lastDiscountPercent": 40,
+    "lastPrice": 20999,
+    "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
   },
   "5823570": {
     "appId": 5823570,
