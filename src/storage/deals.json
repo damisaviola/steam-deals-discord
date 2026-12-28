@@ -587,6 +587,13 @@
     "lastPrice": 193499,
     "lastNotifiedAt": "2026-12-09T19:42:04.670Z"
   },
+  "2489340": {
+    "appId": 2489340,
+    "name": "The One Who Stands Behind",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "2552130": {
     "appId": 2552130,
     "name": "Unexpected Consequences",
@@ -1210,6 +1217,13 @@
     "lastPrice": 17424,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "3650270": {
+    "appId": 3650270,
+    "name": "Trade Up",
+    "lastDiscountPercent": 20,
+    "lastPrice": 37999,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "3651540": {
     "appId": 3651540,
     "name": "Peeping Office Worker",
@@ -1230,6 +1244,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
+  "3660370": {
+    "appId": 3660370,
+    "name": "Absorber 2",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44549,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "3661680": {
     "appId": 3661680,
@@ -2365,6 +2386,13 @@
     "lastPrice": 100799,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "4568480": {
+    "appId": 4568480,
+    "name": "Romance of Fangs: Part 1",
+    "lastDiscountPercent": 10,
+    "lastPrice": 100799,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "4575010": {
     "appId": 4575010,
     "name": "Too Hot to Be True",
@@ -2974,6 +3002,13 @@
     "lastPrice": 63899,
     "lastNotifiedAt": "2026-12-01T05:19:27.132Z"
   },
+  "4861640": {
+    "appId": 4861640,
+    "name": "That pricing man定价人",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "4862000": {
     "appId": 4862000,
     "name": "COLONY 2",
@@ -3114,12 +3149,26 @@
     "lastPrice": 34649,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "4896780": {
+    "appId": 4896780,
+    "name": "Desktop Cat Clicker",
+    "lastDiscountPercent": 15,
+    "lastPrice": 11475,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "4898730": {
     "appId": 4898730,
     "name": "全小将",
     "lastDiscountPercent": 10,
     "lastPrice": 76949,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
+  },
+  "4900680": {
+    "appId": 4900680,
+    "name": "CubeRPG",
+    "lastDiscountPercent": 10,
+    "lastPrice": 148499,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "4906410": {
     "appId": 4906410,
@@ -3148,6 +3197,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 86999,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
+  },
+  "4913850": {
+    "appId": 4913850,
+    "name": "Ultradimensional",
+    "lastDiscountPercent": 30,
+    "lastPrice": 66149,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "4914290": {
     "appId": 4914290,
@@ -4016,6 +4072,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
+  },
+  "5117530": {
+    "appId": 5117530,
+    "name": "Look-Book-Worm!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 25499,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "5117550": {
     "appId": 5117550,
@@ -5389,6 +5452,13 @@
     "lastPrice": 9899,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
   },
+  "5415010": {
+    "appId": 5415010,
+    "name": "Cobblekin",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5415440": {
     "appId": 5415440,
     "name": "Pelatih Bidik Gadis Gotik - Aim Trainer",
@@ -6229,6 +6299,13 @@
     "lastPrice": 44323,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
   },
+  "5521920": {
+    "appId": 5521920,
+    "name": "Sift Happens: Idle Beach Treasure",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26240,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5522120": {
     "appId": 5522120,
     "name": "Bumper Face",
@@ -7055,6 +7132,13 @@
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5591750": {
+    "appId": 5591750,
+    "name": "Liquidators",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5591880": {
     "appId": 5591880,
     "name": "Rogue AI Ate My Love Life",
@@ -7594,6 +7678,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5629820": {
+    "appId": 5629820,
+    "name": "Flood Control Protocol",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5630310": {
     "appId": 5630310,
     "name": "坦克大战2026",
@@ -7839,6 +7930,13 @@
     "lastPrice": 14046,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "5652780": {
+    "appId": 5652780,
+    "name": "A Game About Stealing RAM",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5652860": {
     "appId": 5652860,
     "name": "Delve & Ditch",
@@ -7964,6 +8062,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
+  },
+  "5662250": {
+    "appId": 5662250,
+    "name": "Web Buddy",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "5663190": {
     "appId": 5663190,
@@ -8532,6 +8637,20 @@
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
   },
+  "5768690": {
+    "appId": 5768690,
+    "name": "Medieval Idle Prayer",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "5770110": {
+    "appId": 5770110,
+    "name": "GameClip Lab: Video Tagging Software",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5770260": {
     "appId": 5770260,
     "name": "街机合集：贪吃蛇、打砖块、下落拼块、迷宫坦克、弹球、迷宫拾光",
@@ -8552,6 +8671,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5771220": {
+    "appId": 5771220,
+    "name": "Gravity Overdrive",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "5771780": {
     "appId": 5771780,
@@ -8686,6 +8812,13 @@
     "lastPrice": 106249,
     "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
+  "5793040": {
+    "appId": 5793040,
+    "name": "The Incredible Gizmo",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5793160": {
     "appId": 5793160,
     "name": "Frutiger Sportsplex",
@@ -8699,6 +8832,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
+  },
+  "5794190": {
+    "appId": 5794190,
+    "name": "TenK Breakout",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
   "5794200": {
     "appId": 5794200,
@@ -8735,6 +8875,13 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-27T19:18:34.060Z"
   },
+  "5798500": {
+    "appId": 5798500,
+    "name": "Fab Spool",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
   "5800290": {
     "appId": 5800290,
     "name": "Astra Tactics",
@@ -8762,5 +8909,12 @@
     "lastDiscountPercent": 15,
     "lastPrice": 42393,
     "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
+  },
+  "5852820": {
+    "appId": 5852820,
+    "name": "PuzzleClicks",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   }
 }
