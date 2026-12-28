@@ -909,6 +909,13 @@
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-16T05:24:07.119Z"
   },
+  "3222720": {
+    "appId": 3222720,
+    "name": "Dawn of the Abyss",
+    "lastDiscountPercent": 10,
+    "lastPrice": 117899,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "3224600": {
     "appId": 3224600,
     "name": "Am I Nima",
@@ -1223,6 +1230,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
+  },
+  "3661680": {
+    "appId": 3661680,
+    "name": "Brink of Broken",
+    "lastDiscountPercent": 29,
+    "lastPrice": 24849,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "3670480": {
     "appId": 3670480,
@@ -1994,6 +2008,13 @@
     "lastPrice": 134910,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4350480": {
+    "appId": 4350480,
+    "name": "Flywheel",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "4357130": {
     "appId": 4357130,
     "name": "SnatchDeck",
@@ -2574,6 +2595,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "4703140": {
+    "appId": 4703140,
+    "name": "Orbit Crisis",
+    "lastDiscountPercent": 10,
+    "lastPrice": 44549,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "4705180": {
     "appId": 4705180,
@@ -3835,6 +3863,13 @@
     "lastPrice": 76949,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
   },
+  "5084690": {
+    "appId": 5084690,
+    "name": "PixPipeline",
+    "lastDiscountPercent": 40,
+    "lastPrice": 67199,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5085940": {
     "appId": 5085940,
     "name": "Blood, Paws & Spears",
@@ -4135,6 +4170,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 69609,
     "lastNotifiedAt": "2026-12-21T00:01:44.854Z"
+  },
+  "5143690": {
+    "appId": 5143690,
+    "name": "化学实验室",
+    "lastDiscountPercent": 30,
+    "lastPrice": 41299,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5145160": {
     "appId": 5145160,
@@ -4660,6 +4702,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "5282060": {
+    "appId": 5282060,
+    "name": "Fashion Mall Story",
+    "lastDiscountPercent": 10,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5282620": {
     "appId": 5282620,
@@ -7867,6 +7916,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
   },
+  "5659030": {
+    "appId": 5659030,
+    "name": "Pay in Kind",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5659190": {
     "appId": 5659190,
     "name": "Melon-Gustard",
@@ -8028,6 +8084,13 @@
     "lastPrice": 60299,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5672210": {
+    "appId": 5672210,
+    "name": "Dig Through a Mountain",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5672410": {
     "appId": 5672410,
     "name": "Plug the strip",
@@ -8048,6 +8111,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 11999,
     "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
+  "5673570": {
+    "appId": 5673570,
+    "name": "이과의 문과침공",
+    "lastDiscountPercent": 15,
+    "lastPrice": 19899,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5673600": {
     "appId": 5673600,
@@ -8097,6 +8167,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 67199,
     "lastNotifiedAt": "2026-12-22T09:42:10.143Z"
+  },
+  "5677710": {
+    "appId": 5677710,
+    "name": "Dice Go Boom",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5677900": {
     "appId": 5677900,
@@ -8160,6 +8237,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 24491,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
+  },
+  "5684770": {
+    "appId": 5684770,
+    "name": "雀力トレーナー",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5685030": {
     "appId": 5685030,
@@ -8245,6 +8329,13 @@
     "lastPrice": 472370,
     "lastNotifiedAt": "2026-12-19T23:38:56.960Z"
   },
+  "5692420": {
+    "appId": 5692420,
+    "name": "竜になるつもりか？",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5695030": {
     "appId": 5695030,
     "name": "登顶仙途",
@@ -8300,6 +8391,13 @@
     "lastDiscountPercent": 29,
     "lastPrice": 47569,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
+  },
+  "5704650": {
+    "appId": 5704650,
+    "name": "Cloud Town: AI Data Center Tycoon",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5707090": {
     "appId": 5707090,
@@ -8406,6 +8504,13 @@
     "lastPrice": 83199,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
   },
+  "5764780": {
+    "appId": 5764780,
+    "name": "Fearground: Monster Carnival Tycoon",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5765180": {
     "appId": 5765180,
     "name": "The Ancients",
@@ -8497,12 +8602,26 @@
     "lastPrice": 330299,
     "lastNotifiedAt": "2026-12-23T00:53:27.078Z"
   },
+  "5781860": {
+    "appId": 5781860,
+    "name": "Shhh! Babanne's Junkyard",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5783200": {
     "appId": 5783200,
     "name": "Boom and Bust: A Minister's Dilemma",
     "lastDiscountPercent": 15,
     "lastPrice": 117299,
     "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
+  "5783710": {
+    "appId": 5783710,
+    "name": "借光 (Borrowed Glow)",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5783910": {
     "appId": 5783910,
@@ -8581,6 +8700,13 @@
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-26T09:15:16.976Z"
   },
+  "5794200": {
+    "appId": 5794200,
+    "name": "Horde Rider",
+    "lastDiscountPercent": 30,
+    "lastPrice": 41299,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
   "5794720": {
     "appId": 5794720,
     "name": "Kupas Cat Tembok",
@@ -8608,6 +8734,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-27T19:18:34.060Z"
+  },
+  "5800290": {
+    "appId": 5800290,
+    "name": "Astra Tactics",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
   "5807630": {
     "appId": 5807630,
