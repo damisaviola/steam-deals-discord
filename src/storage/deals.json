@@ -5886,6 +5886,13 @@
     "lastPrice": 89599,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
+  "5464180": {
+    "appId": 5464180,
+    "name": "Night Study: Korean Ghost Stories",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5465260": {
     "appId": 5465260,
     "name": "Snow and Loathing",
@@ -6501,6 +6508,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 104799,
     "lastNotifiedAt": "2026-12-05T14:54:55.691Z"
+  },
+  "5534040": {
+    "appId": 5534040,
+    "name": "RESTORE.EXE",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
   "5534130": {
     "appId": 5534130,
@@ -8532,6 +8546,13 @@
     "lastPrice": 48599,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
+  "5695060": {
+    "appId": 5695060,
+    "name": "No More BzZz",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5695110": {
     "appId": 5695110,
     "name": "Foxfire Shrine Panic",
@@ -8567,6 +8588,13 @@
     "lastPrice": 55799,
     "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
   },
+  "5698920": {
+    "appId": 5698920,
+    "name": "Violent Proposition",
+    "lastDiscountPercent": 40,
+    "lastPrice": 49799,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5699470": {
     "appId": 5699470,
     "name": "Animal Folk",
@@ -8594,6 +8622,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
+  },
+  "5707940": {
+    "appId": 5707940,
+    "name": "HOMELEY",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
   "5709890": {
     "appId": 5709890,
@@ -8671,6 +8706,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
+  },
+  "5737160": {
+    "appId": 5737160,
+    "name": "Cyborgnator",
+    "lastDiscountPercent": 40,
+    "lastPrice": 23999,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
   "5737190": {
     "appId": 5737190,
@@ -8910,6 +8952,13 @@
     "lastPrice": 106249,
     "lastNotifiedAt": "2026-12-26T17:07:53.990Z"
   },
+  "5792500": {
+    "appId": 5792500,
+    "name": "Escalation: Storm the Fort",
+    "lastDiscountPercent": 33,
+    "lastPrice": 62309,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5793040": {
     "appId": 5793040,
     "name": "The Incredible Gizmo",
@@ -8966,12 +9015,26 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
   },
+  "5796000": {
+    "appId": 5796000,
+    "name": "Warlock Arena",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5797490": {
     "appId": 5797490,
     "name": "CATSKTOP",
     "lastDiscountPercent": 40,
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-27T19:18:34.060Z"
+  },
+  "5797610": {
+    "appId": 5797610,
+    "name": "挂机三国志",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
   "5798500": {
     "appId": 5798500,
@@ -8994,12 +9057,33 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-29T05:17:35.451Z"
   },
+  "5804740": {
+    "appId": 5804740,
+    "name": "Dome Sweet Dome",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
+  "5806490": {
+    "appId": 5806490,
+    "name": "Santa Needs You!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5807630": {
     "appId": 5807630,
     "name": "Vector Siege",
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
+  "5810010": {
+    "appId": 5810010,
+    "name": "CIRCLE",
+    "lastDiscountPercent": 10,
+    "lastPrice": 12599,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
   "5811120": {
     "appId": 5811120,
@@ -9008,12 +9092,40 @@
     "lastPrice": 20999,
     "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
   },
+  "5811290": {
+    "appId": 5811290,
+    "name": "Royal RPS Duel",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
+  "5815950": {
+    "appId": 5815950,
+    "name": "From Rags to Riches",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21599,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
+  "5817030": {
+    "appId": 5817030,
+    "name": "Bus Driving Game: Hamanodai City Bus",
+    "lastDiscountPercent": 10,
+    "lastPrice": 167399,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
   "5822120": {
     "appId": 5822120,
     "name": "Wok Battle",
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-29T05:17:35.451Z"
+  },
+  "5822370": {
+    "appId": 5822370,
+    "name": "Kawan Rembulan",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
   "5823570": {
     "appId": 5823570,
