@@ -734,6 +734,13 @@
     "lastPrice": 80249,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "2900250": {
+    "appId": 2900250,
+    "name": "The Singer",
+    "lastDiscountPercent": 30,
+    "lastPrice": 51800,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "2909400": {
     "appId": 2909400,
     "name": "FINAL FANTASY VII REBIRTH",
@@ -915,6 +922,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 237915,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "3164500": {
+    "appId": 3164500,
+    "name": "Schedule I",
+    "lastDiscountPercent": 40,
+    "lastPrice": 99599,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
   },
   "3216520": {
     "appId": 3216520,
@@ -3436,6 +3450,20 @@
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
+  "4955600": {
+    "appId": 4955600,
+    "name": "Capy of Gods",
+    "lastDiscountPercent": 60,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
+  "4959040": {
+    "appId": 4959040,
+    "name": "How To Get A Goth GF: 101",
+    "lastDiscountPercent": 25,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "4960680": {
     "appId": 4960680,
     "name": "Morpheus",
@@ -4528,6 +4556,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "5192810": {
+    "appId": 5192810,
+    "name": "Swervle",
+    "lastDiscountPercent": 15,
+    "lastPrice": 49724,
+    "lastNotifiedAt": "2026-12-29T21:39:55.544Z"
+  },
   "5193510": {
     "appId": 5193510,
     "name": "麻将：百相牌",
@@ -4877,6 +4912,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 8999,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5295920": {
+    "appId": 5295920,
+    "name": "Teeth Are Money",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-29T21:39:55.544Z"
   },
   "5300330": {
     "appId": 5300330,
@@ -5508,6 +5550,13 @@
     "lastPrice": 9899,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
   },
+  "5411590": {
+    "appId": 5411590,
+    "name": "Your Presence Is Delaying Progress",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "5415010": {
     "appId": 5415010,
     "name": "Cobblekin",
@@ -5703,6 +5752,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+  },
+  "5436960": {
+    "appId": 5436960,
+    "name": "K.O.T.L.O.V.K.A.: Rayon of Oblivion",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
   },
   "5438330": {
     "appId": 5438330,
@@ -6186,6 +6242,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 161099,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
+  },
+  "5496360": {
+    "appId": 5496360,
+    "name": "Blooming Courtyard",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-29T21:39:55.544Z"
   },
   "5496730": {
     "appId": 5496730,
@@ -7251,6 +7314,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-11-30T13:20:55.648Z"
   },
+  "5596320": {
+    "appId": 5596320,
+    "name": "Till the Field",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "5596640": {
     "appId": 5596640,
     "name": "ART NOIRE: Christmas",
@@ -7649,6 +7719,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "5623160": {
+    "appId": 5623160,
+    "name": "LATENT – Fragment 01",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21599,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
   },
   "5623210": {
     "appId": 5623210,
@@ -8287,6 +8364,13 @@
     "lastPrice": 24299,
     "lastNotifiedAt": "2026-12-20T08:52:27.696Z"
   },
+  "5672510": {
+    "appId": 5672510,
+    "name": "拆！就是这一张！Rip! That’s the One!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "5672650": {
     "appId": 5672650,
     "name": "Summit's Wrong",
@@ -8763,6 +8847,13 @@
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-19T16:15:23.960Z"
   },
+  "5767420": {
+    "appId": 5767420,
+    "name": "DISCIPLES OF CANADA 2",
+    "lastDiscountPercent": 25,
+    "lastPrice": 26249,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "5768690": {
     "appId": 5768690,
     "name": "Medieval Idle Prayer",
@@ -8804,6 +8895,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "5771350": {
+    "appId": 5771350,
+    "name": "LifeSim: Life Simulator",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
   },
   "5771360": {
     "appId": 5771360,
@@ -9064,6 +9162,13 @@
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
+  "5804940": {
+    "appId": 5804940,
+    "name": "Off the Wall!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
+  },
   "5806490": {
     "appId": 5806490,
     "name": "Santa Needs You!",
@@ -9077,6 +9182,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
+  },
+  "5808100": {
+    "appId": 5808100,
+    "name": "Simple Life (Dad Edition)",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
   },
   "5810010": {
     "appId": 5810010,
