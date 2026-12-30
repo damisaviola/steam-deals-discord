@@ -629,6 +629,13 @@
     "lastPrice": 48024,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
   },
+  "2623060": {
+    "appId": 2623060,
+    "name": "Shatterbelt",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "2638890": {
     "appId": 2638890,
     "name": "Onimusha: Way of the Sword",
@@ -670,6 +677,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 165599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "2752030": {
+    "appId": 2752030,
+    "name": "Sanctuary of Beasts",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "2784470": {
     "appId": 2784470,
@@ -887,6 +901,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 62249,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "3134190": {
+    "appId": 3134190,
+    "name": "Way Out",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21600,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "3137010": {
     "appId": 3137010,
@@ -1573,6 +1594,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53999,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
+  },
+  "3956290": {
+    "appId": 3956290,
+    "name": "Toys for the FX Artist",
+    "lastDiscountPercent": 20,
+    "lastPrice": 85599,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "3963060": {
     "appId": 3963060,
@@ -3667,6 +3695,13 @@
     "lastPrice": 46799,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
   },
+  "5019710": {
+    "appId": 5019710,
+    "name": "Before the Song Falls",
+    "lastDiscountPercent": 10,
+    "lastPrice": 76949,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5020100": {
     "appId": 5020100,
     "name": "Tiny Industry",
@@ -3785,6 +3820,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-04T14:09:18.613Z"
+  },
+  "5044990": {
+    "appId": 5044990,
+    "name": "卡牌决斗：黑暗仪式",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5046220": {
     "appId": 5046220,
@@ -4409,6 +4451,13 @@
     "lastPrice": 71199,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "5158010": {
+    "appId": 5158010,
+    "name": "NodeVox: Game Programmer Simulator",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5158270": {
     "appId": 5158270,
     "name": "Don't Touch Me - Goblin Zombies",
@@ -4842,6 +4891,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 104999,
     "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
+  },
+  "5270760": {
+    "appId": 5270760,
+    "name": "Tetrilaunch",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5275590": {
     "appId": 5275590,
@@ -6012,6 +6068,13 @@
     "lastPrice": 55609,
     "lastNotifiedAt": "2026-12-12T12:58:48.524Z"
   },
+  "5467170": {
+    "appId": 5467170,
+    "name": "Long March: 25000 Li",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5467360": {
     "appId": 5467360,
     "name": "University Architect",
@@ -6152,6 +6215,13 @@
     "lastPrice": 39398,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
   },
+  "5484230": {
+    "appId": 5484230,
+    "name": "BIRDS HUNTING",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5484370": {
     "appId": 5484370,
     "name": "Catnip Wars 2: Empires",
@@ -6256,6 +6326,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 74699,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5494700": {
+    "appId": 5494700,
+    "name": "Sanity Shooter",
+    "lastDiscountPercent": 15,
+    "lastPrice": 88399,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5495540": {
     "appId": 5495540,
@@ -6599,6 +6676,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
+  },
+  "5533530": {
+    "appId": 5533530,
+    "name": "Clack Clack Band: Idle Taskbar Jam",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31499,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5533980": {
     "appId": 5533980,
@@ -6984,6 +7068,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "5570120": {
+    "appId": 5570120,
+    "name": "Chibi Desk",
+    "lastDiscountPercent": 15,
+    "lastPrice": 27759,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5570670": {
     "appId": 5570670,
@@ -8490,12 +8581,26 @@
     "lastPrice": 100799,
     "lastNotifiedAt": "2026-12-21T20:35:47.575Z"
   },
+  "5675330": {
+    "appId": 5675330,
+    "name": "Poop Digger",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5675690": {
     "appId": 5675690,
     "name": "Solarflare - Decks of Destiny",
     "lastDiscountPercent": 15,
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
+  },
+  "5676230": {
+    "appId": 5676230,
+    "name": "Ore Ascension",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5676360": {
     "appId": 5676360,
@@ -9008,6 +9113,13 @@
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
+  "5777800": {
+    "appId": 5777800,
+    "name": "Modakbul",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5778650": {
     "appId": 5778650,
     "name": "The Last Blizzard",
@@ -9085,6 +9197,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-26T00:45:29.696Z"
   },
+  "5786590": {
+    "appId": 5786590,
+    "name": "Frog Record",
+    "lastDiscountPercent": 20,
+    "lastPrice": 39599,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5788790": {
     "appId": 5788790,
     "name": "Dig Me Out",
@@ -9112,6 +9231,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5790860": {
+    "appId": 5790860,
+    "name": "TheBanya",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5792360": {
     "appId": 5792360,
@@ -9183,12 +9309,26 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
   },
+  "5795750": {
+    "appId": 5795750,
+    "name": "Animal Farm Early Learning Preschool Numbers Game for Kids & Toddlers",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
   "5796000": {
     "appId": 5796000,
     "name": "Warlock Arena",
     "lastDiscountPercent": 10,
     "lastPrice": 24299,
     "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
+  "5796070": {
+    "appId": 5796070,
+    "name": "难道你才是厂长？（So You're the Plant Director?）",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5797490": {
     "appId": 5797490,
@@ -9210,6 +9350,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 70549,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "5799300": {
+    "appId": 5799300,
+    "name": "Nations Classic 2000",
+    "lastDiscountPercent": 10,
+    "lastPrice": 107666,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5800290": {
     "appId": 5800290,
@@ -9322,6 +9469,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 42393,
     "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
+  },
+  "5833590": {
+    "appId": 5833590,
+    "name": "Viaduct",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
   "5852820": {
     "appId": 5852820,
