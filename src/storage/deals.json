@@ -559,6 +559,13 @@
     "lastPrice": 489999,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "2404240": {
+    "appId": 2404240,
+    "name": "失魂",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "2406770": {
     "appId": 2406770,
     "name": "Bodycam",
@@ -1945,6 +1952,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
   },
+  "4228330": {
+    "appId": 4228330,
+    "name": "WHERE IS MABEL?",
+    "lastDiscountPercent": 40,
+    "lastPrice": 28439,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "4231210": {
     "appId": 4231210,
     "name": "Inn Over Your Head",
@@ -2091,6 +2105,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 148799,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
+  },
+  "4344230": {
+    "appId": 4344230,
+    "name": "Shurigatto",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "4348910": {
     "appId": 4348910,
@@ -2322,6 +2343,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 99449,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4465100": {
+    "appId": 4465100,
+    "name": "Totally Screwed Road Crew",
+    "lastDiscountPercent": 33,
+    "lastPrice": 50249,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "4468700": {
     "appId": 4468700,
@@ -2694,6 +2722,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "4700040": {
+    "appId": 4700040,
+    "name": "Fugi",
+    "lastDiscountPercent": 30,
+    "lastPrice": 34649,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "4701930": {
     "appId": 4701930,
     "name": "Caracol - Wars of Religion in the 17th Century",
@@ -3023,6 +3058,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-09T03:02:49.516Z"
   },
+  "4843260": {
+    "appId": 4843260,
+    "name": "Crown of Debt",
+    "lastDiscountPercent": 20,
+    "lastPrice": 43199,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "4845370": {
     "appId": 4845370,
     "name": "STICKBIT",
@@ -3267,6 +3309,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 70874,
     "lastNotifiedAt": "2026-12-13T20:37:32.537Z"
+  },
+  "4908910": {
+    "appId": 4908910,
+    "name": "Smooch King",
+    "lastDiscountPercent": 35,
+    "lastPrice": 38349,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "4909910": {
     "appId": 4909910,
@@ -3554,6 +3603,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "4975450": {
+    "appId": 4975450,
+    "name": "Lokakarya Manik Setrika",
+    "lastDiscountPercent": 20,
+    "lastPrice": 21599,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "4980420": {
     "appId": 4980420,
@@ -4773,6 +4829,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5225570": {
+    "appId": 5225570,
+    "name": "The Last Tavern",
+    "lastDiscountPercent": 38,
+    "lastPrice": 46499,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "5225630": {
     "appId": 5225630,
     "name": "Theorem Cards",
@@ -5865,6 +5928,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-23T09:22:22.305Z"
   },
+  "5439270": {
+    "appId": 5439270,
+    "name": "PC Market Simulator",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "5440850": {
     "appId": 5440850,
     "name": "Motor Park Architect",
@@ -5913,6 +5983,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 35999,
     "lastNotifiedAt": "2026-12-27T12:21:52.140Z"
+  },
+  "5446560": {
+    "appId": 5446560,
+    "name": "Tree Wreckers",
+    "lastDiscountPercent": 30,
+    "lastPrice": 91699,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5446640": {
     "appId": 5446640,
@@ -6193,6 +6270,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 56249,
     "lastNotifiedAt": "2026-12-05T05:13:43.307Z"
+  },
+  "5481880": {
+    "appId": 5481880,
+    "name": "Plastic Noodles: Connector",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5482030": {
     "appId": 5482030,
@@ -6830,6 +6914,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-30T04:10:03.878Z"
+  },
+  "5545420": {
+    "appId": 5545420,
+    "name": "Selling Bro Simulator",
+    "lastDiscountPercent": 25,
+    "lastPrice": 107999,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5545430": {
     "appId": 5545430,
@@ -7524,6 +7615,13 @@
     "lastPrice": 74699,
     "lastNotifiedAt": "2026-12-25T00:58:11.686Z"
   },
+  "5602790": {
+    "appId": 5602790,
+    "name": "An Incremental Game About Poo",
+    "lastDiscountPercent": 30,
+    "lastPrice": 35699,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "5603020": {
     "appId": 5603020,
     "name": "Carry Crew",
@@ -7832,6 +7930,13 @@
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5620780": {
+    "appId": 5620780,
+    "name": "얼음이 녹는 시간",
+    "lastDiscountPercent": 35,
+    "lastPrice": 109199,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "5622200": {
     "appId": 5622200,
     "name": "Sorting Waifu Figures!",
@@ -8027,6 +8132,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-26T00:45:29.696Z"
+  },
+  "5631780": {
+    "appId": 5631780,
+    "name": "Remaindr",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5631920": {
     "appId": 5631920,
@@ -8426,6 +8538,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
+  },
+  "5667530": {
+    "appId": 5667530,
+    "name": "Skyisle Chaos",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5667570": {
     "appId": 5667570,
@@ -8875,6 +8994,13 @@
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
+  "5705460": {
+    "appId": 5705460,
+    "name": "Prepackaged Food Industry",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
   "5707090": {
     "appId": 5707090,
     "name": "Techmak Classic Games",
@@ -8986,6 +9112,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
+  },
+  "5762760": {
+    "appId": 5762760,
+    "name": "Flake It Till You Make It",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5763220": {
     "appId": 5763220,
@@ -9441,6 +9574,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 167399,
     "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
+  },
+  "5817960": {
+    "appId": 5817960,
+    "name": "Starcrown Destiny's Guide",
+    "lastDiscountPercent": 30,
+    "lastPrice": 84000,
+    "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
   "5822120": {
     "appId": 5822120,
