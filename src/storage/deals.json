@@ -1021,6 +1021,13 @@
     "lastPrice": 6789,
     "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
   },
+  "3341010": {
+    "appId": 3341010,
+    "name": "ドキドキ羽根突きVR",
+    "lastDiscountPercent": 25,
+    "lastPrice": 98249,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
+  },
   "3354280": {
     "appId": 3354280,
     "name": "MonGirl Conquest",
@@ -1090,6 +1097,13 @@
     "lastDiscountPercent": 37,
     "lastPrice": 57329,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
+  },
+  "3429250": {
+    "appId": 3429250,
+    "name": "Uagi-Saba 2",
+    "lastDiscountPercent": 25,
+    "lastPrice": 139499,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
   },
   "3431530": {
     "appId": 3431530,
@@ -1483,6 +1497,13 @@
     "lastPrice": 122399,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
   },
+  "3852130": {
+    "appId": 3852130,
+    "name": "Akashic",
+    "lastDiscountPercent": 10,
+    "lastPrice": 221399,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
+  },
   "3856480": {
     "appId": 3856480,
     "name": "Soulcery: Deck of Shadows",
@@ -1510,6 +1531,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "3871030": {
+    "appId": 3871030,
+    "name": "死灵法师（Necromancer）",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
   },
   "3877860": {
     "appId": 3877860,
@@ -9561,6 +9589,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-29T14:13:43.202Z"
   },
+  "5813440": {
+    "appId": 5813440,
+    "name": "Gnome Gnomeson's Shenanigans",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
+  },
   "5815950": {
     "appId": 5815950,
     "name": "From Rags to Riches",
@@ -9581,6 +9616,13 @@
     "lastDiscountPercent": 30,
     "lastPrice": 84000,
     "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
+  "5820590": {
+    "appId": 5820590,
+    "name": "3D Classics - 21 in 1",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
   },
   "5822120": {
     "appId": 5822120,
@@ -9610,12 +9652,33 @@
     "lastPrice": 42393,
     "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
   },
+  "5827950": {
+    "appId": 5827950,
+    "name": "Nuclekern The Great Shredding",
+    "lastDiscountPercent": 40,
+    "lastPrice": 86399,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
+  },
+  "5828240": {
+    "appId": 5828240,
+    "name": "Those damn HEROES!",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
+  },
   "5833590": {
     "appId": 5833590,
     "name": "Viaduct",
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
+  "5837560": {
+    "appId": 5837560,
+    "name": "Pulse",
+    "lastDiscountPercent": 35,
+    "lastPrice": 32551,
+    "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
   },
   "5852820": {
     "appId": 5852820,
