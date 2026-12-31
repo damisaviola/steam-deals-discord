@@ -1469,6 +1469,13 @@
     "lastPrice": 67544,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3833330": {
+    "appId": 3833330,
+    "name": "The Friendliest Skunk",
+    "lastDiscountPercent": 20,
+    "lastPrice": 19999,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "3837160": {
     "appId": 3837160,
     "name": "草莓味儿Strawberry Flavor Sci-Fi",
@@ -1580,6 +1587,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 111349,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
+  "3889460": {
+    "appId": 3889460,
+    "name": "斗地主棋",
+    "lastDiscountPercent": 40,
+    "lastPrice": 49499,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "3900700": {
     "appId": 3900700,
@@ -2393,6 +2407,13 @@
     "lastPrice": 47199,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "4486230": {
+    "appId": 4486230,
+    "name": "Dig n Fight",
+    "lastDiscountPercent": 25,
+    "lastPrice": 29999,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "4487590": {
     "appId": 4487590,
     "name": "Chicken Inc.",
@@ -2827,6 +2848,13 @@
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
   },
+  "4733370": {
+    "appId": 4733370,
+    "name": "ディメンション凸ラバース!!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 193499,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "4738100": {
     "appId": 4738100,
     "name": "10 Million Pixels",
@@ -2910,6 +2938,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 18449,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
+  },
+  "4778320": {
+    "appId": 4778320,
+    "name": "Aiya Desire",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "4781800": {
     "appId": 4781800,
@@ -3646,6 +3681,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-11T04:59:32.808Z"
   },
+  "4981020": {
+    "appId": 4981020,
+    "name": "Chess of the Hidden Gates",
+    "lastDiscountPercent": 25,
+    "lastPrice": 101249,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "4983380": {
     "appId": 4983380,
     "name": "The Demon Wins",
@@ -4023,6 +4065,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-20T19:01:47.441Z"
+  },
+  "5060750": {
+    "appId": 5060750,
+    "name": "ISKRA",
+    "lastDiscountPercent": 20,
+    "lastPrice": 62221,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "5061380": {
     "appId": 5061380,
@@ -4542,6 +4591,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
+  "5158210": {
+    "appId": 5158210,
+    "name": "萌塔物语",
+    "lastDiscountPercent": 25,
+    "lastPrice": 83140,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "5158270": {
     "appId": 5158270,
     "name": "Don't Touch Me - Goblin Zombies",
@@ -4857,6 +4913,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
   },
+  "5223840": {
+    "appId": 5223840,
+    "name": "エロカフェライブ：配信中！絶対バレてはいけない…",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "5225570": {
     "appId": 5225570,
     "name": "The Last Tavern",
@@ -4905,6 +4968,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 46199,
     "lastNotifiedAt": "2026-12-17T03:55:07.899Z"
+  },
+  "5247930": {
+    "appId": 5247930,
+    "name": "Goodbye, Mr. Sato",
+    "lastDiscountPercent": 10,
+    "lastPrice": 31488,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "5250940": {
     "appId": 5250940,
@@ -6964,6 +7034,13 @@
     "lastPrice": 35699,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
   },
+  "5548010": {
+    "appId": 5548010,
+    "name": "Anna - Chapter 1",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "5548340": {
     "appId": 5548340,
     "name": "SimRail - The Railway Simulator: Lublin Region",
@@ -7362,6 +7439,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "5582460": {
+    "appId": 5582460,
+    "name": "The Water Listens",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70549,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "5582560": {
     "appId": 5582560,
@@ -8938,6 +9022,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
+  "5695010": {
+    "appId": 5695010,
+    "name": "Cosmosvoider",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30000,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "5695030": {
     "appId": 5695030,
     "name": "登顶仙途",
@@ -9133,6 +9224,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 53099,
     "lastNotifiedAt": "2026-12-26T17:07:53.991Z"
+  },
+  "5761900": {
+    "appId": 5761900,
+    "name": "Interest Maths",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "5761910": {
     "appId": 5761910,
@@ -9477,6 +9575,13 @@
     "lastPrice": 95999,
     "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
   },
+  "5795900": {
+    "appId": 5795900,
+    "name": "呪巣 -零ノ章-",
+    "lastDiscountPercent": 20,
+    "lastPrice": 66399,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
   "5796000": {
     "appId": 5796000,
     "name": "Warlock Arena",
@@ -9490,6 +9595,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
+  "5796260": {
+    "appId": 5796260,
+    "name": "Christmas Shop: Tidy Up Together",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "5797490": {
     "appId": 5797490,
@@ -9679,6 +9791,13 @@
     "lastDiscountPercent": 35,
     "lastPrice": 32551,
     "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
+  },
+  "5843130": {
+    "appId": 5843130,
+    "name": "SNIPER HILLS",
+    "lastDiscountPercent": 15,
+    "lastPrice": 50149,
+    "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
   },
   "5852820": {
     "appId": 5852820,
