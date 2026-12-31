@@ -1861,6 +1861,13 @@
     "lastPrice": 33249,
     "lastNotifiedAt": "2026-12-23T09:22:22.305Z"
   },
+  "4132690": {
+    "appId": 4132690,
+    "name": "HiPet!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 40374,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "4134240": {
     "appId": 4134240,
     "name": "NIGHTFALL SURGE",
@@ -3835,6 +3842,13 @@
     "lastPrice": 50249,
     "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
   },
+  "5020270": {
+    "appId": 5020270,
+    "name": "Digital Hunger",
+    "lastDiscountPercent": 15,
+    "lastPrice": 101999,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5020760": {
     "appId": 5020760,
     "name": "Kitchen Tidy",
@@ -4192,6 +4206,13 @@
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-10T00:46:36.510Z"
   },
+  "5088600": {
+    "appId": 5088600,
+    "name": "Eternal Versus",
+    "lastDiscountPercent": 25,
+    "lastPrice": 89999,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5089170": {
     "appId": 5089170,
     "name": "The Last Match",
@@ -4485,6 +4506,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 85049,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
+  },
+  "5139400": {
+    "appId": 5139400,
+    "name": "Drone Horizon: Force & Effect",
+    "lastDiscountPercent": 40,
+    "lastPrice": 38399,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5139780": {
     "appId": 5139780,
@@ -4940,6 +4968,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+  },
+  "5236150": {
+    "appId": 5236150,
+    "name": "One duck too many",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5238800": {
     "appId": 5238800,
@@ -5459,6 +5494,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
   },
+  "5353970": {
+    "appId": 5353970,
+    "name": "Sweet New Year 2",
+    "lastDiscountPercent": 10,
+    "lastPrice": 8999,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5354980": {
     "appId": 5354980,
     "name": "晚安热线",
@@ -5661,6 +5703,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-11T22:40:17.683Z"
+  },
+  "5389470": {
+    "appId": 5389470,
+    "name": "Desktop Xianxia",
+    "lastDiscountPercent": 30,
+    "lastPrice": 75106,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5389730": {
     "appId": 5389730,
@@ -6355,6 +6404,13 @@
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-10T09:07:32.220Z"
   },
+  "5480240": {
+    "appId": 5480240,
+    "name": "Throw The Snot",
+    "lastDiscountPercent": 15,
+    "lastPrice": 29749,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5480410": {
     "appId": 5480410,
     "name": "One Mote",
@@ -6529,6 +6585,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 115199,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5495910": {
+    "appId": 5495910,
+    "name": "Meka Gakuen",
+    "lastDiscountPercent": 30,
+    "lastPrice": 122499,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5495940": {
     "appId": 5495940,
@@ -7818,6 +7881,13 @@
     "lastPrice": 31499,
     "lastNotifiedAt": "2026-12-19T11:14:07.874Z"
   },
+  "5608460": {
+    "appId": 5608460,
+    "name": "Nostaltica",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5608650": {
     "appId": 5608650,
     "name": "我在异界当祭品",
@@ -7922,6 +7992,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-15T09:08:56.459Z"
+  },
+  "5614180": {
+    "appId": 5614180,
+    "name": "残卷",
+    "lastDiscountPercent": 30,
+    "lastPrice": 52499,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5614600": {
     "appId": 5614600,
@@ -8118,6 +8195,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
+  },
+  "5624280": {
+    "appId": 5624280,
+    "name": "Little Bookshop",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5624970": {
     "appId": 5624970,
@@ -9176,6 +9260,13 @@
     "lastPrice": 49799,
     "lastNotifiedAt": "2026-12-23T18:25:43.707Z"
   },
+  "5732370": {
+    "appId": 5732370,
+    "name": "Breaker Box: Electrician",
+    "lastDiscountPercent": 15,
+    "lastPrice": 110499,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5732400": {
     "appId": 5732400,
     "name": "Dead Friendly",
@@ -9393,6 +9484,13 @@
     "lastPrice": 46899,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
+  "5779960": {
+    "appId": 5779960,
+    "name": "海面之下",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5780980": {
     "appId": 5780980,
     "name": "Draft Day Sports: College Basketball 27",
@@ -9462,6 +9560,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 39599,
     "lastNotifiedAt": "2026-12-30T13:25:01.473Z"
+  },
+  "5788310": {
+    "appId": 5788310,
+    "name": "Santa’s Candy Factory Rampage",
+    "lastDiscountPercent": 20,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5788790": {
     "appId": 5788790,
@@ -9792,12 +9897,40 @@
     "lastPrice": 32551,
     "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
   },
+  "5839440": {
+    "appId": 5839440,
+    "name": "Killing Free",
+    "lastDiscountPercent": 20,
+    "lastPrice": 59999,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
+  "5839800": {
+    "appId": 5839800,
+    "name": "Rise to Aim",
+    "lastDiscountPercent": 10,
+    "lastPrice": 18000,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
+  "5843120": {
+    "appId": 5843120,
+    "name": "Cakebaker",
+    "lastDiscountPercent": 40,
+    "lastPrice": 86399,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
   "5843130": {
     "appId": 5843130,
     "name": "SNIPER HILLS",
     "lastDiscountPercent": 15,
     "lastPrice": 50149,
     "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
+  "5843550": {
+    "appId": 5843550,
+    "name": "Frostline: Rescue Train",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
   "5852820": {
     "appId": 5852820,
