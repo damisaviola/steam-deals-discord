@@ -1343,6 +1343,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-11-01T07:02:34.376Z"
   },
+  "3684560": {
+    "appId": 3684560,
+    "name": "Semantichords",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "3686020": {
     "appId": 3686020,
     "name": "Cozy Trails",
@@ -1405,6 +1412,13 @@
     "lastDiscountPercent": 43,
     "lastPrice": 518700,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "3764210": {
+    "appId": 3764210,
+    "name": "Lone City: Founder's Prestige Pack",
+    "lastDiscountPercent": 10,
+    "lastPrice": 183733,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "3768760": {
     "appId": 3768760,
@@ -2687,12 +2701,26 @@
     "lastPrice": 29298,
     "lastNotifiedAt": "2026-12-30T04:10:03.878Z"
   },
+  "4639410": {
+    "appId": 4639410,
+    "name": "Signal Zero",
+    "lastDiscountPercent": 15,
+    "lastPrice": 33999,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "4644550": {
     "appId": 4644550,
     "name": "Treug Dispute: Tabletop Interpretation",
     "lastDiscountPercent": 10,
     "lastPrice": 36000,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
+  },
+  "4645310": {
+    "appId": 4645310,
+    "name": "LifeNook",
+    "lastDiscountPercent": 40,
+    "lastPrice": 32399,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "4651290": {
     "appId": 4651290,
@@ -2770,6 +2798,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 17999,
     "lastNotifiedAt": "2026-12-08T05:54:35.653Z"
+  },
+  "4690270": {
+    "appId": 4690270,
+    "name": "Arena 2006",
+    "lastDiscountPercent": 33,
+    "lastPrice": 90449,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "4694210": {
     "appId": 4694210,
@@ -3597,6 +3632,13 @@
     "lastPrice": 129599,
     "lastNotifiedAt": "2026-12-04T22:15:27.494Z"
   },
+  "4945200": {
+    "appId": 4945200,
+    "name": "Best Beast Battle",
+    "lastDiscountPercent": 40,
+    "lastPrice": 44999,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "4945920": {
     "appId": 4945920,
     "name": "VIZZA",
@@ -4170,6 +4212,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-26T17:07:53.991Z"
+  },
+  "5068000": {
+    "appId": 5068000,
+    "name": "Rogue Space Convoy",
+    "lastDiscountPercent": 40,
+    "lastPrice": 29699,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "5068550": {
     "appId": 5068550,
@@ -6544,6 +6593,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
   },
+  "5488210": {
+    "appId": 5488210,
+    "name": "Hentai Tales: Neko Addiction - Please Adopt Me Too Senpai",
+    "lastDiscountPercent": 40,
+    "lastPrice": 10799,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "5489700": {
     "appId": 5489700,
     "name": "Tapal: AI Desktop Companion",
@@ -7110,6 +7166,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 79049,
     "lastNotifiedAt": "2026-12-03T01:19:05.155Z"
+  },
+  "5541820": {
+    "appId": 5541820,
+    "name": "The Far Off Up",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "5541860": {
     "appId": 5541860,
@@ -8427,6 +8490,13 @@
     "lastPrice": 55799,
     "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
+  "5634840": {
+    "appId": 5634840,
+    "name": "Sânet",
+    "lastDiscountPercent": 20,
+    "lastPrice": 71199,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "5636030": {
     "appId": 5636030,
     "name": "ぷにぽんドリーム",
@@ -8581,12 +8651,26 @@
     "lastPrice": 136799,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
+  "5649280": {
+    "appId": 5649280,
+    "name": "最后防线",
+    "lastDiscountPercent": 10,
+    "lastPrice": 21654,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "5651240": {
     "appId": 5651240,
     "name": "摸鱼修个仙",
     "lastDiscountPercent": 10,
     "lastPrice": 27000,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
+  },
+  "5651350": {
+    "appId": 5651350,
+    "name": "The Glass of Vaeldimorr",
+    "lastDiscountPercent": 25,
+    "lastPrice": 38249,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "5651700": {
     "appId": 5651700,
@@ -8734,6 +8818,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 8999,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
+  },
+  "5660980": {
+    "appId": 5660980,
+    "name": "Ember Drift",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "5661290": {
     "appId": 5661290,
@@ -9217,6 +9308,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 29749,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
+  "5696060": {
+    "appId": 5696060,
+    "name": "EVERYONE CHEATS",
+    "lastDiscountPercent": 10,
+    "lastPrice": 24299,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "5696360": {
     "appId": 5696360,
@@ -9820,6 +9918,13 @@
     "lastPrice": 74699,
     "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
+  "5801680": {
+    "appId": 5801680,
+    "name": "LCD to CRT",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "5803840": {
     "appId": 5803840,
     "name": "10 Billion Mosquitoes",
@@ -10009,6 +10114,13 @@
     "lastPrice": 18000,
     "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
+  "5841280": {
+    "appId": 5841280,
+    "name": "Iron Lord",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "5843120": {
     "appId": 5843120,
     "name": "Cakebaker",
@@ -10030,12 +10142,33 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
+  "5850170": {
+    "appId": 5850170,
+    "name": "Custom Chess & Checkers 3D",
+    "lastDiscountPercent": 33,
+    "lastPrice": 34169,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
   "5852820": {
     "appId": 5852820,
     "name": "PuzzleClicks",
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "5871130": {
+    "appId": 5871130,
+    "name": "KALUVEK!",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
+  "5877630": {
+    "appId": 5877630,
+    "name": "Sunwash",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
   "5956470": {
     "appId": 5956470,
