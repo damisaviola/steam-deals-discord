@@ -2757,6 +2757,13 @@
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
+  "4672560": {
+    "appId": 4672560,
+    "name": "Glaring Flaw",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31999,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
   "4682990": {
     "appId": 4682990,
     "name": "Rune Caves: Eternal Echo",
@@ -2805,6 +2812,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 44549,
     "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
+  "4704630": {
+    "appId": 4704630,
+    "name": "Braumeister: Der Brauerei-Tycoon",
+    "lastDiscountPercent": 20,
+    "lastPrice": 95999,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "4705180": {
     "appId": 4705180,
@@ -2861,6 +2875,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 193499,
     "lastNotifiedAt": "2026-12-31T09:58:34.466Z"
+  },
+  "4733470": {
+    "appId": 4733470,
+    "name": "无限循环",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42074,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "4738100": {
     "appId": 4738100,
@@ -2931,6 +2952,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 40799,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "4765690": {
+    "appId": 4765690,
+    "name": "Caravans of the Cutting Sands",
+    "lastDiscountPercent": 20,
+    "lastPrice": 23410,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "4770630": {
     "appId": 4770630,
@@ -3863,6 +3891,13 @@
     "lastPrice": 42253,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
+  "5025360": {
+    "appId": 5025360,
+    "name": "WEAPONS FREE",
+    "lastDiscountPercent": 15,
+    "lastPrice": 49724,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
   "5026310": {
     "appId": 5026310,
     "name": "OVERSWARM",
@@ -4177,6 +4212,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 16399,
     "lastNotifiedAt": "2026-12-13T05:45:56.069Z"
+  },
+  "5080560": {
+    "appId": 5080560,
+    "name": "Rocket",
+    "lastDiscountPercent": 20,
+    "lastPrice": 31599,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "5082790": {
     "appId": 5082790,
@@ -4730,6 +4772,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 80999,
     "lastNotifiedAt": "2026-12-05T22:05:28.857Z"
+  },
+  "5183070": {
+    "appId": 5183070,
+    "name": "TideBox",
+    "lastDiscountPercent": 25,
+    "lastPrice": 56249,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "5183150": {
     "appId": 5183150,
@@ -6656,6 +6705,13 @@
     "lastPrice": 33999,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5504300": {
+    "appId": 5504300,
+    "name": "Kinblade",
+    "lastDiscountPercent": 20,
+    "lastPrice": 74399,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
   "5504360": {
     "appId": 5504360,
     "name": "Raise the Army From Zero Tactical RPG",
@@ -8560,6 +8616,13 @@
     "lastPrice": 92959,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
   },
+  "5654630": {
+    "appId": 5654630,
+    "name": "Endless Deep",
+    "lastDiscountPercent": 20,
+    "lastPrice": 53599,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
   "5654950": {
     "appId": 5654950,
     "name": "Texas Hold'em Coach",
@@ -9000,6 +9063,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
+  },
+  "5684850": {
+    "appId": 5684850,
+    "name": "QUADRATO",
+    "lastDiscountPercent": 40,
+    "lastPrice": 16199,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "5685030": {
     "appId": 5685030,
@@ -9477,6 +9547,13 @@
     "lastPrice": 22949,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
+  "5778760": {
+    "appId": 5778760,
+    "name": "Spear, Sword & Bow",
+    "lastDiscountPercent": 18,
+    "lastPrice": 76259,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
   "5779910": {
     "appId": 5779910,
     "name": "Larp It",
@@ -9785,6 +9862,13 @@
     "lastPrice": 30599,
     "lastNotifiedAt": "2026-12-29T21:39:55.543Z"
   },
+  "5808670": {
+    "appId": 5808670,
+    "name": "TerryRun",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
   "5810010": {
     "appId": 5810010,
     "name": "CIRCLE",
@@ -9833,6 +9917,20 @@
     "lastDiscountPercent": 30,
     "lastPrice": 84000,
     "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
+  },
+  "5818590": {
+    "appId": 5818590,
+    "name": "Desktop Anthill",
+    "lastDiscountPercent": 15,
+    "lastPrice": 56949,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
+  "5819260": {
+    "appId": 5819260,
+    "name": "Pluck Off",
+    "lastDiscountPercent": 22,
+    "lastPrice": 31199,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   },
   "5820590": {
     "appId": 5820590,
@@ -9938,5 +10036,12 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "5956470": {
+    "appId": 5956470,
+    "name": "INCORP: GIANT + GNOME DLC",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
   }
 }
