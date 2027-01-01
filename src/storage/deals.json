@@ -370,6 +370,13 @@
     "lastPrice": 15299,
     "lastNotifiedAt": "2026-12-18T00:02:20.496Z"
   },
+  "1656740": {
+    "appId": 1656740,
+    "name": "Mercenary Operator: Wolves",
+    "lastDiscountPercent": 30,
+    "lastPrice": 48999,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "1737110": {
     "appId": 1737110,
     "name": "Endeavor: Rite of Passage",
@@ -600,6 +607,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 43349,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "2551780": {
+    "appId": 2551780,
+    "name": "Midnight Monitor: Anomaly Watch",
+    "lastDiscountPercent": 30,
+    "lastPrice": 65099,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "2552130": {
     "appId": 2552130,
@@ -2365,6 +2379,13 @@
     "lastPrice": 53599,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
   },
+  "4440440": {
+    "appId": 4440440,
+    "name": "FLEETING ESCAPE",
+    "lastDiscountPercent": 15,
+    "lastPrice": 70124,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "4452700": {
     "appId": 4452700,
     "name": "STAGE TOUR",
@@ -2876,6 +2897,13 @@
     "lastPrice": 24299,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
   },
+  "4713090": {
+    "appId": 4713090,
+    "name": "ai.ai",
+    "lastDiscountPercent": 15,
+    "lastPrice": 80324,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "4714190": {
     "appId": 4714190,
     "name": "Lucha Pop!",
@@ -3205,6 +3233,13 @@
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
+  "4845440": {
+    "appId": 4845440,
+    "name": "Upscale Video Photo Image - Huiyu AI",
+    "lastDiscountPercent": 30,
+    "lastPrice": 41299,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "4848220": {
     "appId": 4848220,
     "name": "Jolly Junction: Chapter 1",
@@ -3253,6 +3288,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 75599,
     "lastNotifiedAt": "2026-12-06T14:53:23.368Z"
+  },
+  "4860520": {
+    "appId": 4860520,
+    "name": "Night Noodles",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "4860960": {
     "appId": 4860960,
@@ -5186,6 +5228,13 @@
     "lastPrice": 104999,
     "lastNotifiedAt": "2026-12-20T14:57:59.098Z"
   },
+  "5268510": {
+    "appId": 5268510,
+    "name": "Eureka's Puff Kitty",
+    "lastDiscountPercent": 10,
+    "lastPrice": 93599,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "5270760": {
     "appId": 5270760,
     "name": "Tetrilaunch",
@@ -5787,6 +5836,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 85599,
     "lastNotifiedAt": "2026-12-30T04:10:03.878Z"
+  },
+  "5384870": {
+    "appId": 5384870,
+    "name": "诸神阵法",
+    "lastDiscountPercent": 20,
+    "lastPrice": 47199,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "5387270": {
     "appId": 5387270,
@@ -6655,6 +6711,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-25T09:41:30.984Z"
+  },
+  "5493930": {
+    "appId": 5493930,
+    "name": "王のレガシー KINGS LEGACY",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "5494430": {
     "appId": 5494430,
@@ -8980,6 +9043,13 @@
     "lastPrice": 59999,
     "lastNotifiedAt": "2026-12-28T10:37:37.810Z"
   },
+  "5672320": {
+    "appId": 5672320,
+    "name": "Mine Puncher",
+    "lastDiscountPercent": 34,
+    "lastPrice": 38939,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "5672410": {
     "appId": 5672410,
     "name": "Plug the strip",
@@ -9449,6 +9519,13 @@
     "lastPrice": 65099,
     "lastNotifiedAt": "2026-12-24T09:39:01.709Z"
   },
+  "5733960": {
+    "appId": 5733960,
+    "name": "Pair Power Party Plot",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "5734460": {
     "appId": 5734460,
     "name": "Christmas Gnomes",
@@ -9750,6 +9827,13 @@
     "lastPrice": 44249,
     "lastNotifiedAt": "2026-12-25T18:05:23.782Z"
   },
+  "5788890": {
+    "appId": 5788890,
+    "name": "Dustline: Canyon Racers",
+    "lastDiscountPercent": 20,
+    "lastPrice": 40799,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "5789620": {
     "appId": 5789620,
     "name": "Micro Bench",
@@ -10023,6 +10107,13 @@
     "lastPrice": 84000,
     "lastNotifiedAt": "2026-12-30T20:58:45.795Z"
   },
+  "5818110": {
+    "appId": 5818110,
+    "name": "Dundustry",
+    "lastDiscountPercent": 10,
+    "lastPrice": 74699,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
   "5818590": {
     "appId": 5818590,
     "name": "Desktop Anthill",
@@ -10036,6 +10127,13 @@
     "lastDiscountPercent": 22,
     "lastPrice": 31199,
     "lastNotifiedAt": "2027-01-01T01:45:14.956Z"
+  },
+  "5819680": {
+    "appId": 5819680,
+    "name": "Wayfellow",
+    "lastDiscountPercent": 15,
+    "lastPrice": 101999,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "5820590": {
     "appId": 5820590,
@@ -10071,6 +10169,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 42393,
     "lastNotifiedAt": "2026-12-26T21:13:21.982Z"
+  },
+  "5827780": {
+    "appId": 5827780,
+    "name": "Egguevo Over The Breakfast Tower",
+    "lastDiscountPercent": 40,
+    "lastPrice": 86399,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "5827950": {
     "appId": 5827950,
@@ -10155,6 +10260,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
+  },
+  "5865520": {
+    "appId": 5865520,
+    "name": "Window Washer",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
   },
   "5871130": {
     "appId": 5871130,
