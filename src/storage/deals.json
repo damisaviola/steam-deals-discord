@@ -2547,6 +2547,13 @@
     "lastPrice": 520000,
     "lastNotifiedAt": "2026-12-17T19:28:36.852Z"
   },
+  "4535750": {
+    "appId": 4535750,
+    "name": "Dragon Eggs: Survivors",
+    "lastDiscountPercent": 30,
+    "lastPrice": 9799,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "4536740": {
     "appId": 4536740,
     "name": "Echoes",
@@ -3246,6 +3253,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 18449,
     "lastNotifiedAt": "2026-12-16T16:29:21.968Z"
+  },
+  "4841980": {
+    "appId": 4841980,
+    "name": "That Letter",
+    "lastDiscountPercent": 25,
+    "lastPrice": 21859,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
   },
   "4843140": {
     "appId": 4843140,
@@ -4101,6 +4115,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-18T21:26:56.373Z"
   },
+  "5043370": {
+    "appId": 5043370,
+    "name": "Konbini Shift",
+    "lastDiscountPercent": 25,
+    "lastPrice": 62249,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5043970": {
     "appId": 5043970,
     "name": "Splitbeat",
@@ -4954,6 +4975,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 38249,
     "lastNotifiedAt": "2026-12-09T03:02:49.515Z"
+  },
+  "5190360": {
+    "appId": 5190360,
+    "name": "Anima PlayDEX",
+    "lastDiscountPercent": 15,
+    "lastPrice": 42074,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
   },
   "5190480": {
     "appId": 5190480,
@@ -6033,6 +6061,13 @@
     "lastPrice": 83699,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5409480": {
+    "appId": 5409480,
+    "name": "Prison Ball 2: Hard Time!",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5409750": {
     "appId": 5409750,
     "name": "Futa World: When the Innocent Streamer Goes Offline",
@@ -6445,6 +6480,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 36711,
     "lastNotifiedAt": "2026-12-06T04:51:56.047Z"
+  },
+  "5459930": {
+    "appId": 5459930,
+    "name": "DAYSOWN",
+    "lastDiscountPercent": 20,
+    "lastPrice": 115199,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
   },
   "5460950": {
     "appId": 5460950,
@@ -8518,12 +8560,26 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-19T03:06:18.741Z"
   },
+  "5627230": {
+    "appId": 5627230,
+    "name": "Animunch",
+    "lastDiscountPercent": 10,
+    "lastPrice": 83699,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5628190": {
     "appId": 5628190,
     "name": "Hanger University: School of Explosive Arts",
     "lastDiscountPercent": 15,
     "lastPrice": 22949,
     "lastNotifiedAt": "2026-12-21T09:54:08.260Z"
+  },
+  "5628260": {
+    "appId": 5628260,
+    "name": "Paradox Shift",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
   },
   "5628850": {
     "appId": 5628850,
@@ -9568,6 +9624,13 @@
     "lastPrice": 151199,
     "lastNotifiedAt": "2026-12-27T03:26:54.893Z"
   },
+  "5714400": {
+    "appId": 5714400,
+    "name": "Witch Potion Shop",
+    "lastDiscountPercent": 20,
+    "lastPrice": 185599,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5714680": {
     "appId": 5714680,
     "name": "Autumn in Solmere: A Furry Saga",
@@ -10296,6 +10359,13 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-31T01:30:17.660Z"
   },
+  "5830470": {
+    "appId": 5830470,
+    "name": "The Earth Is a Cube",
+    "lastDiscountPercent": 15,
+    "lastPrice": 79049,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5833590": {
     "appId": 5833590,
     "name": "Viaduct",
@@ -10331,6 +10401,13 @@
     "lastPrice": 79049,
     "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
   },
+  "5841580": {
+    "appId": 5841580,
+    "name": "Patodromo Quack To A Billion",
+    "lastDiscountPercent": 40,
+    "lastPrice": 86399,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5843120": {
     "appId": 5843120,
     "name": "Cakebaker",
@@ -10351,6 +10428,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
+  },
+  "5845530": {
+    "appId": 5845530,
+    "name": "Dungeon Agents",
+    "lastDiscountPercent": 40,
+    "lastPrice": 30599,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
   },
   "5849740": {
     "appId": 5849740,
@@ -10380,6 +10464,27 @@
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-28T21:49:07.450Z"
   },
+  "5853290": {
+    "appId": 5853290,
+    "name": "Crown and Claim",
+    "lastDiscountPercent": 25,
+    "lastPrice": 44249,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
+  "5858920": {
+    "appId": 5858920,
+    "name": "CASINO SMASH",
+    "lastDiscountPercent": 10,
+    "lastPrice": 60299,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
+  "5862550": {
+    "appId": 5862550,
+    "name": "ATONEMENT",
+    "lastDiscountPercent": 10,
+    "lastPrice": 45899,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
+  },
   "5865520": {
     "appId": 5865520,
     "name": "Window Washer",
@@ -10407,6 +10512,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 60299,
     "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
+  "5956460": {
+    "appId": 5956460,
+    "name": "INCORP: GNOME DLC",
+    "lastDiscountPercent": 40,
+    "lastPrice": 8399,
+    "lastNotifiedAt": "2027-01-02T09:45:24.555Z"
   },
   "5956470": {
     "appId": 5956470,
