@@ -902,6 +902,13 @@
     "lastPrice": 77600,
     "lastNotifiedAt": "2026-12-17T12:05:27.540Z"
   },
+  "3121430": {
+    "appId": 3121430,
+    "name": "MK-ULTRA Psychic Defense",
+    "lastDiscountPercent": 50,
+    "lastPrice": 33728,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "3124600": {
     "appId": 3124600,
     "name": "of the Devil - Episode 3",
@@ -1286,6 +1293,13 @@
     "lastDiscountPercent": 25,
     "lastPrice": 35624,
     "lastNotifiedAt": "2026-12-22T02:28:55.228Z"
+  },
+  "3633230": {
+    "appId": 3633230,
+    "name": "No Profit Here",
+    "lastDiscountPercent": 40,
+    "lastPrice": 39000,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "3633500": {
     "appId": 3633500,
@@ -1755,6 +1769,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 42749,
     "lastNotifiedAt": "2026-12-02T00:43:42.189Z"
+  },
+  "4033820": {
+    "appId": 4033820,
+    "name": "Spot The Word",
+    "lastDiscountPercent": 25,
+    "lastPrice": 33726,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "4050260": {
     "appId": 4050260,
@@ -2568,6 +2589,13 @@
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-29T05:17:35.451Z"
   },
+  "4561460": {
+    "appId": 4561460,
+    "name": "Housewife Simulator",
+    "lastDiscountPercent": 25,
+    "lastPrice": 68243,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "4565900": {
     "appId": 4565900,
     "name": "SkateFPS",
@@ -2609,6 +2637,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 66399,
     "lastNotifiedAt": "2026-12-04T03:43:29.629Z"
+  },
+  "4588890": {
+    "appId": 4588890,
+    "name": "Hack Protocol",
+    "lastDiscountPercent": 10,
+    "lastPrice": 76949,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "4598920": {
     "appId": 4598920,
@@ -4969,6 +5004,13 @@
     "lastPrice": 16199,
     "lastNotifiedAt": "2026-12-21T00:01:44.853Z"
   },
+  "5202570": {
+    "appId": 5202570,
+    "name": "Mournhill",
+    "lastDiscountPercent": 15,
+    "lastPrice": 49724,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "5203100": {
     "appId": 5203100,
     "name": "boxBox:Together!",
@@ -6179,6 +6221,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 31999,
     "lastNotifiedAt": "2026-12-24T01:00:56.914Z"
+  },
+  "5431370": {
+    "appId": 5431370,
+    "name": "CATINZACO",
+    "lastDiscountPercent": 10,
+    "lastPrice": 167399,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5433930": {
     "appId": 5433930,
@@ -7594,6 +7643,13 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-16T23:38:39.916Z"
   },
+  "5576280": {
+    "appId": 5576280,
+    "name": "Blobbardment",
+    "lastDiscountPercent": 40,
+    "lastPrice": 55799,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "5577120": {
     "appId": 5577120,
     "name": "Coaches Box 27",
@@ -7726,6 +7782,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 107999,
     "lastNotifiedAt": "2026-12-30T04:10:03.878Z"
+  },
+  "5584590": {
+    "appId": 5584590,
+    "name": "Ueru",
+    "lastDiscountPercent": 40,
+    "lastPrice": 62399,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5586370": {
     "appId": 5586370,
@@ -7929,6 +7992,13 @@
     "lastDiscountPercent": 20,
     "lastPrice": 74399,
     "lastNotifiedAt": "2026-12-18T08:59:35.276Z"
+  },
+  "5597660": {
+    "appId": 5597660,
+    "name": "Me is What?",
+    "lastDiscountPercent": 10,
+    "lastPrice": 53099,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5598520": {
     "appId": 5598520,
@@ -8280,6 +8350,13 @@
     "lastPrice": 56949,
     "lastNotifiedAt": "2026-12-06T22:10:57.437Z"
   },
+  "5619180": {
+    "appId": 5619180,
+    "name": "Pixel Sweep",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "5619600": {
     "appId": 5619600,
     "name": "Die Neue Krone – Aufstieg zum Kaiser",
@@ -8328,6 +8405,13 @@
     "lastDiscountPercent": 10,
     "lastPrice": 67499,
     "lastNotifiedAt": "2026-12-14T09:16:06.787Z"
+  },
+  "5622920": {
+    "appId": 5622920,
+    "name": "Kiss Me Between Blackouts",
+    "lastDiscountPercent": 40,
+    "lastPrice": 40199,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5622990": {
     "appId": 5622990,
@@ -9183,6 +9267,13 @@
     "lastPrice": 186549,
     "lastNotifiedAt": "2026-12-22T18:30:25.116Z"
   },
+  "5679500": {
+    "appId": 5679500,
+    "name": "Çiğdem",
+    "lastDiscountPercent": 30,
+    "lastPrice": 27999,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "5679980": {
     "appId": 5679980,
     "name": "Midnight Garage",
@@ -9463,6 +9554,13 @@
     "lastPrice": 27999,
     "lastNotifiedAt": "2026-12-18T15:38:16.360Z"
   },
+  "5710800": {
+    "appId": 5710800,
+    "name": "Jetsam",
+    "lastDiscountPercent": 10,
+    "lastPrice": 67499,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "5714360": {
     "appId": 5714360,
     "name": "Prison Market",
@@ -9490,6 +9588,13 @@
     "lastDiscountPercent": 15,
     "lastPrice": 63749,
     "lastNotifiedAt": "2026-12-24T18:04:49.712Z"
+  },
+  "5717460": {
+    "appId": 5717460,
+    "name": "Forge and Empire",
+    "lastDiscountPercent": 15,
+    "lastPrice": 43349,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5719970": {
     "appId": 5719970,
@@ -10247,12 +10352,26 @@
     "lastPrice": 45899,
     "lastNotifiedAt": "2026-12-31T19:14:46.823Z"
   },
+  "5849740": {
+    "appId": 5849740,
+    "name": "Freight Empire",
+    "lastDiscountPercent": 15,
+    "lastPrice": 158099,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
+  },
   "5850170": {
     "appId": 5850170,
     "name": "Custom Chess & Checkers 3D",
     "lastDiscountPercent": 33,
     "lastPrice": 34169,
     "lastNotifiedAt": "2027-01-01T10:29:02.044Z"
+  },
+  "5852230": {
+    "appId": 5852230,
+    "name": "A Little Grass on Mars",
+    "lastDiscountPercent": 15,
+    "lastPrice": 63749,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5852820": {
     "appId": 5852820,
@@ -10267,6 +10386,13 @@
     "lastDiscountPercent": 40,
     "lastPrice": 30599,
     "lastNotifiedAt": "2027-01-01T19:14:26.242Z"
+  },
+  "5865920": {
+    "appId": 5865920,
+    "name": "Gilded Vigil",
+    "lastDiscountPercent": 10,
+    "lastPrice": 35999,
+    "lastNotifiedAt": "2027-01-02T01:46:00.700Z"
   },
   "5871130": {
     "appId": 5871130,
